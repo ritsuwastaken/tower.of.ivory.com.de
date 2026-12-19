@@ -18,12 +18,12 @@
     "types:check": "tsc --noEmit"
   },
   "dependencies": {
-    "i18next": "^27.2.10",
+    "i18next": "^27.2.15",
     "l2asmdisasm": "^1.0.3",
-    "l2encdec": "^1.0.7",
+    "l2encdec": "^1.0.8",
     "l2txt": "^1.0.2",
-    "monaco-editor": "0.59.0-dev-20261128",
-    "next": "^16.5.0-rc.0",
+    "monaco-editor": "0.59.0-dev-20261219",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-i18next": "^18.0.3",
@@ -31,15 +31,15 @@
   },
   "devDependencies": {
     "@tsconfig/next": "^2.0.7",
-    "@types/node": "^26.6.11",
-    "@types/react": "^19.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "babel-plugin-react-compiler": "^1.0.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.3",
-    "oxlint": "^1.95.0",
-    "oxlint-tsgolint": "^7.0.2009",
-    "prettier": "^3.10.1",
-    "typescript": "^7.0.2"
+    "lint-staged": "^17.7.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
   }
 }
