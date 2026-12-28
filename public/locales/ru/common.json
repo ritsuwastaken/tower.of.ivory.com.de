@@ -36,6 +36,7 @@
         "weapons": "Оружие",
         "armor": "Броня",
         "miscellaneous": "Разное",
+        "exp": "Таблица опыта",
         "fileedit": "Редактор файлов"
     },
     "itemsPage": {
@@ -189,6 +190,11 @@
         "attack_effect": "Эффект атаки",
         "consume_type": "Тип использования",
         "etcitem_type": "Тип предмета"
+    },
+    "expPage": {
+        "levelColumn": "Уровень",
+        "totalColumn": "Всего опыта",
+        "nextColumn": "До следующего уровня"
     },
     "fileEdit": {
         "open": "Открыть файл",

@@ -36,6 +36,7 @@
         "weapons": "Weapons",
         "armor": "Armor",
         "miscellaneous": "Miscellaneous",
+        "exp": "Exp Table",
         "fileedit": "File Edit"
     },
     "itemsPage": {
@@ -189,6 +190,11 @@
         "attack_effect": "Attack effect",
         "consume_type": "Consumption type",
         "etcitem_type": "Item type"
+    },
+    "expPage": {
+        "levelColumn": "Level",
+        "totalColumn": "Total exp",
+        "nextColumn": "To next level"
     },
     "fileEdit": {
         "open": "Open file",

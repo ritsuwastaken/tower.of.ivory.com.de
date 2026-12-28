@@ -36,6 +36,7 @@
         "weapons": "Armas",
         "armor": "Armadura",
         "miscellaneous": "Diversos",
+        "exp": "Tabela de EXP",
         "fileedit": "Editar ficheiro"
     },
     "itemsPage": {
@@ -189,6 +190,11 @@
         "attack_effect": "Efeito de ataque",
         "consume_type": "Tipo de consumo",
         "etcitem_type": "Tipo de item"
+    },
+    "expPage": {
+        "levelColumn": "Nível",
+        "totalColumn": "EXP total",
+        "nextColumn": "Até ao próximo nível"
     },
     "fileEdit": {
         "open": "Abrir ficheiro",

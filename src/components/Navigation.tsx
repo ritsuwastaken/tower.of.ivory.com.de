@@ -17,6 +17,7 @@ const navigationItems = [
     path: '/etc',
     translationKey: 'navigation.miscellaneous',
   },
+  { path: '/exp', translationKey: 'navigation.exp' },
   { path: '/fileedit', translationKey: 'navigation.fileedit', beta: true },
 ]
 

@@ -1,5 +1,6 @@
 import { useFormatColumnName } from '@/hooks/useFormatColumnName'
 import { SortConfig } from '@/utils/pagination'
+import { updateSearchParams } from '@/utils/updateSearchParams'
 import { useCatalogSearchParams } from '@/components/SearchParamsBoundary'
 import {
   startTransition,
@@ -38,17 +39,6 @@ export function useDataTable<T>({
     defaultColumnVisibility,
   )
 
-  const updateParams = (update: (params: URLSearchParams) => void) => {
-    const params = new URLSearchParams(window.location.search)
-    update(params)
-    const query = params.toString()
-    window.history.replaceState(
-      null,
-      '',
-      `${window.location.pathname}${query ? `?${query}` : ''}${window.location.hash}`,
-    )
-  }
-
   const handleSort = (column: keyof T) => {
     startTransition(() => {
       addTransitionType('table-sort')
@@ -68,18 +58,18 @@ export function useDataTable<T>({
   )
 
   const handleViewModeChange = (mode: 'table' | 'grid') => {
-    updateParams((params) => params.set('view', mode))
+    updateSearchParams((params) => params.set('view', mode))
   }
 
   const handlePageChange = (page: number) => {
-    updateParams((params) => {
+    updateSearchParams((params) => {
       if (page > 1) params.set('page', String(page))
       else params.delete('page')
     })
   }
 
   const handleSearchChange = (value: string) => {
-    updateParams((params) => {
+    updateSearchParams((params) => {
       if (value) params.set('search', value)
       else params.delete('search')
       params.delete('page')
@@ -87,7 +77,7 @@ export function useDataTable<T>({
   }
 
   const handleResetFilters = () => {
-    updateParams((params) => {
+    updateSearchParams((params) => {
       params.delete('search')
       params.delete('page')
     })

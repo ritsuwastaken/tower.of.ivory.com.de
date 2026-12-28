@@ -36,6 +36,7 @@
         "weapons": "Waffen",
         "armor": "Rüstung",
         "miscellaneous": "Verschiedenes",
+        "exp": "EP-Tabelle",
         "fileedit": "Datei bearbeiten"
     },
     "itemsPage": {
@@ -189,6 +190,11 @@
         "attack_effect": "Angriffseffekt",
         "consume_type": "Verbrauchstyp",
         "etcitem_type": "Gegenstandstyp"
+    },
+    "expPage": {
+        "levelColumn": "Stufe",
+        "totalColumn": "EP gesamt",
+        "nextColumn": "Bis zur nächsten Stufe"
     },
     "fileEdit": {
         "open": "Datei öffnen",
