@@ -50,18 +50,18 @@ skill_begin	skill_id = 16	skill_level = 23	name = [Mortal Blow]	desc = [Attempts
 skill_begin	skill_id = 16	skill_level = 24	name = [Mortal Blow]	desc = [Attempts strong critical attack. Available with daggers only.]	skill_end
 skill_begin	skill_id = 21	skill_level = 1	name = [Poison Recovery]	desc = [Self-cures poison. Intensity less than 3.]	skill_end
 skill_begin	skill_id = 21	skill_level = 2	name = [Poison Recovery]	desc = [Self-cures poison. Intensity less than 7.]	skill_end
-skill_begin	skill_id = 28	skill_level = 1	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 655.]	skill_end
-skill_begin	skill_id = 28	skill_level = 2	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 678.]	skill_end
-skill_begin	skill_id = 28	skill_level = 3	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 702.]	skill_end
-skill_begin	skill_id = 28	skill_level = 4	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 752.]	skill_end
-skill_begin	skill_id = 28	skill_level = 5	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 777.]	skill_end
-skill_begin	skill_id = 28	skill_level = 6	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 803.]	skill_end
-skill_begin	skill_id = 28	skill_level = 7	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 855.]	skill_end
-skill_begin	skill_id = 28	skill_level = 8	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 882.]	skill_end
-skill_begin	skill_id = 28	skill_level = 9	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 909.]	skill_end
-skill_begin	skill_id = 28	skill_level = 10	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 965.]	skill_end
-skill_begin	skill_id = 28	skill_level = 11	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 993.]	skill_end
-skill_begin	skill_id = 28	skill_level = 12	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 1021.]	skill_end
+skill_begin	skill_id = 28	skill_level = 1	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 405.]	skill_end
+skill_begin	skill_id = 28	skill_level = 2	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 425.]	skill_end
+skill_begin	skill_id = 28	skill_level = 3	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 450.]	skill_end
+skill_begin	skill_id = 28	skill_level = 4	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 500.]	skill_end
+skill_begin	skill_id = 28	skill_level = 5	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 520.]	skill_end
+skill_begin	skill_id = 28	skill_level = 6	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 550.]	skill_end
+skill_begin	skill_id = 28	skill_level = 7	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 600.]	skill_end
+skill_begin	skill_id = 28	skill_level = 8	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 630.]	skill_end
+skill_begin	skill_id = 28	skill_level = 9	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 655.]	skill_end
+skill_begin	skill_id = 28	skill_level = 10	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 700.]	skill_end
+skill_begin	skill_id = 28	skill_level = 11	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 720.]	skill_end
+skill_begin	skill_id = 28	skill_level = 12	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 750.]	skill_end
 skill_begin	skill_id = 28	skill_level = 13	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 1078.]	skill_end
 skill_begin	skill_id = 28	skill_level = 14	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 1107.]	skill_end
 skill_begin	skill_id = 28	skill_level = 15	name = [Hate]	desc = [Provokes opponent's desire to attack. Power 1136.]	skill_end
@@ -896,27 +896,27 @@ skill_begin	skill_id = 1111	skill_level = 1	name = [Summon Kat the Cat]	desc = [
 skill_begin	skill_id = 1111	skill_level = 2	name = [Summon Kat the Cat]	desc = [Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 4 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]]	skill_end
 skill_begin	skill_id = 1111	skill_level = 3	name = [Summon Kat the Cat]	desc = [Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 5 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]]	skill_end
 skill_begin	skill_id = 1111	skill_level = 4	name = [Summon Kat the Cat]	desc = [Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 7 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]]	skill_end
-skill_begin	skill_id = 1111	skill_level = 5	name = [Summon Kat the Cat]	desc = [Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 9 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]]	skill_end
-skill_begin	skill_id = 1111	skill_level = 6	name = [Summon Kat the Cat]	desc = [Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 11 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]]	skill_end
-skill_begin	skill_id = 1111	skill_level = 7	name = [Summon Kat the Cat]	desc = [Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 12 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]]	skill_end
-skill_begin	skill_id = 1111	skill_level = 8	name = [Summon Kat the Cat]	desc = [Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 16 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]]	skill_end
-skill_begin	skill_id = 1111	skill_level = 9	name = [Summon Kat the Cat]	desc = [Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 17 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]]	skill_end
-skill_begin	skill_id = 1126	skill_level = 1	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 21.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 2	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 22.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 3	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 25.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 4	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 26.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 5	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 29.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 6	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 30.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 7	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 33.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 8	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 35.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 9	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 37.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 10	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 39.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 11	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 41.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 12	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 43.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 13	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 45.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 14	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 47.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 15	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 49.]	skill_end
-skill_begin	skill_id = 1126	skill_level = 16	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 51.]	skill_end
+skill_begin	skill_id = 1111	skill_level = 5	name = [Summon Kat the Cat]	desc = [Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 8 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]]	skill_end
+skill_begin	skill_id = 1111	skill_level = 6	name = [Summon Kat the Cat]	desc = [Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 9 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]]	skill_end
+skill_begin	skill_id = 1111	skill_level = 7	name = [Summon Kat the Cat]	desc = [Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 10 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]]	skill_end
+skill_begin	skill_id = 1111	skill_level = 8	name = [Summon Kat the Cat]	desc = [Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 12 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]]	skill_end
+skill_begin	skill_id = 1111	skill_level = 9	name = [Summon Kat the Cat]	desc = [Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 14 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]]	skill_end
+skill_begin	skill_id = 1126	skill_level = 1	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 41.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 2	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 44.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 3	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 48.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 4	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 51.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 5	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 55.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 6	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. Power 59.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 7	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 5. MP regen power 63.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 8	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 5. MP regen power 67.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 9	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 6. MP regen power 71.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 10	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 6. MP regen power 75.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 11	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 79.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 12	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 83.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 13	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 87.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 14	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 93.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 15	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 97.]	skill_end
+skill_begin	skill_id = 1126	skill_level = 16	name = [Servitor Recharge]	desc = [Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 102.]	skill_end
 skill_begin	skill_id = 1127	skill_level = 1	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 145.]	skill_end
 skill_begin	skill_id = 1127	skill_level = 2	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 162.]	skill_end
 skill_begin	skill_id = 1127	skill_level = 3	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 181.]	skill_end
@@ -929,21 +929,21 @@ skill_begin	skill_id = 1127	skill_level = 9	name = [Servitor Heal]	desc = [Recov
 skill_begin	skill_id = 1127	skill_level = 10	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 333.]	skill_end
 skill_begin	skill_id = 1127	skill_level = 11	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 347.]	skill_end
 skill_begin	skill_id = 1127	skill_level = 12	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 361.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 13	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 404.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 14	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 419.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 15	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 434.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 16	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 465.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 17	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 481.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 18	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 496.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 19	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 528.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 20	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 544.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 21	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 561.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 22	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 593.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 23	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 609.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 24	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 626.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 25	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 658.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 26	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 674.]	skill_end
-skill_begin	skill_id = 1127	skill_level = 27	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 690.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 13	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 450.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 14	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 470.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 15	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 490.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 16	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 520.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 17	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 540.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 18	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 560.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 19	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 580.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 20	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 620.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 21	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 650.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 22	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 675.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 23	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 695.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 24	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 715.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 25	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 735.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 26	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 755.]	skill_end
+skill_begin	skill_id = 1127	skill_level = 27	name = [Servitor Heal]	desc = [Recovers servitor’s HP. Power 785.]	skill_end
 skill_begin	skill_id = 1144	skill_level = 1	name = [Fast Servitor]	desc = [Temporarily increases servitor’s  Speed and Evasion. Intensity 1.]	skill_end
 skill_begin	skill_id = 1144	skill_level = 2	name = [Fast Servitor]	desc = [Temporarily increases servitor’s  Speed and Evasion. Intensity 2.]	skill_end
 skill_begin	skill_id = 1144	skill_level = 3	name = [Fast Servitor]	desc = [Temporarily increases servitor’s  Speed and Evasion. Intensity 3.]	skill_end
@@ -1007,6 +1007,11 @@ skill_begin	skill_id = 1178	skill_level = 8	name = [Twister]	desc = [The blades 
 skill_begin	skill_id = 1181	skill_level = 1	name = [Flame Strike]	desc = [Toss flame that causes wide area to catch fire. Power 13.]	skill_end
 skill_begin	skill_id = 1181	skill_level = 2	name = [Flame Strike]	desc = [Toss flame that causes wide area to catch fire. Power 16.]	skill_end
 skill_begin	skill_id = 1181	skill_level = 3	name = [Flame Strike]	desc = [Toss flame that causes wide area to catch fire. Power 19.]	skill_end
+skill_begin	skill_id = 1181	skill_level = 4	name = [Flame Strike]	desc = [Toss flame that causes wide area to catch fire. Power 26.]	skill_end
+skill_begin	skill_id = 1181	skill_level = 5	name = [Flame Strike]	desc = [Toss flame that causes wide area to catch fire. Power 29.]	skill_end
+skill_begin	skill_id = 1181	skill_level = 6	name = [Flame Strike]	desc = [Toss flame that causes wide area to catch fire. Power 33.]	skill_end
+skill_begin	skill_id = 1181	skill_level = 7	name = [Flame Strike]	desc = [Toss flame that causes wide area to catch fire. Power 36.]	skill_end
+skill_begin	skill_id = 1181	skill_level = 8	name = [Flame Strike]	desc = [Toss flame that causes wide area to catch fire. Power 39.]	skill_end
 skill_begin	skill_id = 1182	skill_level = 1	name = [Resist Aqua]	desc = [Temporarily increases the target's resistance to water.]	skill_end
 skill_begin	skill_id = 1182	skill_level = 2	name = [Resist Aqua]	desc = [Temporarily increases the target's resistance to water.]	skill_end
 skill_begin	skill_id = 1182	skill_level = 3	name = [Resist Aqua]	desc = [Temporarily increases the target's resistance to water.]	skill_end
@@ -1110,8 +1115,8 @@ skill_begin	skill_id = 1220	skill_level = 8	name = [Blaze]	desc = [Causes body t
 skill_begin	skill_id = 1222	skill_level = 1	name = [Curse Chaos]	desc = [Curses to lower accuracy temporarily. Intensity 1.]	skill_end
 skill_begin	skill_id = 1222	skill_level = 2	name = [Curse Chaos]	desc = [Curses to lower accuracy temporarily. Intensity 2.]	skill_end
 skill_begin	skill_id = 1222	skill_level = 3	name = [Curse Chaos]	desc = [Curses to lower accuracy temporarily. Intensity 3.]	skill_end
-skill_begin	skill_id = 1223	skill_level = 1	name = [Surrender To Earth]	desc = [Temporarily decreases resistance to holding mental skills. Intensity 1.]	skill_end
-skill_begin	skill_id = 1223	skill_level = 2	name = [Surrender To Earth]	desc = [Temporarily decreases resistance to holding mental skills. Intensity 2.]	skill_end
+skill_begin	skill_id = 1223	skill_level = 1	name = [Surrender To Earth]	desc = [Temporarily decreases resistance to Earth debuff and attack skills. Intensity 1.]	skill_end
+skill_begin	skill_id = 1223	skill_level = 2	name = [Surrender To Earth]	desc = [Temporarily decreases resistance to Earth debuff and attack skills. Intensity 2.]	skill_end
 skill_begin	skill_id = 1224	skill_level = 1	name = [Surrender To Poison]	desc = [Temporarily decreases resistance to poison. Intensity 1.]	skill_end
 skill_begin	skill_id = 1224	skill_level = 2	name = [Surrender To Poison]	desc = [Temporarily decreases resistance to poison. Intensity 2.]	skill_end
 skill_begin	skill_id = 148	skill_level = 1	name = [Vital Force]	desc = [Heals quickly when sitting down.]	skill_end
@@ -1149,6 +1154,7 @@ skill_begin	skill_id = 1035	skill_level = 2	name = [Mental Shield]	desc = [Incre
 skill_begin	skill_id = 1035	skill_level = 3	name = [Mental Aegis]	desc = [Increases resistance against hold and sleep. Intensity. Intensity 3.                   ]	skill_end
 skill_begin	skill_id = 1035	skill_level = 4	name = [Mental Aegis]	desc = [Increases resistance against hold and sleep. Intensity. Intensity 4.                   ]	skill_end
 skill_begin	skill_id = 247	skill_level = 1	name = [Build Headquarters]	desc = [A technique used to build a headquarters during a siege used to help the recovery of one’s forces and to send troops up to the front line. This skill can be used only once per each castle siege. It consumes 300 gemstones of C grade.]	skill_end
+skill_begin	skill_id = 247	skill_level = 2	name = [Build Headquarters x2]	desc = [A technique used to build a headquarters with x2 Health Points, during a siege used to help the recovery of one’s forces and to send troops up to the front line. This skill can be used only once per each castle siege. It consumes 400 gemstones of C grade.]	skill_end
 skill_begin	skill_id = 2	skill_level = 1	name = [Confusion]	desc = [Confuses enemy and alters its attack target.]	skill_end
 skill_begin	skill_id = 2	skill_level = 2	name = [Confusion]	desc = [Confuses enemy and alters its attack target.]	skill_end
 skill_begin	skill_id = 2	skill_level = 3	name = [Confusion]	desc = [Confuses enemy and alters its attack target.]	skill_end
@@ -1263,8 +1269,8 @@ skill_begin	skill_id = 54	skill_level = 32	name = [Force Blaster]	desc = [Emits 
 skill_begin	skill_id = 54	skill_level = 33	name = [Force Blaster]	desc = [Emits force and strikes a long-distance enemy. Available with combat weapons only. Power 1220.]	skill_end
 skill_begin	skill_id = 76	skill_level = 1	name = [Totem Spirit Bear]	desc = [Projects into bear’s spirit. Moving speed decreases and attack power increases.]	skill_end
 skill_begin	skill_id = 83	skill_level = 1	name = [Totem Spirit Wolf]	desc = [Projects into wolf’s spirit. Moving Speed and Magic Defence increases.]	skill_end
-skill_begin	skill_id = 94	skill_level = 1	name = [Rage]	desc = [Evasion and defense decrease instantly while attack powers increase.]	skill_end
-skill_begin	skill_id = 94	skill_level = 2	name = [Rage]	desc = [Evasion and defense decrease instantly while attack powers increase.]	skill_end
+skill_begin	skill_id = 94	skill_level = 1	name = [Rage]	desc = [Evasion and defense decrease instantly while attack powers and accuracy increase.]	skill_end
+skill_begin	skill_id = 94	skill_level = 2	name = [Rage]	desc = [Evasion and defense decrease instantly while attack powers and accuracy increase.]	skill_end
 skill_begin	skill_id = 95	skill_level = 1	name = [Cripple]	desc = [Slows moving speed down. Available with combat weapons only. Intensity 1.]	skill_end
 skill_begin	skill_id = 95	skill_level = 2	name = [Cripple]	desc = [Slows moving speed down. Available with combat weapons only. Intensity 2.]	skill_end
 skill_begin	skill_id = 95	skill_level = 3	name = [Cripple]	desc = [Slows moving speed down. Available with combat weapons only. Intensity 3.]	skill_end
@@ -1640,47 +1646,47 @@ skill_begin	skill_id = 1128	skill_level = 1	name = [Summon Shadow]	desc = [Summo
 skill_begin	skill_id = 1128	skill_level = 2	name = [Summon Shadow]	desc = [Summons a Shadow. In order to summon it, 4 Crystals: D Grade are needed. 30% of one’s acquired Exp will be consumed.]	skill_end
 skill_begin	skill_id = 1128	skill_level = 3	name = [Summon Shadow]	desc = [Summons a Shadow. In order to summon it, 5 Crystals: D Grade are needed. 30% of one’s acquired Exp will be consumed.]	skill_end
 skill_begin	skill_id = 1128	skill_level = 4	name = [Summon Shadow]	desc = [Summons a Shadow. In order to summon it, 7 Crystals: D Grade are needed. 30% of one’s acquired Exp will be consumed.]	skill_end
-skill_begin	skill_id = 1128	skill_level = 5	name = [Summon Shadow]	desc = [Summons a Shadow. In order to summon it, 9 Crystals: D Grade are needed. 30% of one’s acquired Exp will be consumed.]	skill_end
-skill_begin	skill_id = 1128	skill_level = 6	name = [Summon Shadow]	desc = [Summons a Shadow. In order to summon it, 11 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp.]	skill_end
-skill_begin	skill_id = 1128	skill_level = 7	name = [Summon Shadow]	desc = [Summons a Shadow. In order to summon it, 12 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp.]	skill_end
-skill_begin	skill_id = 1128	skill_level = 8	name = [Summon Shadow]	desc = [Summons a Shadow. In order to summon it, 16 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp.]	skill_end
-skill_begin	skill_id = 1128	skill_level = 9	name = [Summon Shadow]	desc = [Summons a Shadow. In order to summon it, 17 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp.]	skill_end
+skill_begin	skill_id = 1128	skill_level = 5	name = [Summon Shadow]	desc = [Summons a Shadow. In order to summon it, 8 Crystals: D Grade are needed. 30% of one’s acquired Exp will be consumed.]	skill_end
+skill_begin	skill_id = 1128	skill_level = 6	name = [Summon Shadow]	desc = [Summons a Shadow. In order to summon it, 9 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp.]	skill_end
+skill_begin	skill_id = 1128	skill_level = 7	name = [Summon Shadow]	desc = [Summons a Shadow. In order to summon it, 10 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp.]	skill_end
+skill_begin	skill_id = 1128	skill_level = 8	name = [Summon Shadow]	desc = [Summons a Shadow. In order to summon it, 12 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp.]	skill_end
+skill_begin	skill_id = 1128	skill_level = 9	name = [Summon Shadow]	desc = [Summons a Shadow. In order to summon it, 14 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp.]	skill_end
 skill_begin	skill_id = 1225	skill_level = 1	name = [Summon Mew the Cat]	desc = [Summons a cute cat. Cat assists combat using attack magic. Crystal needed when summoning - 1 D grade crystals.]	skill_end
 skill_begin	skill_id = 1225	skill_level = 2	name = [Summon Mew the Cat]	desc = [Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 1 Crystal: D Grade is needed. Consumes 90% of one's acquired Exp.]	skill_end
 skill_begin	skill_id = 1225	skill_level = 3	name = [Summon Mew the Cat]	desc = [Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 1 Crystal: D Grade is needed. Consumes 90% of one's acquired Exp.]	skill_end
 skill_begin	skill_id = 1225	skill_level = 4	name = [Summon Mew the Cat]	desc = [Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 2 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
-skill_begin	skill_id = 1225	skill_level = 5	name = [Summon Mew the Cat]	desc = [Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 4 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
-skill_begin	skill_id = 1225	skill_level = 6	name = [Summon Mew the Cat]	desc = [Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 5 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
-skill_begin	skill_id = 1225	skill_level = 7	name = [Summon Mew the Cat]	desc = [Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 6 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
-skill_begin	skill_id = 1225	skill_level = 8	name = [Summon Mew the Cat]	desc = [Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 8 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
-skill_begin	skill_id = 1225	skill_level = 9	name = [Summon Mew the Cat]	desc = [Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 9 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
+skill_begin	skill_id = 1225	skill_level = 5	name = [Summon Mew the Cat]	desc = [Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 3 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
+skill_begin	skill_id = 1225	skill_level = 6	name = [Summon Mew the Cat]	desc = [Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 4 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
+skill_begin	skill_id = 1225	skill_level = 7	name = [Summon Mew the Cat]	desc = [Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 5 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
+skill_begin	skill_id = 1225	skill_level = 8	name = [Summon Mew the Cat]	desc = [Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 6 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
+skill_begin	skill_id = 1225	skill_level = 9	name = [Summon Mew the Cat]	desc = [Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 7 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
 skill_begin	skill_id = 1226	skill_level = 1	name = [Summon Unicorn Boxer]	desc = [Summons a unicorn. Unicorn supplements MP. Crystal needed when summoning - 3 D grade crystals.]	skill_end
 skill_begin	skill_id = 1226	skill_level = 2	name = [Summon Unicorn Boxer]	desc = [Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 4 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.]	skill_end
 skill_begin	skill_id = 1226	skill_level = 3	name = [Summon Unicorn Boxer]	desc = [Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 5 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.]	skill_end
 skill_begin	skill_id = 1226	skill_level = 4	name = [Summon Unicorn Boxer]	desc = [Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 7 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.]	skill_end
-skill_begin	skill_id = 1226	skill_level = 5	name = [Summon Unicorn Boxer]	desc = [Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 9 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.]	skill_end
-skill_begin	skill_id = 1226	skill_level = 6	name = [Summon Unicorn Boxer]	desc = [Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 11 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.]	skill_end
-skill_begin	skill_id = 1226	skill_level = 7	name = [Summon Unicorn Boxer]	desc = [Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 12 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.]	skill_end
-skill_begin	skill_id = 1226	skill_level = 8	name = [Summon Unicorn Boxer]	desc = [Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 16 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.]	skill_end
-skill_begin	skill_id = 1226	skill_level = 9	name = [Summon Unicorn Boxer]	desc = [Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 17 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.]	skill_end
+skill_begin	skill_id = 1226	skill_level = 5	name = [Summon Unicorn Boxer]	desc = [Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 8 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.]	skill_end
+skill_begin	skill_id = 1226	skill_level = 6	name = [Summon Unicorn Boxer]	desc = [Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 9 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.]	skill_end
+skill_begin	skill_id = 1226	skill_level = 7	name = [Summon Unicorn Boxer]	desc = [Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 10 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.]	skill_end
+skill_begin	skill_id = 1226	skill_level = 8	name = [Summon Unicorn Boxer]	desc = [Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 12 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.]	skill_end
+skill_begin	skill_id = 1226	skill_level = 9	name = [Summon Unicorn Boxer]	desc = [Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 14 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.]	skill_end
 skill_begin	skill_id = 1227	skill_level = 1	name = [Summon Unicorn Mirage]	desc = [Summons a unicorn. Unicorn assists combat using attack magic. Crystal needed when summoning - 1 D grade crystals.]	skill_end
 skill_begin	skill_id = 1227	skill_level = 2	name = [Summon Unicorn Mirage]	desc = [Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 1 Crystal: D Grade is needed. Consumes 90% of one's acquired Exp.]	skill_end
 skill_begin	skill_id = 1227	skill_level = 3	name = [Summon Unicorn Mirage]	desc = [Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 1 Crystal: D Grade is needed. Consumes 90% of one's acquired Exp.]	skill_end
 skill_begin	skill_id = 1227	skill_level = 4	name = [Summon Unicorn Mirage]	desc = [Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 2 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
-skill_begin	skill_id = 1227	skill_level = 5	name = [Summon Unicorn Mirage]	desc = [Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 4 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
-skill_begin	skill_id = 1227	skill_level = 6	name = [Summon Unicorn Mirage]	desc = [Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 5 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
-skill_begin	skill_id = 1227	skill_level = 7	name = [Summon Unicorn Mirage]	desc = [Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 6 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
-skill_begin	skill_id = 1227	skill_level = 8	name = [Summon Unicorn Mirage]	desc = [Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 8 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
-skill_begin	skill_id = 1227	skill_level = 9	name = [Summon Unicorn Mirage]	desc = [Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 9 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
+skill_begin	skill_id = 1227	skill_level = 5	name = [Summon Unicorn Mirage]	desc = [Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 3 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
+skill_begin	skill_id = 1227	skill_level = 6	name = [Summon Unicorn Mirage]	desc = [Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 4 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
+skill_begin	skill_id = 1227	skill_level = 7	name = [Summon Unicorn Mirage]	desc = [Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 5 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
+skill_begin	skill_id = 1227	skill_level = 8	name = [Summon Unicorn Mirage]	desc = [Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 6 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
+skill_begin	skill_id = 1227	skill_level = 9	name = [Summon Unicorn Mirage]	desc = [Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 7 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.]	skill_end
 skill_begin	skill_id = 1228	skill_level = 1	name = [Summon Silhouette]	desc = [Summons a shadow. Shadow assists combat using attack magic. Crystal needed when summoning - 1 D grade crystals.]	skill_end
 skill_begin	skill_id = 1228	skill_level = 2	name = [Summon Silhouette]	desc = [Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 1 Crystal: D Grade is needed. 90% of one's acquired Exp gets consumed.]	skill_end
 skill_begin	skill_id = 1228	skill_level = 3	name = [Summon Silhouette]	desc = [Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 1 Crystal: D Grade is needed. 90% of one's acquired Exp gets consumed.]	skill_end
 skill_begin	skill_id = 1228	skill_level = 4	name = [Summon Silhouette]	desc = [Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 2 Crystals: D Grade are needed. 90% of one's acquired Exp gets consumed.]	skill_end
-skill_begin	skill_id = 1228	skill_level = 5	name = [Summon Silhouette]	desc = [Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 4 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.]	skill_end
-skill_begin	skill_id = 1228	skill_level = 6	name = [Summon Silhouette]	desc = [Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 5 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.]	skill_end
-skill_begin	skill_id = 1228	skill_level = 7	name = [Summon Silhouette]	desc = [Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 6 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.]	skill_end
-skill_begin	skill_id = 1228	skill_level = 8	name = [Summon Silhouette]	desc = [Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 8 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.]	skill_end
-skill_begin	skill_id = 1228	skill_level = 9	name = [Summon Silhouette]	desc = [Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 9 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.]	skill_end
+skill_begin	skill_id = 1228	skill_level = 5	name = [Summon Silhouette]	desc = [Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 3 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.]	skill_end
+skill_begin	skill_id = 1228	skill_level = 6	name = [Summon Silhouette]	desc = [Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 4 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.]	skill_end
+skill_begin	skill_id = 1228	skill_level = 7	name = [Summon Silhouette]	desc = [Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 5 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.]	skill_end
+skill_begin	skill_id = 1228	skill_level = 8	name = [Summon Silhouette]	desc = [Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 6 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.]	skill_end
+skill_begin	skill_id = 1228	skill_level = 9	name = [Summon Silhouette]	desc = [Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 7 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.]	skill_end
 skill_begin	skill_id = 42	skill_level = 1	name = [Sweeper]	desc = [When used on corpses of monsters that have been spoiled, you can acquire extra items.]	skill_end
 skill_begin	skill_id = 254	skill_level = 1	name = [Spoil]	desc = [Enables player to cause internal change in monster and use sweeper skill.]	skill_end
 skill_begin	skill_id = 254	skill_level = 2	name = [Spoil]	desc = [Enables player to cause internal change in monster and use sweeper skill.]	skill_end
@@ -1690,10 +1696,12 @@ skill_begin	skill_id = 254	skill_level = 5	name = [Spoil]	desc = [Enables player
 skill_begin	skill_id = 254	skill_level = 6	name = [Spoil]	desc = [Enables player to cause internal change in monster and use sweeper skill.]	skill_end
 skill_begin	skill_id = 254	skill_level = 7	name = [Spoil]	desc = [Enables player to cause internal change in monster and use sweeper skill.]	skill_end
 skill_begin	skill_id = 254	skill_level = 8	name = [Spoil]	desc = [Enables player to cause internal change in monster and use sweeper skill.]	skill_end
-skill_begin	skill_id = 110	skill_level = 1	name = [Ultimate Defence]	desc = [Greatly increases Physical and Magical Defense, but Speed, Attack Speed, Attack Power is reduced.]	skill_end
-skill_begin	skill_id = 110	skill_level = 2	name = [Ultimate Defence]	desc = [Greatly increases Physical and Magical Defense, but Attack Speed, Attack Power is reduced.]	skill_end
+skill_begin	skill_id = 110	skill_level = 1	name = [Ultimate Defence]	desc = [Greatly increases Physical and Magical defense, but Speed, Attack Speed, Attack Power is reduced.]	skill_end
+skill_begin	skill_id = 110	skill_level = 2	name = [Ultimate Defence]	desc = [Greatly increases Physical and Magical defense, but Attack Speed, Attack Power is reduced.]	skill_end
+skill_begin	skill_id = 110	skill_level = 3	name = [Ultimate Defence]	desc = [Greatly increases Physical and Magical defense, resistance to shock, but Attack Speed, Attack Power is reduced.]	skill_end
 skill_begin	skill_id = 111	skill_level = 1	name = [Ultimate Evasion]	desc = [Instantly increases evasion  and casting speed increased. 20 sec.]	skill_end
 skill_begin	skill_id = 111	skill_level = 2	name = [Ultimate Evasion]	desc = [Instantly increases evasion  and casting speed increased. 40 sec.]	skill_end
+skill_begin	skill_id = 111	skill_level = 3	name = [Ultimate Elven Evasion]	desc = [A special skill for agile elves with increased cooldown reduction and casting speed. Instantly increases evasion and casting speed increased. 40 sec.]	skill_end
 skill_begin	skill_id = 255	skill_level = 1	name = [Power Smash]	desc = [Gathers power to hit hard. Available with swords and blunts only. Power 90. Over-hit available.]	skill_end
 skill_begin	skill_id = 255	skill_level = 2	name = [Power Smash]	desc = [Gathers power to hit hard. Available with swords and blunts only. Power 97. Over-hit available.]	skill_end
 skill_begin	skill_id = 255	skill_level = 3	name = [Power Smash]	desc = [Gathers power to hit hard. Available with swords and blunts only. Power 105. Over-hit available.]	skill_end
@@ -1748,42 +1756,42 @@ skill_begin	skill_id = 1229	skill_level = 6	name = [Chant of Life]	desc = [Quick
 skill_begin	skill_id = 1229	skill_level = 7	name = [Chant of Life]	desc = [Quickly recovers party member’s HP.             ]	skill_end
 skill_begin	skill_id = 1229	skill_level = 8	name = [Chant of Life]	desc = [Quickly recovers party member’s HP.            ]	skill_end
 skill_begin	skill_id = 1229	skill_level = 9	name = [Chant of Life]	desc = [Quickly recovers party member’s HP.             ]	skill_end
-skill_begin	skill_id = 1	skill_level = 1	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 190. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 2	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 197. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 3	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 205. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 4	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 223. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 5	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 232. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 6	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 243. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 7	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 265. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 8	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 277. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 9	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 291. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 10	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 319. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 11	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 335. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 12	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 351. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 13	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 387. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 14	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 406. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 15	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 426. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 16	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 531. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 17	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 558. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 18	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 586. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 19	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 616. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 20	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 647. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 21	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 679. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 22	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 712. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 23	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 747. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 24	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 783. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 25	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 821. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 26	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 860. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 27	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 900. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 28	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 942. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 29	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 985. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 30	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 1029. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 31	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 1074. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 32	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 1121. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 33	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 1169. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 34	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 1218. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 35	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 1269. Over-hit available.]	skill_end
-skill_begin	skill_id = 1	skill_level = 36	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 1320. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 1	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 190. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 2	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 197. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 3	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 205. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 4	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 223. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 5	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 232. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 6	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 243. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 7	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 265. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 8	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 277. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 9	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 291. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 10	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 319. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 11	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 335. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 12	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 351. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 13	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 387. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 14	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 406. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 15	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 426. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 16	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 531. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 17	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 558. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 18	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 586. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 19	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 616. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 20	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 647. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 21	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 679. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 22	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 712. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 23	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 747. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 24	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 783. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 25	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 821. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 26	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 860. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 27	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 900. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 28	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 942. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 29	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 985. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 30	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 1029. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 31	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 1074. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 32	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 1121. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 33	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 1169. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 34	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 1218. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 35	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 1269. Over-hit available.]	skill_end
+skill_begin	skill_id = 1	skill_level = 36	name = [Triple Slash]	desc = [Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 1320. Over-hit available.]	skill_end
 skill_begin	skill_id = 5	skill_level = 1	name = [Double Sonic Slash]	desc = [Charge blade beam and swing hard. Available with double-blades. Need to charge blades until level 2. Power 918.]	skill_end
 skill_begin	skill_id = 5	skill_level = 2	name = [Double Sonic Slash]	desc = [Charge blade beam and swing hard. Available with double-blades. Need to charge blades until level 2. Power 971.]	skill_end
 skill_begin	skill_id = 5	skill_level = 3	name = [Double Sonic Slash]	desc = [Charge blade beam and swing hard. Available with double-blades. Need to charge blades until level 2. Power 1025.]	skill_end
@@ -1820,18 +1828,18 @@ skill_begin	skill_id = 6	skill_level = 18	name = [Sonic Blaster]	desc = [Require
 skill_begin	skill_id = 6	skill_level = 19	name = [Sonic Blaster]	desc = [Requires at least 1 charge. Emits blade beam to strike a long-distant enemy. After use, your running speed and attack speed increases for a short time. Available with blades, blunts and double-blades. Power 959.]	skill_end
 skill_begin	skill_id = 6	skill_level = 20	name = [Sonic Blaster]	desc = [Requires at least 1 charge. Emits blade beam to strike a long-distant enemy. After use, your running speed and attack speed increases for a short time. Available with blades, blunts and double-blades. Power 1002.]	skill_end
 skill_begin	skill_id = 6	skill_level = 21	name = [Sonic Blaster]	desc = [Requires at least 1 charge. Emits blade beam to strike a long-distant enemy. After use, your running speed and attack speed increases for a short time. Available with blades, blunts and double-blades. Power 1046.]	skill_end
-skill_begin	skill_id = 7	skill_level = 1	name = [Sonic Storm]	desc = [Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 155.]	skill_end
-skill_begin	skill_id = 7	skill_level = 2	name = [Sonic Storm]	desc = [Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 163.]	skill_end
-skill_begin	skill_id = 7	skill_level = 3	name = [Sonic Storm]	desc = [Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 172.]	skill_end
-skill_begin	skill_id = 7	skill_level = 4	name = [Sonic Storm]	desc = [Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 181.]	skill_end
-skill_begin	skill_id = 7	skill_level = 5	name = [Sonic Storm]	desc = [Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 190.]	skill_end
-skill_begin	skill_id = 7	skill_level = 6	name = [Sonic Storm]	desc = [Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 199.]	skill_end
-skill_begin	skill_id = 7	skill_level = 7	name = [Sonic Storm]	desc = [Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 209.]	skill_end
-skill_begin	skill_id = 7	skill_level = 8	name = [Sonic Storm]	desc = [Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 219.]	skill_end
-skill_begin	skill_id = 7	skill_level = 9	name = [Sonic Storm]	desc = [Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 229.]	skill_end
-skill_begin	skill_id = 7	skill_level = 10	name = [Sonic Storm]	desc = [Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 240.]	skill_end
-skill_begin	skill_id = 7	skill_level = 11	name = [Sonic Storm]	desc = [Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 251.]	skill_end
-skill_begin	skill_id = 7	skill_level = 12	name = [Sonic Storm]	desc = [Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 262.]	skill_end
+skill_begin	skill_id = 7	skill_level = 1	name = [Sonic Storm]	desc = [Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-endes weapons. Power 155.]	skill_end
+skill_begin	skill_id = 7	skill_level = 2	name = [Sonic Storm]	desc = [Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-endes weapons. Power 163.]	skill_end
+skill_begin	skill_id = 7	skill_level = 3	name = [Sonic Storm]	desc = [Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 172.]	skill_end
+skill_begin	skill_id = 7	skill_level = 4	name = [Sonic Storm]	desc = [Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 181.]	skill_end
+skill_begin	skill_id = 7	skill_level = 5	name = [Sonic Storm]	desc = [Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 190.]	skill_end
+skill_begin	skill_id = 7	skill_level = 6	name = [Sonic Storm]	desc = [Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 199.]	skill_end
+skill_begin	skill_id = 7	skill_level = 7	name = [Sonic Storm]	desc = [Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 209.]	skill_end
+skill_begin	skill_id = 7	skill_level = 8	name = [Sonic Storm]	desc = [Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 219.]	skill_end
+skill_begin	skill_id = 7	skill_level = 9	name = [Sonic Storm]	desc = [Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 229.]	skill_end
+skill_begin	skill_id = 7	skill_level = 10	name = [Sonic Storm]	desc = [Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 240.]	skill_end
+skill_begin	skill_id = 7	skill_level = 11	name = [Sonic Storm]	desc = [Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 251.]	skill_end
+skill_begin	skill_id = 7	skill_level = 12	name = [Sonic Storm]	desc = [Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 262.]	skill_end
 skill_begin	skill_id = 8	skill_level = 1	name = [Focus Sonic]	desc = [Charge beam. Possible until level 1.]	skill_end
 skill_begin	skill_id = 8	skill_level = 2	name = [Focus Sonic]	desc = [Charge beam. Possible until level 2.]	skill_end
 skill_begin	skill_id = 8	skill_level = 3	name = [Focus Sonic]	desc = [Charge beam. Possible until level 3.]	skill_end
@@ -2008,7 +2016,7 @@ skill_begin	skill_id = 36	skill_level = 25	name = [Whirlwind]	desc = [Uses a spe
 skill_begin	skill_id = 36	skill_level = 26	name = [Whirlwind]	desc = [Uses a spear to inflict damage on the enemies around you. Available when equipped with spears. Power 1557. Over-hit available.]	skill_end
 skill_begin	skill_id = 36	skill_level = 27	name = [Whirlwind]	desc = [Uses a spear to inflict damage on the enemies around you. Available when equipped with spears. Power 1611. Over-hit available.]	skill_end
 skill_begin	skill_id = 36	skill_level = 28	name = [Whirlwind]	desc = [Uses a spear to inflict damage on the enemies around you. Available when equipped with spears. Power 1666. Over-hit available.]	skill_end
-skill_begin	skill_id = 44	skill_level = 1	name = [Remedy]	desc = [Heals your Bleeding, Poison, Root effects. Intensity less than 3.]	skill_end
+skill_begin	skill_id = 44	skill_level = 1	name = [Remedy]	desc = [Heals your Bleeding, Poison, Root effects. Intensity less than 5.]	skill_end
 skill_begin	skill_id = 44	skill_level = 2	name = [Remedy]	desc = [Heals your Bleeding, Poison, Root effects. Intensity less than 7.]	skill_end
 skill_begin	skill_id = 46	skill_level = 1	name = [Life Scavenge]	desc = [Drains HP from corpses.]	skill_end
 skill_begin	skill_id = 46	skill_level = 2	name = [Life Scavenge]	desc = [Drains HP from corpses.]	skill_end
@@ -2038,20 +2046,20 @@ skill_begin	skill_id = 48	skill_level = 18	name = [Thunder Storm]	desc = [Inflic
 skill_begin	skill_id = 48	skill_level = 19	name = [Thunder Storm]	desc = [Inflicts damage to an enemy and puts it into shock. Available when equipped with spears. Power 320. Over-hit available.]	skill_end
 skill_begin	skill_id = 48	skill_level = 20	name = [Thunder Storm]	desc = [Inflicts damage to an enemy and puts it into shock. Available when equipped with spears. Power 334. Over-hit available.]	skill_end
 skill_begin	skill_id = 48	skill_level = 21	name = [Thunder Storm]	desc = [Inflicts damage to an enemy and puts it into shock. Available when equipped with spears. Power 349. Over-hit available.]	skill_end
-skill_begin	skill_id = 49	skill_level = 1	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 950.]	skill_end
-skill_begin	skill_id = 49	skill_level = 2	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1050.]	skill_end
-skill_begin	skill_id = 49	skill_level = 3	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1150.]	skill_end
-skill_begin	skill_id = 49	skill_level = 4	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1250.]	skill_end
-skill_begin	skill_id = 49	skill_level = 5	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1350.]	skill_end
-skill_begin	skill_id = 49	skill_level = 6	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1450.]	skill_end
-skill_begin	skill_id = 49	skill_level = 7	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1550.]	skill_end
-skill_begin	skill_id = 49	skill_level = 8	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1650.]	skill_end
-skill_begin	skill_id = 49	skill_level = 9	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1750.]	skill_end
-skill_begin	skill_id = 49	skill_level = 10	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1850.]	skill_end
-skill_begin	skill_id = 49	skill_level = 11	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1950.]	skill_end
-skill_begin	skill_id = 49	skill_level = 12	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 2050.]	skill_end
-skill_begin	skill_id = 49	skill_level = 13	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 2150.]	skill_end
-skill_begin	skill_id = 49	skill_level = 14	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 2250.]	skill_end
+skill_begin	skill_id = 49	skill_level = 1	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 950.]	skill_end
+skill_begin	skill_id = 49	skill_level = 2	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1050.]	skill_end
+skill_begin	skill_id = 49	skill_level = 3	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1150.]	skill_end
+skill_begin	skill_id = 49	skill_level = 4	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1250.]	skill_end
+skill_begin	skill_id = 49	skill_level = 5	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1350.]	skill_end
+skill_begin	skill_id = 49	skill_level = 6	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1450.]	skill_end
+skill_begin	skill_id = 49	skill_level = 7	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1550.]	skill_end
+skill_begin	skill_id = 49	skill_level = 8	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1650.]	skill_end
+skill_begin	skill_id = 49	skill_level = 9	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1750.]	skill_end
+skill_begin	skill_id = 49	skill_level = 10	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1850.]	skill_end
+skill_begin	skill_id = 49	skill_level = 11	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1950.]	skill_end
+skill_begin	skill_id = 49	skill_level = 12	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 2050.]	skill_end
+skill_begin	skill_id = 49	skill_level = 13	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 2150.]	skill_end
+skill_begin	skill_id = 49	skill_level = 14	name = [Sunstroke]	desc = [Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 2250.]	skill_end
 skill_begin	skill_id = 51	skill_level = 1	name = [Lure]	desc = [Quietly lures an enemy.]	skill_end
 skill_begin	skill_id = 60	skill_level = 1	name = [Fake Death]	desc = [Makes PC play dead and makes the enemy unable to attack. Continuously consumes MP.]	skill_end
 skill_begin	skill_id = 65	skill_level = 1	name = [Horror]	desc = [Makes enemy fearful and run away.]	skill_end
@@ -2074,14 +2082,15 @@ skill_begin	skill_id = 72	skill_level = 3	name = [Iron Will]	desc = [Temporarily
 skill_begin	skill_id = 75	skill_level = 1	name = [Detect Insect Weakness]	desc = [Temporarily increases attack power against insects.]	skill_end
 skill_begin	skill_id = 80	skill_level = 1	name = [Detect Monster Weakness]	desc = [Temporarily increases attack power against beasts.]	skill_end
 skill_begin	skill_id = 81	skill_level = 1	name = [Deadly Punch]	desc = [Inflicts greater damage by using own HP. Becomes shocked after attack, during which your MP is restored. Available with combat weapons only. Power 3664. Over-hit available.]	skill_end
-skill_begin	skill_id = 84	skill_level = 1	name = [Poison Blade Dance]	desc = [Perform your last dance. Temporarily poisons all enemies around you, dealing poison damage, reducing M.Atk, P.Atk. Available when equipped with double-blades.]	skill_end
+skill_begin	skill_id = 84	skill_level = 1	name = [Poison Blade Dance]	desc = [Perform your last dance. Temporarily poisons all enemies around you, dealing poison damage, reducing M.Atk, P.Atk. Available when equipped with double-blades. Power 1600.]	skill_end
+skill_begin	skill_id = 84	skill_level = 2	name = [Poison Blade Dance]	desc = [Perform your last dance. Temporarily poisons all enemies around you, dealing poison damage, reducing M.Atk, P.Atk. Available when equipped with double-blades. Power 2000.]	skill_end
 skill_begin	skill_id = 86	skill_level = 1	name = [Reflect Damage]	desc = [Returns part of the damage inflicted by the enemy. Intensity 1.]	skill_end
 skill_begin	skill_id = 86	skill_level = 2	name = [Reflect Damage]	desc = [Returns part of the damage inflicted by the enemy. Intensity 2.]	skill_end
 skill_begin	skill_id = 86	skill_level = 3	name = [Reflect Damage]	desc = [Returns part of the damage inflicted by the enemy. Intensity 3.]	skill_end
 skill_begin	skill_id = 87	skill_level = 1	name = [Detect Animal Weakness]	desc = [Temporarily increases attack power against animals.]	skill_end
 skill_begin	skill_id = 88	skill_level = 1	name = [Detect  Dragon Weakness]	desc = [Temporarily increases attack power against dragons.]	skill_end
-skill_begin	skill_id = 97	skill_level = 1	name = [Sanctuary]	desc = [Temporarily increases your resistance to all types of control, your M. Def,  Bow Resistance and Speed are increased. Intensity 1.]	skill_end
-skill_begin	skill_id = 97	skill_level = 2	name = [Sanctuary]	desc = [Temporarily increases your resistance to all types of control, your M. Def,  Bow Resistance and Speed are increased. Intensity 2.]	skill_end
+skill_begin	skill_id = 97	skill_level = 1	name = [Sanctuary]	desc = [Temporarily increases your resistance to all types of control, your M. Def,  Bow Resistance and Speed are increased. Activation removes root. Intensity 1.]	skill_end
+skill_begin	skill_id = 97	skill_level = 2	name = [Sanctuary]	desc = [Temporarily increases your resistance to all types of control, your M. Def,  Bow Resistance and Speed are increased. Activation removes root. Intensity 2.]	skill_end
 skill_begin	skill_id = 98	skill_level = 1	name = [Sword Symphony]	desc = [The enemy is enchanted by your voice and slows down his pace. It temporarily reduces the movement speed of everyone around.]	skill_end
 skill_begin	skill_id = 103	skill_level = 1	name = [Corpse Plague]	desc = [Causes dead bodies to fume poison. Intensity 5.]	skill_end
 skill_begin	skill_id = 103	skill_level = 2	name = [Corpse Plague]	desc = [Causes dead bodies to fume poison. Intensity 6.]	skill_end
@@ -2094,9 +2103,9 @@ skill_begin	skill_id = 116	skill_level = 1	name = [Howl]	desc = [Decreases the a
 skill_begin	skill_id = 116	skill_level = 2	name = [Howl]	desc = [Decreases the attack power of the enemies around. Intensity 2.]	skill_end
 skill_begin	skill_id = 122	skill_level = 5	name = [Surrender to megafire]	desc = [Fire resist decreased.]	skill_end
 skill_begin	skill_id = 122	skill_level = 6	name = [Surrender to megafire]	desc = [Fire resist decreased.]	skill_end
-skill_begin	skill_id = 123	skill_level = 1	name = [Spirit Barrier]	desc = [Temporarily increases magic resistance. Intensity 1.]	skill_end
-skill_begin	skill_id = 123	skill_level = 2	name = [Spirit Barrier]	desc = [Temporarily increases magic resistance. Intensity 2.]	skill_end
-skill_begin	skill_id = 123	skill_level = 3	name = [Spirit Barrier]	desc = [Temporarily increases magic resistance. Intensity 3.]	skill_end
+skill_begin	skill_id = 123	skill_level = 1	name = [Spirit Barrier]	desc = [Temporarily increases magic resistance. Intensity 2.]	skill_end
+skill_begin	skill_id = 123	skill_level = 2	name = [Spirit Barrier]	desc = [Temporarily increases magic resistance. Intensity 3.]	skill_end
+skill_begin	skill_id = 123	skill_level = 3	name = [Spirit Barrier]	desc = [Temporarily increases magic resistance. Intensity 4.]	skill_end
 skill_begin	skill_id = 127	skill_level = 1	name = [Hamstring]	desc = [Decreases moving speed, and also reduces the enemy's physical attack. Intensity 1.]	skill_end
 skill_begin	skill_id = 127	skill_level = 2	name = [Hamstring]	desc = [Decreases moving speed, and also reduces the enemy's physical attack. Intensity 2.]	skill_end
 skill_begin	skill_id = 130	skill_level = 1	name = [Thrill Fight]	desc = [Temporarily increases movement / attack speed, however, it has an increased coldown.]	skill_end
@@ -2167,7 +2176,7 @@ skill_begin	skill_id = 190	skill_level = 28	name = [Fatal Strike]	desc = [Gather
 skill_begin	skill_id = 196	skill_level = 1	name = [Holy Blade]	desc = [Ability to attack with sacred power.]	skill_end
 skill_begin	skill_id = 197	skill_level = 1	name = [Holy Armor]	desc = [Increases defense against undead monsters.]	skill_end
 skill_begin	skill_id = 197	skill_level = 2	name = [Holy Armor]	desc = [Increases defense against undead monsters.]	skill_end
-skill_begin	skill_id = 221	skill_level = 1	name = [Silent Move]	desc = [Disables preemptive attacks from enemies. Continuously consumes MP.]	skill_end
+skill_begin	skill_id = 221	skill_level = 1	name = [Silent Move]	desc = [Disables preemptive attacks from enemies. Speed Decreases. Continuously consumes MP.]	skill_end
 skill_begin	skill_id = 222	skill_level = 1	name = [Fist Fury]	desc = [Greatly increases attack speed. Continuously consumes HP.]	skill_end
 skill_begin	skill_id = 258	skill_level = 1	name = [Light Armor Mastery]	desc = [Increases P. Def, Cast spd, Atk spd and MP recovery, Agility, also root/sleep resist by 10% when wearing light equipment]	skill_end
 skill_begin	skill_id = 258	skill_level = 2	name = [Light Armor Mastery]	desc = [Increases P. Def, Cast spd, Atk spd and MP recovery, Agility, also root/sleep resist by 10% when wearing light equipment]	skill_end
@@ -2284,7 +2293,8 @@ skill_begin	skill_id = 276	skill_level = 1	name = [Dance of Concentration]	desc 
 skill_begin	skill_id = 277	skill_level = 1	name = [Dance of Light]	desc = [Temporarily Holy Attack to party's. Continuous dance consumes more MP. Requires dual-blades.]	skill_end
 skill_begin	skill_id = 278	skill_level = 1	name = [Summon Viper Cubic]	desc = [Summons a Cubic, which poisons enemies. Summoning Crystal - 2 Grade Ds.]	skill_end
 skill_begin	skill_id = 278	skill_level = 2	name = [Summon Viper Cubic]	desc = [Summons a Cubic, which poisons enemies. Summoning Crystal - 3 Grade Ds.]	skill_end
-skill_begin	skill_id = 279	skill_level = 1	name = [Lightening Strike]	desc = [Inflicts damage to an enemy with a lightning bolt, and paralyzes. Power 82.]	skill_end
+skill_begin	skill_id = 279	skill_level = 1	name = [Lightening Strike]	desc = [Inflicts damage to an enemy with a lightning bolt, and paralyzes. Power 70.]	skill_end
+skill_begin	skill_id = 279	skill_level = 2	name = [Lightening Strike]	desc = [Inflicts damage to an enemy with a lightning bolt, and paralyzes. Power 82.]	skill_end
 skill_begin	skill_id = 280	skill_level = 1	name = [Burning Fist]	desc = [Throws an iron punch with the power of fire. Available with combat weapons only. Power 431. Over-hit available.]	skill_end
 skill_begin	skill_id = 280	skill_level = 2	name = [Burning Fist]	desc = [Throws an iron punch with the power of fire. Available with combat weapons only. Power 458. Over-hit available.]	skill_end
 skill_begin	skill_id = 280	skill_level = 3	name = [Burning Fist]	desc = [Throws an iron punch with the power of fire. Available with combat weapons only. Power 486. Over-hit available.]	skill_end
@@ -2337,7 +2347,7 @@ skill_begin	skill_id = 1004	skill_level = 3	name = [Wisdom of Paagrio]	desc = [T
 skill_begin	skill_id = 1008	skill_level = 1	name = [Glory of Paagrio]	desc = [Temporarily increases clan member’s magic defense. Intensity 1.                 ]	skill_end
 skill_begin	skill_id = 1008	skill_level = 2	name = [Glory of Paagrio]	desc = [Temporarily increases clan member’s magic defense. Intensity 2.                 ]	skill_end
 skill_begin	skill_id = 1008	skill_level = 3	name = [Glory of Paagrio]	desc = [Temporarily increases clan member’s magic defense. Intensity 3.                 ]	skill_end
-skill_begin	skill_id = 1018	skill_level = 1	name = [Purify]	desc = [Heals paralysis. Also, poison / bleeding / Root / Sleep / Hex with the intensity of under 3.          ]	skill_end
+skill_begin	skill_id = 1018	skill_level = 1	name = [Purify]	desc = [Heals paralysis. Also, poison / bleeding / Root / Sleep / Hex with the intensity of under 5.          ]	skill_end
 skill_begin	skill_id = 1018	skill_level = 2	name = [Purify]	desc = [Heals paralysis. Also, poison / bleeding / Root / Sleep / Hex with the intensity of under 7.          ]	skill_end
 skill_begin	skill_id = 1020	skill_level = 1	name = [Vitalize]	desc = [Recovers HP and heals poison or bleeding spells under intensity 3. Power 440.]	skill_end
 skill_begin	skill_id = 1020	skill_level = 2	name = [Vitalize]	desc = [Recovers HP and heals poison or bleeding spells under intensity 3. Power 454.]	skill_end
@@ -2393,22 +2403,22 @@ skill_begin	skill_id = 1074	skill_level = 1	name = [Surrender To Wind]	desc = [T
 skill_begin	skill_id = 1074	skill_level = 2	name = [Surrender To Wind]	desc = [Temporarily decreases resistance to wind.]	skill_end
 skill_begin	skill_id = 1086	skill_level = 1	name = [Haste]	desc = [Temporarily increases Attack speed. Intensity 1.                        ]	skill_end
 skill_begin	skill_id = 1086	skill_level = 2	name = [Haste]	desc = [Temporarily increases Attack speed. Intensity 2.                        ]	skill_end
-skill_begin	skill_id = 1104	skill_level = 1	name = [Seal of Winter]	desc = [Decreases surrounding enemy’s attack/casting speed  Intensity 5%]	skill_end
-skill_begin	skill_id = 1104	skill_level = 2	name = [Seal of Winter]	desc = [Decreases surrounding enemy’s attack/casting speed. Intensity 10%]	skill_end
-skill_begin	skill_id = 1104	skill_level = 3	name = [Seal of Winter]	desc = [Decreases surrounding enemy’s attack/casting speed. Intensity 15%]	skill_end
-skill_begin	skill_id = 1104	skill_level = 4	name = [Seal of Winter]	desc = [Decreases surrounding enemy’s attack/casting speed. Intensity 20%]	skill_end
-skill_begin	skill_id = 1104	skill_level = 5	name = [Seal of Winter]	desc = [Decreases surrounding enemy’s attack/casting speed. Intensity 25%]	skill_end
+skill_begin	skill_id = 1104	skill_level = 1	name = [Seal of Winter]	desc = [Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 1.]	skill_end
+skill_begin	skill_id = 1104	skill_level = 2	name = [Seal of Winter]	desc = [Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 2.]	skill_end
+skill_begin	skill_id = 1104	skill_level = 3	name = [Seal of Winter]	desc = [Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 3.]	skill_end
+skill_begin	skill_id = 1104	skill_level = 4	name = [Seal of Winter]	desc = [Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 4.]	skill_end
+skill_begin	skill_id = 1104	skill_level = 5	name = [Seal of Winter]	desc = [Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 5.]	skill_end
 skill_begin	skill_id = 1108	skill_level = 1	name = [Seal of Flame]	desc = [Causes enemies’ bodies to burst into flames. Intensity 5.]	skill_end
 skill_begin	skill_id = 1108	skill_level = 2	name = [Seal of Flame]	desc = [Causes enemies’ bodies to burst into flames. Intensity 6.]	skill_end
 skill_begin	skill_id = 1129	skill_level = 1	name = [Summon Reanimated Man]	desc = [Summons the raised dead. Summoning Crystal - 15 Grade Ds.]	skill_end
 skill_begin	skill_id = 1129	skill_level = 2	name = [Summon Reanimated Man]	desc = [Summons the raised dead. Summoning Crystal - 21 Grade Ds.]	skill_end
-skill_begin	skill_id = 1139	skill_level = 1	name = [Servitor Magic Shield]	desc = [Temporarily increases Servitor's M. Def. and Root / Sleep Resistance. Intensity 2.]	skill_end
-skill_begin	skill_id = 1139	skill_level = 2	name = [Servitor Magic Shield]	desc = [Temporarily increases Servitor's M. Def. and Root / Sleep Resistance. Intensity 3.]	skill_end
-skill_begin	skill_id = 1139	skill_level = 3	name = [Servitor Magic Shield]	desc = [Temporarily increases Servitor's M. Def. and Root / Sleep Resistance. Intensity 4.]	skill_end
-skill_begin	skill_id = 1140	skill_level = 1	name = [Servitor Physical Shield]	desc = [Temporarily increases Servitor's P. Def. and Bow Dmg. Resistance. Intensity 1.]	skill_end
-skill_begin	skill_id = 1140	skill_level = 2	name = [Servitor Physical Shield]	desc = [Temporarily increases Servitor's P. Def. and Bow Dmg. Resistance. Intensity 2.]	skill_end
-skill_begin	skill_id = 1140	skill_level = 3	name = [Servitor Physical Shield]	desc = [Temporarily increases Servitor's P. Def. and Bow Dmg. Resistance. Intensity 3.]	skill_end
-skill_begin	skill_id = 1140	skill_level = 4	name = [Servitor Physical Shield]	desc = [Temporarily increases Servitor's P. Def. and Bow Dmg. Resistance. Intensity 4.]	skill_end
+skill_begin	skill_id = 1139	skill_level = 1	name = [Servitor Magic Shield]	desc = [Temporarily increases Servitor's M. Def. and Root, Sleep, Anchor, Stun Resistance. Intensity 2.]	skill_end
+skill_begin	skill_id = 1139	skill_level = 2	name = [Servitor Magic Shield]	desc = [Temporarily increases Servitor's M. Def. and Root, Sleep, Anchor, Stun Resistance. Intensity 3.]	skill_end
+skill_begin	skill_id = 1139	skill_level = 3	name = [Servitor Magic Shield]	desc = [Temporarily increases Servitor's M. Def. and Root, Sleep, Anchor, Stun Resistance. Intensity 4.]	skill_end
+skill_begin	skill_id = 1140	skill_level = 1	name = [Servitor Physical Shield]	desc = [Temporarily increases Servitor's P. Def. Bow and Dagger Dmg. Resistance. Intensity 1.]	skill_end
+skill_begin	skill_id = 1140	skill_level = 2	name = [Servitor Physical Shield]	desc = [Temporarily increases Servitor's P. Def. Bow and Dagger Dmg. Resistance. Intensity 2.]	skill_end
+skill_begin	skill_id = 1140	skill_level = 3	name = [Servitor Physical Shield]	desc = [Temporarily increases Servitor's P. Def. Bow and Dagger Dmg. Resistance. Intensity 3.]	skill_end
+skill_begin	skill_id = 1140	skill_level = 4	name = [Servitor Physical Shield]	desc = [Temporarily increases Servitor's P. Def. Bow and Dagger Dmg. Resistance. Intensity 4.]	skill_end
 skill_begin	skill_id = 1141	skill_level = 1	name = [Servitor Haste]	desc = [Temporarily increases Servitor's Attack Speed and Accuracy. Intensity 1.]	skill_end
 skill_begin	skill_id = 1141	skill_level = 2	name = [Servitor Haste]	desc = [Temporarily increases Servitor's Attack Speed and Accuracy. Intensity 2.]	skill_end
 skill_begin	skill_id = 1141	skill_level = 3	name = [Servitor Haste]	desc = [Temporarily increases Servitor's Attack Speed and Accuracy. Intensity 3.]	skill_end
@@ -2487,7 +2497,8 @@ skill_begin	skill_id = 1232	skill_level = 1	name = [Blazing Skin]	desc = [Return
 skill_begin	skill_id = 1232	skill_level = 2	name = [Blazing Skin]	desc = [Returns part of the damage inflicted by the enemy. Intensity 2.]	skill_end
 skill_begin	skill_id = 1232	skill_level = 3	name = [Blazing Skin]	desc = [Returns part of the damage inflicted by the enemy. Intensity 3.]	skill_end
 skill_begin	skill_id = 1233	skill_level = 1	name = [Decay]	desc = [Deals earth magic damage and injects poisonous sand into the body. Power 45. Intensity 5.]	skill_end
-skill_begin	skill_id = 1233	skill_level = 2	name = [Decay]	desc = [Deals earth magic damage and injects poisonous sand into the body. Power 54. Intensity 6.]	skill_end
+skill_begin	skill_id = 1233	skill_level = 2	name = [Decay]	desc = [Deals earth magic damage and injects poisonous sand into the body. Power 54. Intensity 5.5.]	skill_end
+skill_begin	skill_id = 1233	skill_level = 3	name = [Decay]	desc = [Deals earth magic damage and injects poisonous sand into the body. Power 59. Intensity 6.]	skill_end
 skill_begin	skill_id = 1234	skill_level = 1	name = [Vampiric Claw]	desc = [Absorbs HP. Power 49.]	skill_end
 skill_begin	skill_id = 1234	skill_level = 2	name = [Vampiric Claw]	desc = [Absorbs HP. Power 52.]	skill_end
 skill_begin	skill_id = 1234	skill_level = 3	name = [Vampiric Claw]	desc = [Absorbs HP. Power 55.]	skill_end
@@ -2609,10 +2620,10 @@ skill_begin	skill_id = 1254	skill_level = 3	name = [Mass Resurrection]	desc = [R
 skill_begin	skill_id = 1254	skill_level = 4	name = [Mass Resurrection]	desc = [Resurrects clan members and restores about 40% of experience points.]	skill_end
 skill_begin	skill_id = 1255	skill_level = 1	name = [Party Recall]	desc = [Teleports clan members to village.]	skill_end
 skill_begin	skill_id = 1255	skill_level = 2	name = [Party Recall]	desc = [Fast teleports clan members to village.]	skill_end
-skill_begin	skill_id = 1256	skill_level = 1	name = [Heart of Paagrio ]	desc = [Rapidly recovers HP of clan members.                ]	skill_end
-skill_begin	skill_id = 1256	skill_level = 2	name = [Heart of Paagrio ]	desc = [Rapidly recovers HP of clan members.                ]	skill_end
-skill_begin	skill_id = 1256	skill_level = 3	name = [Heart of Paagrio ]	desc = [Rapidly recovers HP of clan members.                ]	skill_end
-skill_begin	skill_id = 1256	skill_level = 4	name = [Heart of Paagrio ]	desc = [Rapidly recovers HP of clan members.                ]	skill_end
+skill_begin	skill_id = 1256	skill_level = 1	name = [Heart of Paagrio ]	desc = [Rapidly restores clan members' HP. Your magical abilities are harder to interrupt. Additionally increases the p.def of magic-class equipment.               ]	skill_end
+skill_begin	skill_id = 1256	skill_level = 2	name = [Heart of Paagrio ]	desc = [Rapidly restores clan members' HP. Your magical abilities are harder to interrupt. Additionally increases the p.def of magic-class equipment.               ]	skill_end
+skill_begin	skill_id = 1256	skill_level = 3	name = [Heart of Paagrio ]	desc = [Rapidly restores clan members' HP. Your magical abilities are harder to interrupt. Additionally increases the p.def of magic-class equipment.               ]	skill_end
+skill_begin	skill_id = 1256	skill_level = 4	name = [Heart of Paagrio ]	desc = [Rapidly restores clan members' HP. Your magical abilities are harder to interrupt. Additionally increases the p.def of magic-class equipment.               ]	skill_end
 skill_begin	skill_id = 1257	skill_level = 1	name = [Decrease Weight]	desc = [Makes body lighter. Effect 1.]	skill_end
 skill_begin	skill_id = 1257	skill_level = 2	name = [Decrease Weight]	desc = [Makes body lighter. Effect 2.]	skill_end
 skill_begin	skill_id = 1257	skill_level = 3	name = [Decrease Weight]	desc = [Makes body lighter. Effect 3.]	skill_end
@@ -2643,9 +2654,9 @@ skill_begin	skill_id = 1259	skill_level = 2	name = [Resist Shock]	desc = [Gives 
 skill_begin	skill_id = 286	skill_level = 1	name = [Provoke]	desc = [Draws in monsters towards oneself from a large surrounding area.]	skill_end
 skill_begin	skill_id = 286	skill_level = 2	name = [Provoke]	desc = [Draws in monsters towards oneself from a large surrounding area.]	skill_end
 skill_begin	skill_id = 286	skill_level = 3	name = [Provoke]	desc = [Draws in monsters towards oneself from a large surrounding area.]	skill_end
-skill_begin	skill_id = 287	skill_level = 1	name = [Lionheart]	desc = [Greatly reduces the probability of falling into a state of paralysis, hold, sleep or shock during a short period of time. Effect 1]	skill_end
-skill_begin	skill_id = 287	skill_level = 2	name = [Lionheart]	desc = [Greatly reduces the probability of falling into a state of paralysis, hold, sleep or shock during a short period of time. Effect 2]	skill_end
-skill_begin	skill_id = 287	skill_level = 3	name = [Lionheart]	desc = [Greatly reduces the probability of falling into a state of paralysis, hold, sleep or shock during a short period of time. Effect 3]	skill_end
+skill_begin	skill_id = 287	skill_level = 1	name = [Lionheart]	desc = [Greatly reduces the probability of falling into a state of paralysis, hold, silence, sleep or shock during a short period of time. Effect 1]	skill_end
+skill_begin	skill_id = 287	skill_level = 2	name = [Lionheart]	desc = [Greatly reduces the probability of falling into a state of paralysis, hold, silence, sleep or shock during a short period of time. Effect 2]	skill_end
+skill_begin	skill_id = 287	skill_level = 3	name = [Lionheart]	desc = [Greatly reduces the probability of falling into a state of paralysis, hold, silence, sleep or shock during a short period of time. Effect 3]	skill_end
 skill_begin	skill_id = 288	skill_level = 1	name = [Guard Stance]	desc = [Increases P. Def. and the success rate of a shield defense, and also enhances incoming healing. MP will be consumed continuously.]	skill_end
 skill_begin	skill_id = 288	skill_level = 2	name = [Guard Stance]	desc = [Increases P. Def. and the success rate of a shield defense, and also enhances incoming healing. MP will be consumed continuously.]	skill_end
 skill_begin	skill_id = 288	skill_level = 3	name = [Guard Stance]	desc = [Increases P. Def. and the success rate of a shield defense, and also enhances incoming healing. MP will be consumed continuously.]	skill_end
@@ -3300,13 +3311,13 @@ skill_begin	skill_id = 4021	skill_level = 1	name = [none]	desc = [none]	skill_en
 skill_begin	skill_id = 4022	skill_level = 1	name = [none]	desc = [none]	skill_end
 skill_begin	skill_id = 4023	skill_level = 1	name = [none]	desc = [none]	skill_end
 skill_begin	skill_id = 4024	skill_level = 1	name = [none]	desc = [none]	skill_end
-skill_begin	skill_id = 4025	skill_level = 1	name = [none]	desc = [none]	skill_end
-skill_begin	skill_id = 4025	skill_level = 2	name = [none]	desc = [none]	skill_end
-skill_begin	skill_id = 4025	skill_level = 3	name = [none]	desc = [none]	skill_end
-skill_begin	skill_id = 4025	skill_level = 4	name = [none]	desc = [none]	skill_end
-skill_begin	skill_id = 4025	skill_level = 5	name = [none]	desc = [none]	skill_end
-skill_begin	skill_id = 4025	skill_level = 6	name = [none]	desc = [none]	skill_end
-skill_begin	skill_id = 4025	skill_level = 7	name = [none]	desc = [none]	skill_end
+skill_begin	skill_id = 4025	skill_level = 1	name = [Recharge]	desc = [none]	skill_end
+skill_begin	skill_id = 4025	skill_level = 2	name = [Recharge]	desc = [none]	skill_end
+skill_begin	skill_id = 4025	skill_level = 3	name = [Recharge]	desc = [none]	skill_end
+skill_begin	skill_id = 4025	skill_level = 4	name = [Recharge]	desc = [none]	skill_end
+skill_begin	skill_id = 4025	skill_level = 5	name = [Recharge]	desc = [none]	skill_end
+skill_begin	skill_id = 4025	skill_level = 6	name = [Recharge]	desc = [none]	skill_end
+skill_begin	skill_id = 4025	skill_level = 7	name = [Recharge]	desc = [none]	skill_end
 skill_begin	skill_id = 4026	skill_level = 1	name = [none]	desc = [none]	skill_end
 skill_begin	skill_id = 4027	skill_level = 1	name = [none]	desc = [none]	skill_end
 skill_begin	skill_id = 4028	skill_level = 1	name = [none]	desc = [none]	skill_end
@@ -3342,20 +3353,20 @@ skill_begin	skill_id = 4034	skill_level = 4	name = [Slow Power]	desc = [Temporar
 skill_begin	skill_id = 4034	skill_level = 5	name = [Slow Power]	desc = [Temporarily decreases one's moving speed. Intensity 3.]	skill_end
 skill_begin	skill_id = 4034	skill_level = 6	name = [Slow Power]	desc = [Temporarily decreases one's moving speed. Intensity 3.]	skill_end
 skill_begin	skill_id = 4034	skill_level = 7	name = [Slow Power]	desc = [Temporarily decreases one's moving speed. Intensity 3.]	skill_end
-skill_begin	skill_id = 4035	skill_level = 1	name = [Unheal Power]	desc = [HP decreases slowly. Intensity 2.]	skill_end
-skill_begin	skill_id = 4035	skill_level = 2	name = [Unheal Power]	desc = [HP decreases slowly. Intensity 3.]	skill_end
-skill_begin	skill_id = 4035	skill_level = 3	name = [Unheal Power]	desc = [HP decreases slowly. Intensity 4.]	skill_end
-skill_begin	skill_id = 4035	skill_level = 4	name = [Unheal Power]	desc = [HP decreases slowly. Intensity 5.]	skill_end
-skill_begin	skill_id = 4035	skill_level = 5	name = [Unheal Power]	desc = [HP decreases slowly. Intensity 6.]	skill_end
-skill_begin	skill_id = 4035	skill_level = 6	name = [Unheal Power]	desc = [HP decreases slowly. Intensity 7.]	skill_end
-skill_begin	skill_id = 4035	skill_level = 7	name = [Unheal Power]	desc = [HP decreases slowly. Intensity 8.]	skill_end
-skill_begin	skill_id = 4036	skill_level = 1	name = [Unheal Power]	desc = [HP decreases slowly. Intensity 2.]	skill_end
-skill_begin	skill_id = 4036	skill_level = 2	name = [Unheal Power]	desc = [HP decreases slowly. Intensity 3.]	skill_end
-skill_begin	skill_id = 4036	skill_level = 3	name = [Unheal Power]	desc = [HP decreases slowly. Intensity 4.]	skill_end
-skill_begin	skill_id = 4036	skill_level = 4	name = [Unheal Power]	desc = [HP decreases slowly. Intensity 5.]	skill_end
-skill_begin	skill_id = 4036	skill_level = 5	name = [Unheal Power]	desc = [HP decreases slowly. Intensity 6.]	skill_end
-skill_begin	skill_id = 4036	skill_level = 6	name = [Unheal Power]	desc = [HP decreases slowly. Intensity 7.]	skill_end
-skill_begin	skill_id = 4036	skill_level = 7	name = [Unheal Power]	desc = [HP decreases slowly. Intensity 8.]	skill_end
+skill_begin	skill_id = 4035	skill_level = 1	name = [Poison Attack]	desc = [HP decreases slowly. Intensity 2.]	skill_end
+skill_begin	skill_id = 4035	skill_level = 2	name = [Poison Attack]	desc = [HP decreases slowly. Intensity 3.]	skill_end
+skill_begin	skill_id = 4035	skill_level = 3	name = [Poison Attack]	desc = [HP decreases slowly. Intensity 4.]	skill_end
+skill_begin	skill_id = 4035	skill_level = 4	name = [Poison Attack]	desc = [HP decreases slowly. Intensity 5.]	skill_end
+skill_begin	skill_id = 4035	skill_level = 5	name = [Poison Attack]	desc = [HP decreases slowly. Intensity 6.]	skill_end
+skill_begin	skill_id = 4035	skill_level = 6	name = [Poison Attack]	desc = [HP decreases slowly. Intensity 7.]	skill_end
+skill_begin	skill_id = 4035	skill_level = 7	name = [Poison Attack]	desc = [HP decreases slowly. Intensity 8.]	skill_end
+skill_begin	skill_id = 4036	skill_level = 1	name = [Poison Attack]	desc = [HP decreases slowly. Intensity 2.]	skill_end
+skill_begin	skill_id = 4036	skill_level = 2	name = [Poison Attack]	desc = [HP decreases slowly. Intensity 3.]	skill_end
+skill_begin	skill_id = 4036	skill_level = 3	name = [Poison Attack]	desc = [HP decreases slowly. Intensity 4.]	skill_end
+skill_begin	skill_id = 4036	skill_level = 4	name = [Poison Attack]	desc = [HP decreases slowly. Intensity 5.]	skill_end
+skill_begin	skill_id = 4036	skill_level = 5	name = [Poison Attack]	desc = [HP decreases slowly. Intensity 6.]	skill_end
+skill_begin	skill_id = 4036	skill_level = 6	name = [Poison Attack]	desc = [HP decreases slowly. Intensity 7.]	skill_end
+skill_begin	skill_id = 4036	skill_level = 7	name = [Poison Attack]	desc = [HP decreases slowly. Intensity 8.]	skill_end
 skill_begin	skill_id = 4037	skill_level = 1	name = [Haste Decrease]	desc = [Temporarily decreases attack power. Intensity 1.]	skill_end
 skill_begin	skill_id = 4037	skill_level = 2	name = [Haste Decrease]	desc = [Temporarily decreases attack power. Intensity 2.]	skill_end
 skill_begin	skill_id = 4038	skill_level = 1	name = [Haste Decrease]	desc = [Temporarily decreases attack speed. Intensity 1.]	skill_end
@@ -3465,6 +3476,7 @@ skill_begin	skill_id = 4069	skill_level = 5	name = [none]	desc = [none]	skill_en
 skill_begin	skill_id = 4069	skill_level = 6	name = [none]	desc = [none]	skill_end
 skill_begin	skill_id = 4069	skill_level = 7	name = [none]	desc = [none]	skill_end
 skill_begin	skill_id = 4070	skill_level = 1	name = [Drop Attack Speed]	desc = [Temporarily decreases attack and casting speed. Intensity 5.                              ]	skill_end
+skill_begin	skill_id = 4070	skill_level = 2	name = [Drop Attack Speed]	desc = [Temporarily decreases attack and casting speed. Intensity 5.                              ]	skill_end
 skill_begin	skill_id = 4071	skill_level = 1	name = [Strong On]	desc = [none]	skill_end
 skill_begin	skill_id = 4072	skill_level = 1	name = [Shock Attack]	desc = [Fall into a shocked condition and can't move temporarily.]	skill_end
 skill_begin	skill_id = 4072	skill_level = 2	name = [Shock Attack]	desc = [Fall into a shocked condition and can't move temporarily.]	skill_end
@@ -3708,6 +3720,11 @@ skill_begin	skill_id = 3691	skill_level = 1	name = [Dwarven Bonus Shield]	desc =
 skill_begin	skill_id = 3692	skill_level = 1	name = [Lion Skin Set]	desc = [You have collected a full set. And now you have all its bonuses.]	skill_end
 skill_begin	skill_id = 3693	skill_level = 1	name = [Half Plate Bonus Shield]	desc = [You have collected a full set. And now you have all its bonuses.]	skill_end
 skill_begin	skill_id = 3694	skill_level = 1	name = [Plated Bonus Gloves]	desc = [You have collected a full set. And now you have all its bonuses.]	skill_end
+skill_begin	skill_id = 3010	skill_level = 1	name = [Ghost Shield Bonus]	desc = [You gain a bonus when wearing a shield.]	skill_end
+skill_begin	skill_id = 3011	skill_level = 1	name = [Shield of Solar Eclipse Bonus]	desc = [You gain a bonus when wearing a shield]	skill_end
+skill_begin	skill_id = 3012	skill_level = 1	name = [Ghost Heavy Set]	desc = [You have collected a full set. And now you have all its bonuses.]	skill_end
+skill_begin	skill_id = 3013	skill_level = 1	name = [Unicorn Leather Set]	desc = [You have collected a full set. And now you have all its bonuses.]	skill_end
+skill_begin	skill_id = 3014	skill_level = 1	name = [Solar Eclipse Set]	desc = [You have collected a full set. And now you have all its bonuses.]	skill_end
 skill_begin	skill_id = 3703	skill_level = 1	name = [Magical Blocking Threads]	desc = [If you try to cheat fate by using equipment that does not match your type - You will be punished by being entangled in a magical thread.\nThe Magic of the threads is so strong that you will feel a slowdown in Movement Speed and Attack Speed.]	skill_end
 skill_begin	skill_id = 3703	skill_level = 2	name = [Magical Blocking Threads]	desc = [If you try to cheat fate by using equipment that does not match your type - You will be punished by being entangled in a magical thread.\nThe Magic of the threads is so strong that you will feel a slowdown in Movement Speed and Attack Speed.]	skill_end
 skill_begin	skill_id = 3703	skill_level = 3	name = [Neon Magic Threads]	desc = [The Neon Threads try to hold you back, but the new forces of light that are opening up within you are so powerful that they break any magic that tries to be cast upon you.\nFrom now on, you are allowed to wear the Robe without penalty. Your light power has broken the Neon Thread.]	skill_end
@@ -3768,3 +3785,11 @@ skill_begin	skill_id = 3722	skill_level = 2	name = [Charmed Book]	desc = [Equipp
 skill_begin	skill_id = 3722	skill_level = 3	name = [Charmed Book]	desc = [Equipped with a magic book/dagger, your concentration effect and mana boost is increased. Intensity 3.]	skill_end
 skill_begin	skill_id = 3722	skill_level = 4	name = [Charmed Book]	desc = [Equipped with a magic book/dagger, your concentration effect and mana boost is increased. Intensity 4.]	skill_end
 skill_begin	skill_id = 3723	skill_level = 1	name = [Charmed Wand]	desc = [Equipped with a magic wand/sword that reduces the MP consumption of magic skills.]	skill_end
+skill_begin	 skill_id = 3007	 skill_level = 1	 name = [Web Protect]	 desc = [Shrouded in mystery.]	 skill_end
+skill_begin	 skill_id = 7050	 skill_level = 1	 name = [Bandit Stronghold Immobilize]	 desc = [Prevents movement for 3 seconds while the Bandit Stronghold entry period is in progress.]	 skill_end
+skill_begin	skill_id = 3008	skill_level = 1	name = [Death Whisper Boost]	desc = [Restores lost critical hit power while a bow and dagger are equipped.]	skill_end
+skill_begin	skill_id = 3009	skill_level = 1	name = [Agility Boost]	desc = [Restores lost agility power.]	skill_end
+skill_begin	skill_id = 3015	skill_level = 1	name = [Jewerly boost]	desc = [Your jewelry provides additional power.]	skill_end
+skill_begin	skill_id = 3016	skill_level = 1	name = [Jewerly boost]	desc = [Your jewelry provides additional power.]	skill_end
+skill_begin	skill_id = 3017	skill_level = 1	name = [Jewerly boost]	desc = [Your jewelry provides additional power.]	skill_end
+skill_begin	skill_id = 3018	skill_level = 1	name = [Jewerly boost]	desc = [Your jewelry provides additional power.]	skill_end

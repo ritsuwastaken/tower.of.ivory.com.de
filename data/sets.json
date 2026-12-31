@@ -326,5 +326,36 @@
             "slamander_skin_mail",
             "slamander_skin_boots"
         ]
+    },
+    {
+        "id": "ghost_heavy_set",
+        "name": "Ghost Heavy Set",
+        "items": [
+            "red_flame_armor",
+            "red_flame_helmet",
+            "gauntlet_of_ghost",
+            "red_flame_boots"
+        ]
+    },
+    {
+        "id": "unicorn_leather_set",
+        "name": "Unicorn Leather Set",
+        "items": [
+            "unicorn_leather_mail",
+            "paradia_hood",
+            "gloves_of_phantom",
+            "forgotten_boots"
+        ]
+    },
+    {
+        "id": "solar_eclipse_set",
+        "name": "Solar Eclipse Set",
+        "items": [
+            "tunic_of_sola_eclipse",
+            "hose_of_sola_eclipse",
+            "hood_of_sola_eclipse",
+            "paagrio_hand",
+            "boots_of_sola_eclipse"
+        ]
     }
 ]

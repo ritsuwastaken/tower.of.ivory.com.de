@@ -1742,10 +1742,16 @@
     "hit_time": 4,
     "animation": "D",
     "cast_style": 1,
-    "bar_level_main": 2,
+    "bar_level_main": 1,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "bar_level_main": {
+        "old": 2,
+        "new": 1
+      }
+    },
     "name": "Poison Recovery",
     "description": "Self-cures poison. Intensity less than 7."
   },
@@ -1775,10 +1781,14 @@
       "animation": {
         "old": "C",
         "new": "L"
+      },
+      "description": {
+        "old": "Provokes opponent's desire to attack. Power 655.",
+        "new": "Provokes opponent's desire to attack. Power 405."
       }
     },
     "name": "Hate",
-    "description": "Provokes opponent's desire to attack. Power 655."
+    "description": "Provokes opponent's desire to attack. Power 405."
   },
   {
     "skill_id": 28,
@@ -1806,10 +1816,14 @@
       "animation": {
         "old": "C",
         "new": "L"
+      },
+      "description": {
+        "old": "Provokes opponent's desire to attack. Power 678.",
+        "new": "Provokes opponent's desire to attack. Power 425."
       }
     },
     "name": "Hate",
-    "description": "Provokes opponent's desire to attack. Power 678."
+    "description": "Provokes opponent's desire to attack. Power 425."
   },
   {
     "skill_id": 28,
@@ -1837,10 +1851,14 @@
       "animation": {
         "old": "C",
         "new": "L"
+      },
+      "description": {
+        "old": "Provokes opponent's desire to attack. Power 702.",
+        "new": "Provokes opponent's desire to attack. Power 450."
       }
     },
     "name": "Hate",
-    "description": "Provokes opponent's desire to attack. Power 702."
+    "description": "Provokes opponent's desire to attack. Power 450."
   },
   {
     "skill_id": 28,
@@ -1868,10 +1886,14 @@
       "animation": {
         "old": "C",
         "new": "L"
+      },
+      "description": {
+        "old": "Provokes opponent's desire to attack. Power 752.",
+        "new": "Provokes opponent's desire to attack. Power 500."
       }
     },
     "name": "Hate",
-    "description": "Provokes opponent's desire to attack. Power 752."
+    "description": "Provokes opponent's desire to attack. Power 500."
   },
   {
     "skill_id": 28,
@@ -1899,10 +1921,14 @@
       "animation": {
         "old": "C",
         "new": "L"
+      },
+      "description": {
+        "old": "Provokes opponent's desire to attack. Power 777.",
+        "new": "Provokes opponent's desire to attack. Power 520."
       }
     },
     "name": "Hate",
-    "description": "Provokes opponent's desire to attack. Power 777."
+    "description": "Provokes opponent's desire to attack. Power 520."
   },
   {
     "skill_id": 28,
@@ -1930,10 +1956,14 @@
       "animation": {
         "old": "C",
         "new": "L"
+      },
+      "description": {
+        "old": "Provokes opponent's desire to attack. Power 803.",
+        "new": "Provokes opponent's desire to attack. Power 550."
       }
     },
     "name": "Hate",
-    "description": "Provokes opponent's desire to attack. Power 803."
+    "description": "Provokes opponent's desire to attack. Power 550."
   },
   {
     "skill_id": 28,
@@ -1961,10 +1991,14 @@
       "animation": {
         "old": "C",
         "new": "L"
+      },
+      "description": {
+        "old": "Provokes opponent's desire to attack. Power 855.",
+        "new": "Provokes opponent's desire to attack. Power 600."
       }
     },
     "name": "Hate",
-    "description": "Provokes opponent's desire to attack. Power 855."
+    "description": "Provokes opponent's desire to attack. Power 600."
   },
   {
     "skill_id": 28,
@@ -1992,10 +2026,14 @@
       "animation": {
         "old": "C",
         "new": "L"
+      },
+      "description": {
+        "old": "Provokes opponent's desire to attack. Power 882.",
+        "new": "Provokes opponent's desire to attack. Power 630."
       }
     },
     "name": "Hate",
-    "description": "Provokes opponent's desire to attack. Power 882."
+    "description": "Provokes opponent's desire to attack. Power 630."
   },
   {
     "skill_id": 28,
@@ -2023,10 +2061,14 @@
       "animation": {
         "old": "C",
         "new": "L"
+      },
+      "description": {
+        "old": "Provokes opponent's desire to attack. Power 909.",
+        "new": "Provokes opponent's desire to attack. Power 655."
       }
     },
     "name": "Hate",
-    "description": "Provokes opponent's desire to attack. Power 909."
+    "description": "Provokes opponent's desire to attack. Power 655."
   },
   {
     "skill_id": 28,
@@ -2054,10 +2096,14 @@
       "animation": {
         "old": "C",
         "new": "L"
+      },
+      "description": {
+        "old": "Provokes opponent's desire to attack. Power 965.",
+        "new": "Provokes opponent's desire to attack. Power 700."
       }
     },
     "name": "Hate",
-    "description": "Provokes opponent's desire to attack. Power 965."
+    "description": "Provokes opponent's desire to attack. Power 700."
   },
   {
     "skill_id": 28,
@@ -2085,10 +2131,14 @@
       "animation": {
         "old": "C",
         "new": "L"
+      },
+      "description": {
+        "old": "Provokes opponent's desire to attack. Power 993.",
+        "new": "Provokes opponent's desire to attack. Power 720."
       }
     },
     "name": "Hate",
-    "description": "Provokes opponent's desire to attack. Power 993."
+    "description": "Provokes opponent's desire to attack. Power 720."
   },
   {
     "skill_id": 28,
@@ -2116,10 +2166,14 @@
       "animation": {
         "old": "C",
         "new": "L"
+      },
+      "description": {
+        "old": "Provokes opponent's desire to attack. Power 1021.",
+        "new": "Provokes opponent's desire to attack. Power 750."
       }
     },
     "name": "Hate",
-    "description": "Provokes opponent's desire to attack. Power 1021."
+    "description": "Provokes opponent's desire to attack. Power 750."
   },
   {
     "skill_id": 28,
@@ -5215,10 +5269,16 @@
     "hit_time": 4,
     "animation": "D",
     "cast_style": 1,
-    "bar_level_main": 2,
+    "bar_level_main": 1,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "bar_level_main": {
+        "old": 2,
+        "new": 1
+      }
+    },
     "name": "Cure Bleeding",
     "description": "Heals one's wounds. Intensity less than 7"
   },
@@ -24322,7 +24382,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 600,
+    "cast_range": 750,
     "skill_time": 4,
     "reuse_delay": 6,
     "abnormal_time": 1200,
@@ -24341,7 +24401,7 @@
       },
       "cast_range": {
         "old": 400,
-        "new": 600
+        "new": 750
       },
       "description": {
         "old": "Temporarily increases HP recovery speed. Effect 2.",
@@ -24361,7 +24421,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 600,
+    "cast_range": 750,
     "skill_time": 4,
     "reuse_delay": 6,
     "abnormal_time": 1200,
@@ -24380,7 +24440,7 @@
       },
       "cast_range": {
         "old": 400,
-        "new": 600
+        "new": 750
       },
       "description": {
         "old": "Temporarily increases HP recovery speed. Effect 3.",
@@ -26000,9 +26060,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 9 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]",
+        "new": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 8 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
+      }
+    },
     "name": "Summon Kat the Cat",
-    "description": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 9 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
+    "description": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 8 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
   },
   {
     "skill_id": 1111,
@@ -26025,9 +26091,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 11 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]",
+        "new": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 9 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
+      }
+    },
     "name": "Summon Kat the Cat",
-    "description": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 11 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
+    "description": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 9 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
   },
   {
     "skill_id": 1111,
@@ -26050,9 +26122,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 12 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]",
+        "new": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 10 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
+      }
+    },
     "name": "Summon Kat the Cat",
-    "description": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 12 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
+    "description": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 10 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
   },
   {
     "skill_id": 1111,
@@ -26075,9 +26153,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 16 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]",
+        "new": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 12 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
+      }
+    },
     "name": "Summon Kat the Cat",
-    "description": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 16 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
+    "description": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 12 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
   },
   {
     "skill_id": 1111,
@@ -26100,9 +26184,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 17 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]",
+        "new": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 14 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
+      }
+    },
     "name": "Summon Kat the Cat",
-    "description": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 17 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
+    "description": "Summons Kat the Cat who will provide an additional supply of MP.  When summoning it, 14 Crystals: D Grade are needed. Consumes 30% of one's acquired Exp.]"
   },
   {
     "skill_id": 1126,
@@ -26125,9 +26215,15 @@
     "bar_level_main": 1,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Recovers servitor’s MP. Power 21.",
+        "new": "Recovers servitor’s MP. Power 41."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 21."
+    "description": "Recovers servitor’s MP. Power 41."
   },
   {
     "skill_id": 1126,
@@ -26150,9 +26246,15 @@
     "bar_level_main": 1,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Recovers servitor’s MP. Power 22.",
+        "new": "Recovers servitor’s MP. Power 44."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 22."
+    "description": "Recovers servitor’s MP. Power 44."
   },
   {
     "skill_id": 1126,
@@ -26175,9 +26277,15 @@
     "bar_level_main": 2,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Recovers servitor’s MP. Power 25.",
+        "new": "Recovers servitor’s MP. Power 48."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 25."
+    "description": "Recovers servitor’s MP. Power 48."
   },
   {
     "skill_id": 1126,
@@ -26200,9 +26308,15 @@
     "bar_level_main": 2,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Recovers servitor’s MP. Power 26.",
+        "new": "Recovers servitor’s MP. Power 51."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 26."
+    "description": "Recovers servitor’s MP. Power 51."
   },
   {
     "skill_id": 1126,
@@ -26225,9 +26339,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Recovers servitor’s MP. Power 29.",
+        "new": "Recovers servitor’s MP. Power 55."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 29."
+    "description": "Recovers servitor’s MP. Power 55."
   },
   {
     "skill_id": 1126,
@@ -26250,14 +26370,20 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Recovers servitor’s MP. Power 30.",
+        "new": "Recovers servitor’s MP. Power 59."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 30."
+    "description": "Recovers servitor’s MP. Power 59."
   },
   {
     "skill_id": 1126,
     "skill_level": 7,
-    "icon": "icon.skill1126",
+    "icon": "icon.pet_recharge",
     "operate_type": 0,
     "is_magic": 1,
     "mp_consume": 67,
@@ -26275,14 +26401,24 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": "icon.skill1126",
+        "new": "icon.pet_recharge"
+      },
+      "description": {
+        "old": "Recovers servitor’s MP. Power 33.",
+        "new": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 5. MP regen power 63."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 33."
+    "description": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 5. MP regen power 63."
   },
   {
     "skill_id": 1126,
     "skill_level": 8,
-    "icon": "icon.skill1126",
+    "icon": "icon.pet_recharge",
     "operate_type": 0,
     "is_magic": 1,
     "mp_consume": 70,
@@ -26300,14 +26436,24 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": "icon.skill1126",
+        "new": "icon.pet_recharge"
+      },
+      "description": {
+        "old": "Recovers servitor’s MP. Power 35.",
+        "new": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 5. MP regen power 67."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 35."
+    "description": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 5. MP regen power 67."
   },
   {
     "skill_id": 1126,
     "skill_level": 9,
-    "icon": "icon.skill1126",
+    "icon": "icon.pet_recharge",
     "operate_type": 0,
     "is_magic": 1,
     "mp_consume": 74,
@@ -26325,14 +26471,24 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": "icon.skill1126",
+        "new": "icon.pet_recharge"
+      },
+      "description": {
+        "old": "Recovers servitor’s MP. Power 37.",
+        "new": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 6. MP regen power 71."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 37."
+    "description": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 6. MP regen power 71."
   },
   {
     "skill_id": 1126,
     "skill_level": 10,
-    "icon": "icon.skill1126",
+    "icon": "icon.pet_recharge",
     "operate_type": 0,
     "is_magic": 1,
     "mp_consume": 78,
@@ -26350,14 +26506,24 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": "icon.skill1126",
+        "new": "icon.pet_recharge"
+      },
+      "description": {
+        "old": "Recovers servitor’s MP. Power 39.",
+        "new": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 6. MP regen power 75."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 39."
+    "description": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 6. MP regen power 75."
   },
   {
     "skill_id": 1126,
     "skill_level": 11,
-    "icon": "icon.skill1126",
+    "icon": "icon.pet_recharge",
     "operate_type": 0,
     "is_magic": 1,
     "mp_consume": 82,
@@ -26375,14 +26541,24 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": "icon.skill1126",
+        "new": "icon.pet_recharge"
+      },
+      "description": {
+        "old": "Recovers servitor’s MP. Power 41.",
+        "new": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 79."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 41."
+    "description": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 79."
   },
   {
     "skill_id": 1126,
     "skill_level": 12,
-    "icon": "icon.skill1126",
+    "icon": "icon.pet_recharge",
     "operate_type": 0,
     "is_magic": 1,
     "mp_consume": 87,
@@ -26400,14 +26576,24 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": "icon.skill1126",
+        "new": "icon.pet_recharge"
+      },
+      "description": {
+        "old": "Recovers servitor’s MP. Power 43.",
+        "new": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 83."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 43."
+    "description": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 83."
   },
   {
     "skill_id": 1126,
     "skill_level": 13,
-    "icon": "icon.skill1126",
+    "icon": "icon.pet_recharge",
     "operate_type": 0,
     "is_magic": 1,
     "mp_consume": 90,
@@ -26425,14 +26611,24 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": "icon.skill1126",
+        "new": "icon.pet_recharge"
+      },
+      "description": {
+        "old": "Recovers servitor’s MP. Power 45.",
+        "new": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 87."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 45."
+    "description": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 87."
   },
   {
     "skill_id": 1126,
     "skill_level": 14,
-    "icon": "icon.skill1126",
+    "icon": "icon.pet_recharge",
     "operate_type": 0,
     "is_magic": 1,
     "mp_consume": 94,
@@ -26450,14 +26646,24 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": "icon.skill1126",
+        "new": "icon.pet_recharge"
+      },
+      "description": {
+        "old": "Recovers servitor’s MP. Power 47.",
+        "new": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 93."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 47."
+    "description": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 93."
   },
   {
     "skill_id": 1126,
     "skill_level": 15,
-    "icon": "icon.skill1126",
+    "icon": "icon.pet_recharge",
     "operate_type": 0,
     "is_magic": 1,
     "mp_consume": 98,
@@ -26475,14 +26681,24 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": "icon.skill1126",
+        "new": "icon.pet_recharge"
+      },
+      "description": {
+        "old": "Recovers servitor’s MP. Power 49.",
+        "new": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 97."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 49."
+    "description": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 97."
   },
   {
     "skill_id": 1126,
     "skill_level": 16,
-    "icon": "icon.skill1126",
+    "icon": "icon.pet_recharge",
     "operate_type": 0,
     "is_magic": 1,
     "mp_consume": 103,
@@ -26500,9 +26716,19 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 2,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": "icon.skill1126",
+        "new": "icon.pet_recharge"
+      },
+      "description": {
+        "old": "Recovers servitor’s MP. Power 51.",
+        "new": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 102."
+      }
+    },
     "name": "Servitor Recharge",
-    "description": "Recovers servitor’s MP. Power 51."
+    "description": "Recovers servitor’s MP. It also removes the negative effects of poisoning and bleeding, intensity 7. MP regen power 102."
   },
   {
     "skill_id": 1127,
@@ -26886,7 +27112,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -26901,7 +27127,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -26910,10 +27136,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 404.",
+        "new": "Recovers servitor’s HP. Power 450."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 404."
+    "description": "Recovers servitor’s HP. Power 450."
   },
   {
     "skill_id": 1127,
@@ -26925,7 +27155,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -26940,7 +27170,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -26949,10 +27179,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 419.",
+        "new": "Recovers servitor’s HP. Power 470."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 419."
+    "description": "Recovers servitor’s HP. Power 470."
   },
   {
     "skill_id": 1127,
@@ -26964,7 +27198,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -26979,7 +27213,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -26988,10 +27222,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 434.",
+        "new": "Recovers servitor’s HP. Power 490."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 434."
+    "description": "Recovers servitor’s HP. Power 490."
   },
   {
     "skill_id": 1127,
@@ -27003,7 +27241,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -27018,7 +27256,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -27027,10 +27265,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 465.",
+        "new": "Recovers servitor’s HP. Power 520."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 465."
+    "description": "Recovers servitor’s HP. Power 520."
   },
   {
     "skill_id": 1127,
@@ -27042,7 +27284,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -27057,7 +27299,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -27066,10 +27308,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 481.",
+        "new": "Recovers servitor’s HP. Power 540."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 481."
+    "description": "Recovers servitor’s HP. Power 540."
   },
   {
     "skill_id": 1127,
@@ -27081,7 +27327,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -27096,7 +27342,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -27105,10 +27351,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 496.",
+        "new": "Recovers servitor’s HP. Power 560."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 496."
+    "description": "Recovers servitor’s HP. Power 560."
   },
   {
     "skill_id": 1127,
@@ -27120,7 +27370,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -27135,7 +27385,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -27144,10 +27394,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 528.",
+        "new": "Recovers servitor’s HP. Power 580."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 528."
+    "description": "Recovers servitor’s HP. Power 580."
   },
   {
     "skill_id": 1127,
@@ -27159,7 +27413,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -27174,7 +27428,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -27183,10 +27437,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 544.",
+        "new": "Recovers servitor’s HP. Power 620."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 544."
+    "description": "Recovers servitor’s HP. Power 620."
   },
   {
     "skill_id": 1127,
@@ -27198,7 +27456,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -27213,7 +27471,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -27222,10 +27480,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 561.",
+        "new": "Recovers servitor’s HP. Power 650."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 561."
+    "description": "Recovers servitor’s HP. Power 650."
   },
   {
     "skill_id": 1127,
@@ -27237,7 +27499,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -27252,7 +27514,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -27261,10 +27523,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 593.",
+        "new": "Recovers servitor’s HP. Power 675."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 593."
+    "description": "Recovers servitor’s HP. Power 675."
   },
   {
     "skill_id": 1127,
@@ -27276,7 +27542,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -27291,7 +27557,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -27300,10 +27566,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 609.",
+        "new": "Recovers servitor’s HP. Power 695."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 609."
+    "description": "Recovers servitor’s HP. Power 695."
   },
   {
     "skill_id": 1127,
@@ -27315,7 +27585,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -27330,7 +27600,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -27339,10 +27609,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 626.",
+        "new": "Recovers servitor’s HP. Power 715."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 626."
+    "description": "Recovers servitor’s HP. Power 715."
   },
   {
     "skill_id": 1127,
@@ -27354,7 +27628,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -27369,7 +27643,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -27378,10 +27652,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 658.",
+        "new": "Recovers servitor’s HP. Power 735."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 658."
+    "description": "Recovers servitor’s HP. Power 735."
   },
   {
     "skill_id": 1127,
@@ -27393,7 +27671,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -27408,7 +27686,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -27417,10 +27695,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 674.",
+        "new": "Recovers servitor’s HP. Power 755."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 674."
+    "description": "Recovers servitor’s HP. Power 755."
   },
   {
     "skill_id": 1127,
@@ -27432,7 +27714,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 800,
     "skill_time": "3.5",
     "reuse_delay": 10,
     "abnormal_time": 0,
@@ -27447,7 +27729,7 @@
     "changes": {
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 800
       },
       "skill_time": {
         "old": 4,
@@ -27456,10 +27738,14 @@
       "hit_time": {
         "old": 4,
         "new": "3.5"
+      },
+      "description": {
+        "old": "Recovers servitor’s HP. Power 690.",
+        "new": "Recovers servitor’s HP. Power 785."
       }
     },
     "name": "Servitor Heal",
-    "description": "Recovers servitor’s HP. Power 690."
+    "description": "Recovers servitor’s HP. Power 785."
   },
   {
     "skill_id": 1144,
@@ -29227,6 +29513,131 @@
     },
     "name": "Flame Strike",
     "description": "Toss flame that causes wide area to catch fire. Power 19."
+  },
+  {
+    "skill_id": 1181,
+    "skill_level": 4,
+    "icon": "icon.skill1181",
+    "operate_type": 0,
+    "is_magic": 1,
+    "mp_consume": 190,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": 500,
+    "skill_time": 4,
+    "reuse_delay": 15,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 4,
+    "animation": "F",
+    "cast_style": 2,
+    "bar_level_main": 3,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Flame Strike",
+    "description": "Toss flame that causes wide area to catch fire. Power 26."
+  },
+  {
+    "skill_id": 1181,
+    "skill_level": 5,
+    "icon": "icon.skill1181",
+    "operate_type": 0,
+    "is_magic": 1,
+    "mp_consume": 200,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": 500,
+    "skill_time": 4,
+    "reuse_delay": 15,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 4,
+    "animation": "F",
+    "cast_style": 2,
+    "bar_level_main": 3,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Flame Strike",
+    "description": "Toss flame that causes wide area to catch fire. Power 29."
+  },
+  {
+    "skill_id": 1181,
+    "skill_level": 6,
+    "icon": "icon.skill1181",
+    "operate_type": 0,
+    "is_magic": 1,
+    "mp_consume": 210,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": 500,
+    "skill_time": 4,
+    "reuse_delay": 15,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 4,
+    "animation": "F",
+    "cast_style": 2,
+    "bar_level_main": 3,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Flame Strike",
+    "description": "Toss flame that causes wide area to catch fire. Power 33."
+  },
+  {
+    "skill_id": 1181,
+    "skill_level": 7,
+    "icon": "icon.skill1181",
+    "operate_type": 0,
+    "is_magic": 1,
+    "mp_consume": 220,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": 500,
+    "skill_time": 4,
+    "reuse_delay": 15,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 4,
+    "animation": "F",
+    "cast_style": 2,
+    "bar_level_main": 3,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Flame Strike",
+    "description": "Toss flame that causes wide area to catch fire. Power 36."
+  },
+  {
+    "skill_id": 1181,
+    "skill_level": 8,
+    "icon": "icon.skill1181",
+    "operate_type": 0,
+    "is_magic": 1,
+    "mp_consume": 230,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": 500,
+    "skill_time": 4,
+    "reuse_delay": 15,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 4,
+    "animation": "F",
+    "cast_style": 2,
+    "bar_level_main": 3,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Flame Strike",
+    "description": "Toss flame that causes wide area to catch fire. Power 39."
   },
   {
     "skill_id": 1182,
@@ -31136,7 +31547,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31155,7 +31566,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -31171,7 +31582,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31190,7 +31601,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -31206,7 +31617,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31225,7 +31636,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -31241,7 +31652,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31260,7 +31671,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -31276,7 +31687,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31295,7 +31706,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -31311,7 +31722,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31330,7 +31741,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -31346,7 +31757,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31365,7 +31776,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -31381,7 +31792,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31400,7 +31811,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -31416,7 +31827,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31435,7 +31846,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -31451,7 +31862,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31470,7 +31881,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -31486,7 +31897,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31505,7 +31916,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -31521,7 +31932,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31540,7 +31951,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -31556,7 +31967,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31575,7 +31986,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -31591,7 +32002,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31610,7 +32021,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -31626,7 +32037,7 @@
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 700,
+    "cast_range": 750,
     "skill_time": 2,
     "reuse_delay": 3,
     "abnormal_time": 0,
@@ -31645,7 +32056,7 @@
       },
       "cast_range": {
         "old": 600,
-        "new": 700
+        "new": 750
       }
     },
     "name": "Greater Quick Heal",
@@ -32397,11 +32808,11 @@
     "icon": "icon.skill1223",
     "operate_type": 1,
     "is_magic": 1,
-    "mp_consume": 15,
+    "mp_consume": 20,
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 600,
+    "cast_range": 900,
     "skill_time": 3,
     "reuse_delay": 7,
     "abnormal_time": 120,
@@ -32416,7 +32827,11 @@
     "changes": {
       "mp_consume": {
         "old": 30,
-        "new": 15
+        "new": 20
+      },
+      "cast_range": {
+        "old": 600,
+        "new": 900
       },
       "skill_time": {
         "old": 4,
@@ -32432,11 +32847,11 @@
       },
       "description": {
         "old": "Temporarily decreases resistance against ground.",
-        "new": "Temporarily decreases resistance to holding mental skills. Intensity 1."
+        "new": "Temporarily decreases resistance to Earth debuff and attack skills. Intensity 1."
       }
     },
     "name": "Surrender To Earth",
-    "description": "Temporarily decreases resistance to holding mental skills. Intensity 1."
+    "description": "Temporarily decreases resistance to Earth debuff and attack skills. Intensity 1."
   },
   {
     "skill_id": 1223,
@@ -32444,11 +32859,11 @@
     "icon": "icon.skill1223",
     "operate_type": 1,
     "is_magic": 1,
-    "mp_consume": 25,
+    "mp_consume": 30,
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
-    "cast_range": 600,
+    "cast_range": 900,
     "skill_time": 3,
     "reuse_delay": 7,
     "abnormal_time": 120,
@@ -32463,7 +32878,11 @@
     "changes": {
       "mp_consume": {
         "old": 44,
-        "new": 25
+        "new": 30
+      },
+      "cast_range": {
+        "old": 600,
+        "new": 900
       },
       "skill_time": {
         "old": 4,
@@ -32479,11 +32898,11 @@
       },
       "description": {
         "old": "Temporarily decreases resistance against ground.",
-        "new": "Temporarily decreases resistance to holding mental skills. Intensity 2."
+        "new": "Temporarily decreases resistance to Earth debuff and attack skills. Intensity 2."
       }
     },
     "name": "Surrender To Earth",
-    "description": "Temporarily decreases resistance to holding mental skills. Intensity 2."
+    "description": "Temporarily decreases resistance to Earth debuff and attack skills. Intensity 2."
   },
   {
     "skill_id": 1224,
@@ -33499,6 +33918,31 @@
     "is_changed": false,
     "name": "Build Headquarters",
     "description": "A technique used to build a headquarters during a siege used to help the recovery of one’s forces and to send troops up to the front line. This skill can be used only once per each castle siege. It consumes 300 gemstones of C grade."
+  },
+  {
+    "skill_id": 247,
+    "skill_level": 2,
+    "icon": "icon.skill0247",
+    "operate_type": 0,
+    "is_magic": 0,
+    "mp_consume": 60,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 30,
+    "reuse_delay": 35,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 30,
+    "animation": "I",
+    "cast_style": 1,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Build Headquarters x2",
+    "description": "A technique used to build a headquarters with x2 Health Points, during a siege used to help the recovery of one’s forces and to send troops up to the front line. This skill can be used only once per each castle siege. It consumes 400 gemstones of C grade."
   },
   {
     "skill_id": 2,
@@ -37213,9 +37657,15 @@
     "bar_level_main": 1,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Evasion and defense decrease instantly while attack powers increase.",
+        "new": "Evasion and defense decrease instantly while attack powers and accuracy increase."
+      }
+    },
     "name": "Rage",
-    "description": "Evasion and defense decrease instantly while attack powers increase."
+    "description": "Evasion and defense decrease instantly while attack powers and accuracy increase."
   },
   {
     "skill_id": 94,
@@ -37238,9 +37688,15 @@
     "bar_level_main": 2,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Evasion and defense decrease instantly while attack powers increase.",
+        "new": "Evasion and defense decrease instantly while attack powers and accuracy increase."
+      }
+    },
     "name": "Rage",
-    "description": "Evasion and defense decrease instantly while attack powers increase."
+    "description": "Evasion and defense decrease instantly while attack powers and accuracy increase."
   },
   {
     "skill_id": 95,
@@ -48054,9 +48510,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Shadow. In order to summon it, 9 Crystals: D Grade are needed. 30% of one’s acquired Exp will be consumed.",
+        "new": "Summons a Shadow. In order to summon it, 8 Crystals: D Grade are needed. 30% of one’s acquired Exp will be consumed."
+      }
+    },
     "name": "Summon Shadow",
-    "description": "Summons a Shadow. In order to summon it, 9 Crystals: D Grade are needed. 30% of one’s acquired Exp will be consumed."
+    "description": "Summons a Shadow. In order to summon it, 8 Crystals: D Grade are needed. 30% of one’s acquired Exp will be consumed."
   },
   {
     "skill_id": 1128,
@@ -48079,9 +48541,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Shadow. In order to summon it, 11 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp.",
+        "new": "Summons a Shadow. In order to summon it, 9 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp."
+      }
+    },
     "name": "Summon Shadow",
-    "description": "Summons a Shadow. In order to summon it, 11 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp."
+    "description": "Summons a Shadow. In order to summon it, 9 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp."
   },
   {
     "skill_id": 1128,
@@ -48104,9 +48572,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Shadow. In order to summon it, 12 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp.",
+        "new": "Summons a Shadow. In order to summon it, 10 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp."
+      }
+    },
     "name": "Summon Shadow",
-    "description": "Summons a Shadow. In order to summon it, 12 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp."
+    "description": "Summons a Shadow. In order to summon it, 10 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp."
   },
   {
     "skill_id": 1128,
@@ -48129,9 +48603,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Shadow. In order to summon it, 16 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp.",
+        "new": "Summons a Shadow. In order to summon it, 12 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp."
+      }
+    },
     "name": "Summon Shadow",
-    "description": "Summons a Shadow. In order to summon it, 16 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp."
+    "description": "Summons a Shadow. In order to summon it, 12 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp."
   },
   {
     "skill_id": 1128,
@@ -48154,9 +48634,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Shadow. In order to summon it, 17 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp.",
+        "new": "Summons a Shadow. In order to summon it, 14 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp."
+      }
+    },
     "name": "Summon Shadow",
-    "description": "Summons a Shadow. In order to summon it, 17 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp."
+    "description": "Summons a Shadow. In order to summon it, 14 Crystals: D Grade are needed.  Consumes 30% of one’s acquired Exp."
   },
   {
     "skill_id": 1225,
@@ -48279,9 +48765,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 4 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.",
+        "new": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 3 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+      }
+    },
     "name": "Summon Mew the Cat",
-    "description": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 4 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+    "description": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 3 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
   },
   {
     "skill_id": 1225,
@@ -48304,9 +48796,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 5 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.",
+        "new": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 4 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+      }
+    },
     "name": "Summon Mew the Cat",
-    "description": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 5 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+    "description": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 4 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
   },
   {
     "skill_id": 1225,
@@ -48329,9 +48827,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 6 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.",
+        "new": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 5 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+      }
+    },
     "name": "Summon Mew the Cat",
-    "description": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 6 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+    "description": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 5 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
   },
   {
     "skill_id": 1225,
@@ -48354,9 +48858,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 8 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.",
+        "new": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 6 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+      }
+    },
     "name": "Summon Mew the Cat",
-    "description": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 8 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+    "description": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 6 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
   },
   {
     "skill_id": 1225,
@@ -48379,9 +48889,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 9 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.",
+        "new": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 7 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+      }
+    },
     "name": "Summon Mew the Cat",
-    "description": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 9 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+    "description": "Summons Mew the Cat. The cat will use attack magic to assist its master during combat. When summoning it, 7 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
   },
   {
     "skill_id": 1226,
@@ -48504,9 +49020,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 9 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.",
+        "new": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 8 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
+      }
+    },
     "name": "Summon Unicorn Boxer",
-    "description": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 9 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
+    "description": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 8 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
   },
   {
     "skill_id": 1226,
@@ -48529,9 +49051,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 11 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.",
+        "new": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 9 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
+      }
+    },
     "name": "Summon Unicorn Boxer",
-    "description": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 11 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
+    "description": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 9 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
   },
   {
     "skill_id": 1226,
@@ -48554,9 +49082,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 12 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.",
+        "new": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 10 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
+      }
+    },
     "name": "Summon Unicorn Boxer",
-    "description": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 12 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
+    "description": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 10 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
   },
   {
     "skill_id": 1226,
@@ -48579,9 +49113,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 16 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.",
+        "new": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 12 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
+      }
+    },
     "name": "Summon Unicorn Boxer",
-    "description": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 16 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
+    "description": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 12 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
   },
   {
     "skill_id": 1226,
@@ -48604,9 +49144,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 17 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed.",
+        "new": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 14 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
+      }
+    },
     "name": "Summon Unicorn Boxer",
-    "description": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 17 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
+    "description": "Summons a Unicorn Boxer. The unicorn will supply additional MP.  When summoning it, 14 Crystals: D Grade are needed. 30% of one's acquired Exp will be consumed."
   },
   {
     "skill_id": 1227,
@@ -48729,9 +49275,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 4 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.",
+        "new": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 3 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+      }
+    },
     "name": "Summon Unicorn Mirage",
-    "description": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 4 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+    "description": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 3 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
   },
   {
     "skill_id": 1227,
@@ -48754,9 +49306,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 5 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.",
+        "new": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 4 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+      }
+    },
     "name": "Summon Unicorn Mirage",
-    "description": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 5 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+    "description": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 4 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
   },
   {
     "skill_id": 1227,
@@ -48779,9 +49337,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 6 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.",
+        "new": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 5 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+      }
+    },
     "name": "Summon Unicorn Mirage",
-    "description": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 6 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+    "description": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 5 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
   },
   {
     "skill_id": 1227,
@@ -48804,9 +49368,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 8 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.",
+        "new": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 6 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+      }
+    },
     "name": "Summon Unicorn Mirage",
-    "description": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 8 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+    "description": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 6 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
   },
   {
     "skill_id": 1227,
@@ -48829,9 +49399,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 9 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp.",
+        "new": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 7 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+      }
+    },
     "name": "Summon Unicorn Mirage",
-    "description": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 9 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
+    "description": "Summons a Unicorn Mirage. The unicorn will use attack magic to assist during combat. When summoning it, 7 Crystals: D Grade are needed. Consumes 90% of one's acquired Exp."
   },
   {
     "skill_id": 1228,
@@ -48954,9 +49530,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 4 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.",
+        "new": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 3 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
+      }
+    },
     "name": "Summon Silhouette",
-    "description": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 4 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
+    "description": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 3 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
   },
   {
     "skill_id": 1228,
@@ -48979,9 +49561,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 5 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.",
+        "new": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 4 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
+      }
+    },
     "name": "Summon Silhouette",
-    "description": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 5 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
+    "description": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 4 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
   },
   {
     "skill_id": 1228,
@@ -49004,9 +49592,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 6 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.",
+        "new": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 5 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
+      }
+    },
     "name": "Summon Silhouette",
-    "description": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 6 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
+    "description": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 5 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
   },
   {
     "skill_id": 1228,
@@ -49029,9 +49623,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 8 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.",
+        "new": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 6 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
+      }
+    },
     "name": "Summon Silhouette",
-    "description": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 8 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
+    "description": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 6 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
   },
   {
     "skill_id": 1228,
@@ -49054,9 +49654,15 @@
     "bar_level_main": 3,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 9 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended.",
+        "new": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 7 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
+      }
+    },
     "name": "Summon Silhouette",
-    "description": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 9 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
+    "description": "Summons a Silhouette. The shadow will use attack magic to assist during combat. When summoning it, 7 Crystals: D Grade are needed. 90% of one's acquired Exp will be expended."
   },
   {
     "skill_id": 42,
@@ -49308,11 +49914,11 @@
     "changes": {
       "description": {
         "old": "Optimizes physical, magic defense for a certain period while immobilized.",
-        "new": "Greatly increases Physical and Magical Defense, but Speed, Attack Speed, Attack Power is reduced."
+        "new": "Greatly increases Physical and Magical defense, but Speed, Attack Speed, Attack Power is reduced."
       }
     },
     "name": "Ultimate Defence",
-    "description": "Greatly increases Physical and Magical Defense, but Speed, Attack Speed, Attack Power is reduced."
+    "description": "Greatly increases Physical and Magical defense, but Speed, Attack Speed, Attack Power is reduced."
   },
   {
     "skill_id": 110,
@@ -49339,11 +49945,36 @@
     "changes": {
       "description": {
         "old": "Optimizes physical, magic defense for a certain period while immobilized.",
-        "new": "Greatly increases Physical and Magical Defense, but Attack Speed, Attack Power is reduced."
+        "new": "Greatly increases Physical and Magical defense, but Attack Speed, Attack Power is reduced."
       }
     },
     "name": "Ultimate Defence",
-    "description": "Greatly increases Physical and Magical Defense, but Attack Speed, Attack Power is reduced."
+    "description": "Greatly increases Physical and Magical defense, but Attack Speed, Attack Power is reduced."
+  },
+  {
+    "skill_id": 110,
+    "skill_level": 3,
+    "icon": "icon.skill0110",
+    "operate_type": 1,
+    "is_magic": 0,
+    "mp_consume": 42,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 1,
+    "reuse_delay": 1800,
+    "abnormal_time": 30,
+    "abnormal_id": 1,
+    "hit_time": 1,
+    "animation": "X",
+    "cast_style": 1,
+    "bar_level_main": 2,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Ultimate Defence",
+    "description": "Greatly increases Physical and Magical defense, resistance to shock, but Attack Speed, Attack Power is reduced."
   },
   {
     "skill_id": 111,
@@ -49406,6 +50037,31 @@
     },
     "name": "Ultimate Evasion",
     "description": "Instantly increases evasion  and casting speed increased. 40 sec."
+  },
+  {
+    "skill_id": 111,
+    "skill_level": 3,
+    "icon": "icon.skill0111",
+    "operate_type": 1,
+    "is_magic": 0,
+    "mp_consume": 50,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 1,
+    "reuse_delay": 1800,
+    "abnormal_time": 30,
+    "abnormal_id": 1,
+    "hit_time": 1,
+    "animation": "X",
+    "cast_style": 1,
+    "bar_level_main": 2,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Ultimate Elven Evasion",
+    "description": "A special skill for agile elves with increased cooldown reduction and casting speed. Instantly increases evasion and casting speed increased. 40 sec."
   },
   {
     "skill_id": 255,
@@ -51008,11 +51664,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 431. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 190. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 190. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 190. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 190. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51043,11 +51699,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 458. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 197. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 197. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 197. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 197. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51078,11 +51734,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 486. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 205. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 205. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 205. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 205. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51113,11 +51769,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 516. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 223. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 223. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 223. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 223. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51148,11 +51804,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 547. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 232. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 232. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 232. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 232. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51183,11 +51839,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 579. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 243. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 243. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 243. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 243. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51218,11 +51874,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 612. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 265. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 265. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 265. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 265. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51253,11 +51909,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 647. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 277. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 277. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 277. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 277. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51288,11 +51944,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 683. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 291. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 291. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 291. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 291. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51323,11 +51979,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 721. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 319. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 319. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 319. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 319. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51358,11 +52014,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 760. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 335. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 335. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 335. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 335. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51393,11 +52049,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 800. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 351. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 351. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 351. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 351. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51428,11 +52084,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 842. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 387. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 387. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 387. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 387. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51463,11 +52119,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 885. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 406. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 406. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 406. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 406. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51498,11 +52154,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 929. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 426. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 426. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 426. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 426. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51533,11 +52189,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 974. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 531. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 531. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 531. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 531. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51568,11 +52224,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 1021. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 558. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 558. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 558. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 558. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51603,11 +52259,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 1069. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 586. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 586. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 586. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 586. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51638,11 +52294,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 1118. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 616. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 616. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 616. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 616. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51673,11 +52329,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 1169. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 647. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 647. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 647. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 647. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51708,11 +52364,11 @@
       },
       "description": {
         "old": "Swing quickly 3 times. Available when equipped with double-blades. Power 1220. Over-hit available.",
-        "new": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 679. Over-hit available."
+        "new": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 679. Over-hit available."
       }
     },
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 679. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 679. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51737,7 +52393,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 712. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 712. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51762,7 +52418,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 747. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 747. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51787,7 +52443,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 783. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 783. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51812,7 +52468,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 821. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 821. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51837,7 +52493,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 860. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 860. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51862,7 +52518,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 900. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 900. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51887,7 +52543,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 942. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 942. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51912,7 +52568,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 985. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 985. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51937,7 +52593,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 1029. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 1029. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51962,7 +52618,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 1074. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 1074. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -51987,7 +52643,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 1121. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 1121. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -52012,7 +52668,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 1169. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 1169. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -52037,7 +52693,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 1218. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 1218. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -52062,7 +52718,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 1269. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 1269. Over-hit available."
   },
   {
     "skill_id": 1,
@@ -52087,7 +52743,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Triple Slash",
-    "description": "Available when equipped with double-blades. There is a possibility to slow down the enemy. Power 1320. Over-hit available."
+    "description": "Available when equipped with double-blades. There is a possibility to slow down, and also reduces the enemy's critical chance. Power 1320. Over-hit available."
   },
   {
     "skill_id": 5,
@@ -53398,11 +54054,11 @@
     "changes": {
       "description": {
         "old": "Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 155.",
-        "new": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 155."
+        "new": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-endes weapons. Power 155."
       }
     },
     "name": "Sonic Storm",
-    "description": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 155."
+    "description": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-endes weapons. Power 155."
   },
   {
     "skill_id": 7,
@@ -53429,11 +54085,11 @@
     "changes": {
       "description": {
         "old": "Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 163.",
-        "new": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 163."
+        "new": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-endes weapons. Power 163."
       }
     },
     "name": "Sonic Storm",
-    "description": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 163."
+    "description": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-endes weapons. Power 163."
   },
   {
     "skill_id": 7,
@@ -53460,11 +54116,11 @@
     "changes": {
       "description": {
         "old": "Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 172.",
-        "new": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 172."
+        "new": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 172."
       }
     },
     "name": "Sonic Storm",
-    "description": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 172."
+    "description": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 172."
   },
   {
     "skill_id": 7,
@@ -53491,11 +54147,11 @@
     "changes": {
       "description": {
         "old": "Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 181.",
-        "new": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 181."
+        "new": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 181."
       }
     },
     "name": "Sonic Storm",
-    "description": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 181."
+    "description": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 181."
   },
   {
     "skill_id": 7,
@@ -53522,11 +54178,11 @@
     "changes": {
       "description": {
         "old": "Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 190.",
-        "new": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 190."
+        "new": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 190."
       }
     },
     "name": "Sonic Storm",
-    "description": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 190."
+    "description": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 190."
   },
   {
     "skill_id": 7,
@@ -53553,11 +54209,11 @@
     "changes": {
       "description": {
         "old": "Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 199.",
-        "new": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 199."
+        "new": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 199."
       }
     },
     "name": "Sonic Storm",
-    "description": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 199."
+    "description": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 199."
   },
   {
     "skill_id": 7,
@@ -53584,11 +54240,11 @@
     "changes": {
       "description": {
         "old": "Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 209.",
-        "new": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 209."
+        "new": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 209."
       }
     },
     "name": "Sonic Storm",
-    "description": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 209."
+    "description": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 209."
   },
   {
     "skill_id": 7,
@@ -53615,11 +54271,11 @@
     "changes": {
       "description": {
         "old": "Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 219.",
-        "new": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 219."
+        "new": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 219."
       }
     },
     "name": "Sonic Storm",
-    "description": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 219."
+    "description": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 219."
   },
   {
     "skill_id": 7,
@@ -53646,11 +54302,11 @@
     "changes": {
       "description": {
         "old": "Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 229.",
-        "new": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 229."
+        "new": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 229."
       }
     },
     "name": "Sonic Storm",
-    "description": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 229."
+    "description": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 229."
   },
   {
     "skill_id": 7,
@@ -53677,11 +54333,11 @@
     "changes": {
       "description": {
         "old": "Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 240.",
-        "new": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 240."
+        "new": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 240."
       }
     },
     "name": "Sonic Storm",
-    "description": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 240."
+    "description": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 240."
   },
   {
     "skill_id": 7,
@@ -53708,11 +54364,11 @@
     "changes": {
       "description": {
         "old": "Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 251.",
-        "new": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 251."
+        "new": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 251."
       }
     },
     "name": "Sonic Storm",
-    "description": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 251."
+    "description": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 251."
   },
   {
     "skill_id": 7,
@@ -53739,11 +54395,11 @@
     "changes": {
       "description": {
         "old": "Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 262.",
-        "new": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 262."
+        "new": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 262."
       }
     },
     "name": "Sonic Storm",
-    "description": "Requires 1 charge to activate, but does not consume it. Emits blade beam to damage long-distant enemies. Available with blades, blunts and double-blades. Power 262."
+    "description": "Activation requires 1 charge, but it is not consumed. Fires an energizing shock blade that strikes all enemies in the area. Available for blades, blunt, and double-blades weapons. Power 262."
   },
   {
     "skill_id": 8,
@@ -59236,11 +59892,11 @@
       },
       "description": {
         "old": "Heals your bleeding. Intensity less than 3.",
-        "new": "Heals your Bleeding, Poison, Root effects. Intensity less than 3."
+        "new": "Heals your Bleeding, Poison, Root effects. Intensity less than 5."
       }
     },
     "name": "Remedy",
-    "description": "Heals your Bleeding, Poison, Root effects. Intensity less than 3."
+    "description": "Heals your Bleeding, Poison, Root effects. Intensity less than 5."
   },
   {
     "skill_id": 44,
@@ -60080,11 +60736,11 @@
       },
       "description": {
         "old": "Does damage to undead monsters. Power 47.",
-        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 950."
+        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 950."
       }
     },
     "name": "Sunstroke",
-    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 950."
+    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 950."
   },
   {
     "skill_id": 49,
@@ -60151,11 +60807,11 @@
       },
       "description": {
         "old": "Does damage to undead monsters. Power 49.",
-        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1050."
+        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1050."
       }
     },
     "name": "Sunstroke",
-    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1050."
+    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1050."
   },
   {
     "skill_id": 49,
@@ -60218,11 +60874,11 @@
       },
       "description": {
         "old": "Does damage to undead monsters. Power 51.",
-        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1150."
+        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1150."
       }
     },
     "name": "Sunstroke",
-    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1150."
+    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1150."
   },
   {
     "skill_id": 49,
@@ -60285,11 +60941,11 @@
       },
       "description": {
         "old": "Does damage to undead monsters. Power 53.",
-        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1250."
+        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1250."
       }
     },
     "name": "Sunstroke",
-    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1250."
+    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1250."
   },
   {
     "skill_id": 49,
@@ -60352,11 +61008,11 @@
       },
       "description": {
         "old": "Does damage to undead monsters. Power 55.",
-        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1350."
+        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1350."
       }
     },
     "name": "Sunstroke",
-    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1350."
+    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1350."
   },
   {
     "skill_id": 49,
@@ -60419,11 +61075,11 @@
       },
       "description": {
         "old": "Does damage to undead monsters. Power 57.",
-        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1450."
+        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1450."
       }
     },
     "name": "Sunstroke",
-    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1450."
+    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1450."
   },
   {
     "skill_id": 49,
@@ -60486,11 +61142,11 @@
       },
       "description": {
         "old": "Does damage to undead monsters. Power 59.",
-        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1550."
+        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1550."
       }
     },
     "name": "Sunstroke",
-    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1550."
+    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1550."
   },
   {
     "skill_id": 49,
@@ -60553,11 +61209,11 @@
       },
       "description": {
         "old": "Does damage to undead monsters. Power 61.",
-        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1650."
+        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1650."
       }
     },
     "name": "Sunstroke",
-    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1650."
+    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1650."
   },
   {
     "skill_id": 49,
@@ -60620,11 +61276,11 @@
       },
       "description": {
         "old": "Does damage to undead monsters. Power 63.",
-        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1750."
+        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1750."
       }
     },
     "name": "Sunstroke",
-    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1750."
+    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1750."
   },
   {
     "skill_id": 49,
@@ -60687,11 +61343,11 @@
       },
       "description": {
         "old": "Does damage to undead monsters. Power 66.",
-        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1850."
+        "new": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1850."
       }
     },
     "name": "Sunstroke",
-    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1850."
+    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1850."
   },
   {
     "skill_id": 49,
@@ -60716,7 +61372,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Sunstroke",
-    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 1950."
+    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 1950."
   },
   {
     "skill_id": 49,
@@ -60741,7 +61397,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Sunstroke",
-    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 2050."
+    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 2050."
   },
   {
     "skill_id": 49,
@@ -60766,7 +61422,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Sunstroke",
-    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 2150."
+    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 2150."
   },
   {
     "skill_id": 49,
@@ -60791,7 +61447,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Sunstroke",
-    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time. Power 2250."
+    "description": "Channels a celestial wrath of light upon the enemy. The blinding brightness dramatically slows the enemy for a very short time, and also reduces the enemy's accuracy. Power 2250."
   },
   {
     "skill_id": 51,
@@ -61459,7 +62115,7 @@
     "icon": "icon.skill0084",
     "operate_type": 1,
     "is_magic": 0,
-    "mp_consume": 105,
+    "mp_consume": 85,
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
@@ -61476,13 +62132,42 @@
     "is_new": false,
     "is_changed": true,
     "changes": {
+      "mp_consume": {
+        "old": 105,
+        "new": 85
+      },
       "description": {
         "old": "Inflicts damage by casting poison on the enemy. Available when equipped with double-blades.",
-        "new": "Perform your last dance. Temporarily poisons all enemies around you, dealing poison damage, reducing M.Atk, P.Atk. Available when equipped with double-blades."
+        "new": "Perform your last dance. Temporarily poisons all enemies around you, dealing poison damage, reducing M.Atk, P.Atk. Available when equipped with double-blades. Power 1600."
       }
     },
     "name": "Poison Blade Dance",
-    "description": "Perform your last dance. Temporarily poisons all enemies around you, dealing poison damage, reducing M.Atk, P.Atk. Available when equipped with double-blades."
+    "description": "Perform your last dance. Temporarily poisons all enemies around you, dealing poison damage, reducing M.Atk, P.Atk. Available when equipped with double-blades. Power 1600."
+  },
+  {
+    "skill_id": 84,
+    "skill_level": 2,
+    "icon": "icon.skill0084",
+    "operate_type": 1,
+    "is_magic": 0,
+    "mp_consume": 105,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 2,
+    "reuse_delay": 60,
+    "abnormal_time": 30,
+    "abnormal_id": 1,
+    "hit_time": "1.833",
+    "animation": "Mix06",
+    "cast_style": 9,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Poison Blade Dance",
+    "description": "Perform your last dance. Temporarily poisons all enemies around you, dealing poison damage, reducing M.Atk, P.Atk. Available when equipped with double-blades. Power 2000."
   },
   {
     "skill_id": 86,
@@ -61664,11 +62349,11 @@
       },
       "description": {
         "old": "Decreases the attack power of undead monsters around. Intensity 1.",
-        "new": "Temporarily increases your resistance to all types of control, your M. Def,  Bow Resistance and Speed are increased. Intensity 1."
+        "new": "Temporarily increases your resistance to all types of control, your M. Def,  Bow Resistance and Speed are increased. Activation removes root. Intensity 1."
       }
     },
     "name": "Sanctuary",
-    "description": "Temporarily increases your resistance to all types of control, your M. Def,  Bow Resistance and Speed are increased. Intensity 1."
+    "description": "Temporarily increases your resistance to all types of control, your M. Def,  Bow Resistance and Speed are increased. Activation removes root. Intensity 1."
   },
   {
     "skill_id": 97,
@@ -61707,11 +62392,11 @@
       },
       "description": {
         "old": "Decreases the attack power of undead monsters around. Intensity 2.",
-        "new": "Temporarily increases your resistance to all types of control, your M. Def,  Bow Resistance and Speed are increased. Intensity 2."
+        "new": "Temporarily increases your resistance to all types of control, your M. Def,  Bow Resistance and Speed are increased. Activation removes root. Intensity 2."
       }
     },
     "name": "Sanctuary",
-    "description": "Temporarily increases your resistance to all types of control, your M. Def,  Bow Resistance and Speed are increased. Intensity 2."
+    "description": "Temporarily increases your resistance to all types of control, your M. Def,  Bow Resistance and Speed are increased. Activation removes root. Intensity 2."
   },
   {
     "skill_id": 98,
@@ -62073,10 +62758,14 @@
       "animation": {
         "old": "X",
         "new": "D"
+      },
+      "description": {
+        "old": "Temporarily increases magic resistance. Intensity 1.",
+        "new": "Temporarily increases magic resistance. Intensity 2."
       }
     },
     "name": "Spirit Barrier",
-    "description": "Temporarily increases magic resistance. Intensity 1."
+    "description": "Temporarily increases magic resistance. Intensity 2."
   },
   {
     "skill_id": 123,
@@ -62104,10 +62793,14 @@
       "animation": {
         "old": "X",
         "new": "D"
+      },
+      "description": {
+        "old": "Temporarily increases magic resistance. Intensity 2.",
+        "new": "Temporarily increases magic resistance. Intensity 3."
       }
     },
     "name": "Spirit Barrier",
-    "description": "Temporarily increases magic resistance. Intensity 2."
+    "description": "Temporarily increases magic resistance. Intensity 3."
   },
   {
     "skill_id": 123,
@@ -62135,10 +62828,14 @@
       "animation": {
         "old": "X",
         "new": "D"
+      },
+      "description": {
+        "old": "Temporarily increases magic resistance. Intensity 3.",
+        "new": "Temporarily increases magic resistance. Intensity 4."
       }
     },
     "name": "Spirit Barrier",
-    "description": "Temporarily increases magic resistance. Intensity 3."
+    "description": "Temporarily increases magic resistance. Intensity 4."
   },
   {
     "skill_id": 127,
@@ -64220,10 +64917,14 @@
       "mp_consume": {
         "old": 0,
         "new": 20
+      },
+      "description": {
+        "old": "Disables preemptive attacks from enemies. Continuously consumes MP.",
+        "new": "Disables preemptive attacks from enemies. Speed Decreases. Continuously consumes MP."
       }
     },
     "name": "Silent Move",
-    "description": "Disables preemptive attacks from enemies. Continuously consumes MP."
+    "description": "Disables preemptive attacks from enemies. Speed Decreases. Continuously consumes MP."
   },
   {
     "skill_id": 222,
@@ -67943,7 +68644,7 @@
     "icon": "icon.skill0279",
     "operate_type": 1,
     "is_magic": 1,
-    "mp_consume": 54,
+    "mp_consume": 45,
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
@@ -67960,11 +68661,40 @@
     "is_new": false,
     "is_changed": true,
     "changes": {
+      "mp_consume": {
+        "old": 54,
+        "new": 45
+      },
       "description": {
         "old": "Inflicts damage to an enemy with a lightning bolt, and paralyzes it. Power 82.",
-        "new": "Inflicts damage to an enemy with a lightning bolt, and paralyzes. Power 82."
+        "new": "Inflicts damage to an enemy with a lightning bolt, and paralyzes. Power 70."
       }
     },
+    "name": "Lightening Strike",
+    "description": "Inflicts damage to an enemy with a lightning bolt, and paralyzes. Power 70."
+  },
+  {
+    "skill_id": 279,
+    "skill_level": 2,
+    "icon": "icon.skill0279",
+    "operate_type": 1,
+    "is_magic": 1,
+    "mp_consume": 54,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": 400,
+    "skill_time": 3,
+    "reuse_delay": 120,
+    "abnormal_time": 120,
+    "abnormal_id": 1,
+    "hit_time": 3,
+    "animation": "F",
+    "cast_style": 1,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
     "name": "Lightening Strike",
     "description": "Inflicts damage to an enemy with a lightning bolt, and paralyzes. Power 82."
   },
@@ -69627,11 +70357,11 @@
       },
       "description": {
         "old": "Heals paralysis. Also, poison and bleeding with the intensity of under 3.",
-        "new": "Heals paralysis. Also, poison / bleeding / Root / Sleep / Hex with the intensity of under 3.          "
+        "new": "Heals paralysis. Also, poison / bleeding / Root / Sleep / Hex with the intensity of under 5.          "
       }
     },
     "name": "Purify",
-    "description": "Heals paralysis. Also, poison / bleeding / Root / Sleep / Hex with the intensity of under 3.          "
+    "description": "Heals paralysis. Also, poison / bleeding / Root / Sleep / Hex with the intensity of under 5.          "
   },
   {
     "skill_id": 1018,
@@ -71326,11 +72056,11 @@
     "changes": {
       "description": {
         "old": "Decreases surrounding enemy’s attack speed. Intensity 1.",
-        "new": "Decreases surrounding enemy’s attack/casting speed  Intensity 5%"
+        "new": "Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 1."
       }
     },
     "name": "Seal of Winter",
-    "description": "Decreases surrounding enemy’s attack/casting speed  Intensity 5%"
+    "description": "Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 1."
   },
   {
     "skill_id": 1104,
@@ -71361,11 +72091,11 @@
       },
       "description": {
         "old": "Decreases surrounding enemy’s attack speed. Intensity 2.",
-        "new": "Decreases surrounding enemy’s attack/casting speed. Intensity 10%"
+        "new": "Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 2."
       }
     },
     "name": "Seal of Winter",
-    "description": "Decreases surrounding enemy’s attack/casting speed. Intensity 10%"
+    "description": "Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 2."
   },
   {
     "skill_id": 1104,
@@ -71396,11 +72126,11 @@
       },
       "description": {
         "old": "Decreases surrounding enemy’s attack speed. Intensity 3.",
-        "new": "Decreases surrounding enemy’s attack/casting speed. Intensity 15%"
+        "new": "Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 3."
       }
     },
     "name": "Seal of Winter",
-    "description": "Decreases surrounding enemy’s attack/casting speed. Intensity 15%"
+    "description": "Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 3."
   },
   {
     "skill_id": 1104,
@@ -71431,11 +72161,11 @@
       },
       "description": {
         "old": "Decreases surrounding enemy’s attack speed. Intensity 4.",
-        "new": "Decreases surrounding enemy’s attack/casting speed. Intensity 20%"
+        "new": "Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 4."
       }
     },
     "name": "Seal of Winter",
-    "description": "Decreases surrounding enemy’s attack/casting speed. Intensity 20%"
+    "description": "Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 4."
   },
   {
     "skill_id": 1104,
@@ -71466,11 +72196,11 @@
       },
       "description": {
         "old": "Decreases surrounding enemy’s attack speed. Intensity 5.",
-        "new": "Decreases surrounding enemy’s attack/casting speed. Intensity 25%"
+        "new": "Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 5."
       }
     },
     "name": "Seal of Winter",
-    "description": "Decreases surrounding enemy’s attack/casting speed. Intensity 25%"
+    "description": "Biting winter deals minor periodic damage. Decreases surrounding enemy’s attack/casting speed. Intensity 5."
   },
   {
     "skill_id": 1108,
@@ -71597,11 +72327,11 @@
     "changes": {
       "description": {
         "old": "Temporarily increases Summoner’s magic resistance. Intensity 2.",
-        "new": "Temporarily increases Servitor's M. Def. and Root / Sleep Resistance. Intensity 2."
+        "new": "Temporarily increases Servitor's M. Def. and Root, Sleep, Anchor, Stun Resistance. Intensity 2."
       }
     },
     "name": "Servitor Magic Shield",
-    "description": "Temporarily increases Servitor's M. Def. and Root / Sleep Resistance. Intensity 2."
+    "description": "Temporarily increases Servitor's M. Def. and Root, Sleep, Anchor, Stun Resistance. Intensity 2."
   },
   {
     "skill_id": 1139,
@@ -71628,11 +72358,11 @@
     "changes": {
       "description": {
         "old": "Temporarily increases Summoner’s magic resistance. Intensity 3.",
-        "new": "Temporarily increases Servitor's M. Def. and Root / Sleep Resistance. Intensity 3."
+        "new": "Temporarily increases Servitor's M. Def. and Root, Sleep, Anchor, Stun Resistance. Intensity 3."
       }
     },
     "name": "Servitor Magic Shield",
-    "description": "Temporarily increases Servitor's M. Def. and Root / Sleep Resistance. Intensity 3."
+    "description": "Temporarily increases Servitor's M. Def. and Root, Sleep, Anchor, Stun Resistance. Intensity 3."
   },
   {
     "skill_id": 1139,
@@ -71657,7 +72387,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Servitor Magic Shield",
-    "description": "Temporarily increases Servitor's M. Def. and Root / Sleep Resistance. Intensity 4."
+    "description": "Temporarily increases Servitor's M. Def. and Root, Sleep, Anchor, Stun Resistance. Intensity 4."
   },
   {
     "skill_id": 1139,
@@ -71707,11 +72437,11 @@
     "changes": {
       "description": {
         "old": "Temporarily increases Summoner’s defense. Intensity 1.",
-        "new": "Temporarily increases Servitor's P. Def. and Bow Dmg. Resistance. Intensity 1."
+        "new": "Temporarily increases Servitor's P. Def. Bow and Dagger Dmg. Resistance. Intensity 1."
       }
     },
     "name": "Servitor Physical Shield",
-    "description": "Temporarily increases Servitor's P. Def. and Bow Dmg. Resistance. Intensity 1."
+    "description": "Temporarily increases Servitor's P. Def. Bow and Dagger Dmg. Resistance. Intensity 1."
   },
   {
     "skill_id": 1140,
@@ -71738,11 +72468,11 @@
     "changes": {
       "description": {
         "old": "Temporarily increases Summoner’s defense. Intensity 2.",
-        "new": "Temporarily increases Servitor's P. Def. and Bow Dmg. Resistance. Intensity 2."
+        "new": "Temporarily increases Servitor's P. Def. Bow and Dagger Dmg. Resistance. Intensity 2."
       }
     },
     "name": "Servitor Physical Shield",
-    "description": "Temporarily increases Servitor's P. Def. and Bow Dmg. Resistance. Intensity 2."
+    "description": "Temporarily increases Servitor's P. Def. Bow and Dagger Dmg. Resistance. Intensity 2."
   },
   {
     "skill_id": 1140,
@@ -71769,11 +72499,11 @@
     "changes": {
       "description": {
         "old": "Temporarily increases Summoner’s defense. Intensity 3.",
-        "new": "Temporarily increases Servitor's P. Def. and Bow Dmg. Resistance. Intensity 3."
+        "new": "Temporarily increases Servitor's P. Def. Bow and Dagger Dmg. Resistance. Intensity 3."
       }
     },
     "name": "Servitor Physical Shield",
-    "description": "Temporarily increases Servitor's P. Def. and Bow Dmg. Resistance. Intensity 3."
+    "description": "Temporarily increases Servitor's P. Def. Bow and Dagger Dmg. Resistance. Intensity 3."
   },
   {
     "skill_id": 1140,
@@ -71798,7 +72528,7 @@
     "is_new": true,
     "is_changed": false,
     "name": "Servitor Physical Shield",
-    "description": "Temporarily increases Servitor's P. Def. and Bow Dmg. Resistance. Intensity 4."
+    "description": "Temporarily increases Servitor's P. Def. Bow and Dagger Dmg. Resistance. Intensity 4."
   },
   {
     "skill_id": 1141,
@@ -72068,7 +72798,7 @@
     "icon": "icon.skill1155",
     "operate_type": 0,
     "is_magic": 1,
-    "mp_consume": 230,
+    "mp_consume": 135,
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
@@ -72087,7 +72817,7 @@
     "changes": {
       "mp_consume": {
         "old": 42,
-        "new": 230
+        "new": 135
       }
     },
     "name": "Corpse Burst",
@@ -72099,7 +72829,7 @@
     "icon": "icon.skill1155",
     "operate_type": 0,
     "is_magic": 1,
-    "mp_consume": 240,
+    "mp_consume": 140,
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
@@ -72118,7 +72848,7 @@
     "changes": {
       "mp_consume": {
         "old": 44,
-        "new": 240
+        "new": 140
       }
     },
     "name": "Corpse Burst",
@@ -72130,7 +72860,7 @@
     "icon": "icon.skill1155",
     "operate_type": 0,
     "is_magic": 1,
-    "mp_consume": 250,
+    "mp_consume": 145,
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
@@ -72149,7 +72879,7 @@
     "changes": {
       "mp_consume": {
         "old": 45,
-        "new": 250
+        "new": 145
       }
     },
     "name": "Corpse Burst",
@@ -72161,7 +72891,7 @@
     "icon": "icon.skill1155",
     "operate_type": 0,
     "is_magic": 1,
-    "mp_consume": 260,
+    "mp_consume": 150,
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
@@ -72180,7 +72910,7 @@
     "changes": {
       "mp_consume": {
         "old": 48,
-        "new": 260
+        "new": 150
       }
     },
     "name": "Corpse Burst",
@@ -72192,7 +72922,7 @@
     "icon": "icon.skill1155",
     "operate_type": 0,
     "is_magic": 1,
-    "mp_consume": 270,
+    "mp_consume": 160,
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
@@ -72211,7 +72941,7 @@
     "changes": {
       "mp_consume": {
         "old": 49,
-        "new": 270
+        "new": 160
       }
     },
     "name": "Corpse Burst",
@@ -72223,7 +72953,7 @@
     "icon": "icon.skill1155",
     "operate_type": 0,
     "is_magic": 1,
-    "mp_consume": 280,
+    "mp_consume": 170,
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
@@ -72242,7 +72972,7 @@
     "changes": {
       "mp_consume": {
         "old": 52,
-        "new": 280
+        "new": 170
       }
     },
     "name": "Corpse Burst",
@@ -73978,7 +74708,7 @@
     "icon": "icon.skill1233",
     "operate_type": 1,
     "is_magic": 1,
-    "mp_consume": 68,
+    "mp_consume": 62,
     "hp_consume": 0,
     "consume_item_id": 0,
     "consume_item_count": 0,
@@ -73997,7 +74727,7 @@
     "changes": {
       "mp_consume": {
         "old": 77,
-        "new": 68
+        "new": 62
       },
       "cast_range": {
         "old": 600,
@@ -74005,11 +74735,36 @@
       },
       "description": {
         "old": "Puts poisonous sand into a body. Intensity 6.",
-        "new": "Deals earth magic damage and injects poisonous sand into the body. Power 54. Intensity 6."
+        "new": "Deals earth magic damage and injects poisonous sand into the body. Power 54. Intensity 5.5."
       }
     },
     "name": "Decay",
-    "description": "Deals earth magic damage and injects poisonous sand into the body. Power 54. Intensity 6."
+    "description": "Deals earth magic damage and injects poisonous sand into the body. Power 54. Intensity 5.5."
+  },
+  {
+    "skill_id": 1233,
+    "skill_level": 3,
+    "icon": "icon.skill1233",
+    "operate_type": 1,
+    "is_magic": 1,
+    "mp_consume": 68,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": 900,
+    "skill_time": 4,
+    "reuse_delay": 6,
+    "abnormal_time": 15,
+    "abnormal_id": 1,
+    "hit_time": 4,
+    "animation": "F",
+    "cast_style": 1,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Decay",
+    "description": "Deals earth magic damage and injects poisonous sand into the body. Power 59. Intensity 6."
   },
   {
     "skill_id": 1234,
@@ -77527,11 +78282,11 @@
     "changes": {
       "description": {
         "old": "Rapidly recovers HP of clan members.",
-        "new": "Rapidly recovers HP of clan members.                "
+        "new": "Rapidly restores clan members' HP. Your magical abilities are harder to interrupt. Additionally increases the p.def of magic-class equipment.               "
       }
     },
     "name": "Heart of Paagrio ",
-    "description": "Rapidly recovers HP of clan members.                "
+    "description": "Rapidly restores clan members' HP. Your magical abilities are harder to interrupt. Additionally increases the p.def of magic-class equipment.               "
   },
   {
     "skill_id": 1256,
@@ -77558,11 +78313,11 @@
     "changes": {
       "description": {
         "old": "Rapidly recovers HP of clan members.",
-        "new": "Rapidly recovers HP of clan members.                "
+        "new": "Rapidly restores clan members' HP. Your magical abilities are harder to interrupt. Additionally increases the p.def of magic-class equipment.               "
       }
     },
     "name": "Heart of Paagrio ",
-    "description": "Rapidly recovers HP of clan members.                "
+    "description": "Rapidly restores clan members' HP. Your magical abilities are harder to interrupt. Additionally increases the p.def of magic-class equipment.               "
   },
   {
     "skill_id": 1256,
@@ -77589,11 +78344,11 @@
     "changes": {
       "description": {
         "old": "Rapidly recovers HP of clan members.",
-        "new": "Rapidly recovers HP of clan members.                "
+        "new": "Rapidly restores clan members' HP. Your magical abilities are harder to interrupt. Additionally increases the p.def of magic-class equipment.               "
       }
     },
     "name": "Heart of Paagrio ",
-    "description": "Rapidly recovers HP of clan members.                "
+    "description": "Rapidly restores clan members' HP. Your magical abilities are harder to interrupt. Additionally increases the p.def of magic-class equipment.               "
   },
   {
     "skill_id": 1256,
@@ -77620,11 +78375,11 @@
     "changes": {
       "description": {
         "old": "Rapidly recovers HP of clan members.",
-        "new": "Rapidly recovers HP of clan members.                "
+        "new": "Rapidly restores clan members' HP. Your magical abilities are harder to interrupt. Additionally increases the p.def of magic-class equipment.               "
       }
     },
     "name": "Heart of Paagrio ",
-    "description": "Rapidly recovers HP of clan members.                "
+    "description": "Rapidly restores clan members' HP. Your magical abilities are harder to interrupt. Additionally increases the p.def of magic-class equipment.               "
   },
   {
     "skill_id": 1257,
@@ -78485,9 +79240,15 @@
     "bar_level_main": 1,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Greatly reduces the probability of falling into a state of paralysis, hold, sleep or shock during a short period of time. Effect 1",
+        "new": "Greatly reduces the probability of falling into a state of paralysis, hold, silence, sleep or shock during a short period of time. Effect 1"
+      }
+    },
     "name": "Lionheart",
-    "description": "Greatly reduces the probability of falling into a state of paralysis, hold, sleep or shock during a short period of time. Effect 1"
+    "description": "Greatly reduces the probability of falling into a state of paralysis, hold, silence, sleep or shock during a short period of time. Effect 1"
   },
   {
     "skill_id": 287,
@@ -78510,9 +79271,15 @@
     "bar_level_main": 1,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Greatly reduces the probability of falling into a state of paralysis, hold, sleep or shock during a short period of time. Effect 2",
+        "new": "Greatly reduces the probability of falling into a state of paralysis, hold, silence, sleep or shock during a short period of time. Effect 2"
+      }
+    },
     "name": "Lionheart",
-    "description": "Greatly reduces the probability of falling into a state of paralysis, hold, sleep or shock during a short period of time. Effect 2"
+    "description": "Greatly reduces the probability of falling into a state of paralysis, hold, silence, sleep or shock during a short period of time. Effect 2"
   },
   {
     "skill_id": 287,
@@ -78535,9 +79302,15 @@
     "bar_level_main": 1,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "Greatly reduces the probability of falling into a state of paralysis, hold, sleep or shock during a short period of time. Effect 3",
+        "new": "Greatly reduces the probability of falling into a state of paralysis, hold, silence, sleep or shock during a short period of time. Effect 3"
+      }
+    },
     "name": "Lionheart",
-    "description": "Greatly reduces the probability of falling into a state of paralysis, hold, sleep or shock during a short period of time. Effect 3"
+    "description": "Greatly reduces the probability of falling into a state of paralysis, hold, silence, sleep or shock during a short period of time. Effect 3"
   },
   {
     "skill_id": 288,
@@ -95343,8 +96116,14 @@
     "bar_level_main": 1,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
-    "name": "none",
+    "is_changed": true,
+    "changes": {
+      "name": {
+        "old": "none",
+        "new": "Recharge"
+      }
+    },
+    "name": "Recharge",
     "description": "none"
   },
   {
@@ -95368,8 +96147,14 @@
     "bar_level_main": 1,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
-    "name": "none",
+    "is_changed": true,
+    "changes": {
+      "name": {
+        "old": "none",
+        "new": "Recharge"
+      }
+    },
+    "name": "Recharge",
     "description": "none"
   },
   {
@@ -95393,8 +96178,14 @@
     "bar_level_main": 1,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
-    "name": "none",
+    "is_changed": true,
+    "changes": {
+      "name": {
+        "old": "none",
+        "new": "Recharge"
+      }
+    },
+    "name": "Recharge",
     "description": "none"
   },
   {
@@ -95418,8 +96209,14 @@
     "bar_level_main": 1,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
-    "name": "none",
+    "is_changed": true,
+    "changes": {
+      "name": {
+        "old": "none",
+        "new": "Recharge"
+      }
+    },
+    "name": "Recharge",
     "description": "none"
   },
   {
@@ -95443,8 +96240,14 @@
     "bar_level_main": 1,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
-    "name": "none",
+    "is_changed": true,
+    "changes": {
+      "name": {
+        "old": "none",
+        "new": "Recharge"
+      }
+    },
+    "name": "Recharge",
     "description": "none"
   },
   {
@@ -95468,8 +96271,14 @@
     "bar_level_main": 1,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
-    "name": "none",
+    "is_changed": true,
+    "changes": {
+      "name": {
+        "old": "none",
+        "new": "Recharge"
+      }
+    },
+    "name": "Recharge",
     "description": "none"
   },
   {
@@ -95493,8 +96302,14 @@
     "bar_level_main": 1,
     "bar_level_sub_max": 1,
     "is_new": false,
-    "is_changed": false,
-    "name": "none",
+    "is_changed": true,
+    "changes": {
+      "name": {
+        "old": "none",
+        "new": "Recharge"
+      }
+    },
+    "name": "Recharge",
     "description": "none"
   },
   {
@@ -96463,10 +97278,10 @@
     "changes": {
       "name": {
         "old": "none",
-        "new": "Unheal Power"
+        "new": "Poison Attack"
       }
     },
-    "name": "Unheal Power",
+    "name": "Poison Attack",
     "description": "HP decreases slowly. Intensity 2."
   },
   {
@@ -96494,10 +97309,10 @@
     "changes": {
       "name": {
         "old": "none",
-        "new": "Unheal Power"
+        "new": "Poison Attack"
       }
     },
-    "name": "Unheal Power",
+    "name": "Poison Attack",
     "description": "HP decreases slowly. Intensity 3."
   },
   {
@@ -96525,10 +97340,10 @@
     "changes": {
       "name": {
         "old": "none",
-        "new": "Unheal Power"
+        "new": "Poison Attack"
       }
     },
-    "name": "Unheal Power",
+    "name": "Poison Attack",
     "description": "HP decreases slowly. Intensity 4."
   },
   {
@@ -96556,10 +97371,10 @@
     "changes": {
       "name": {
         "old": "none",
-        "new": "Unheal Power"
+        "new": "Poison Attack"
       }
     },
-    "name": "Unheal Power",
+    "name": "Poison Attack",
     "description": "HP decreases slowly. Intensity 5."
   },
   {
@@ -96587,10 +97402,10 @@
     "changes": {
       "name": {
         "old": "none",
-        "new": "Unheal Power"
+        "new": "Poison Attack"
       }
     },
-    "name": "Unheal Power",
+    "name": "Poison Attack",
     "description": "HP decreases slowly. Intensity 6."
   },
   {
@@ -96618,10 +97433,10 @@
     "changes": {
       "name": {
         "old": "none",
-        "new": "Unheal Power"
+        "new": "Poison Attack"
       }
     },
-    "name": "Unheal Power",
+    "name": "Poison Attack",
     "description": "HP decreases slowly. Intensity 7."
   },
   {
@@ -96649,10 +97464,10 @@
     "changes": {
       "name": {
         "old": "none",
-        "new": "Unheal Power"
+        "new": "Poison Attack"
       }
     },
-    "name": "Unheal Power",
+    "name": "Poison Attack",
     "description": "HP decreases slowly. Intensity 8."
   },
   {
@@ -96680,10 +97495,10 @@
     "changes": {
       "name": {
         "old": "none",
-        "new": "Unheal Power"
+        "new": "Poison Attack"
       }
     },
-    "name": "Unheal Power",
+    "name": "Poison Attack",
     "description": "HP decreases slowly. Intensity 2."
   },
   {
@@ -96711,10 +97526,10 @@
     "changes": {
       "name": {
         "old": "none",
-        "new": "Unheal Power"
+        "new": "Poison Attack"
       }
     },
-    "name": "Unheal Power",
+    "name": "Poison Attack",
     "description": "HP decreases slowly. Intensity 3."
   },
   {
@@ -96742,10 +97557,10 @@
     "changes": {
       "name": {
         "old": "none",
-        "new": "Unheal Power"
+        "new": "Poison Attack"
       }
     },
-    "name": "Unheal Power",
+    "name": "Poison Attack",
     "description": "HP decreases slowly. Intensity 4."
   },
   {
@@ -96773,10 +97588,10 @@
     "changes": {
       "name": {
         "old": "none",
-        "new": "Unheal Power"
+        "new": "Poison Attack"
       }
     },
-    "name": "Unheal Power",
+    "name": "Poison Attack",
     "description": "HP decreases slowly. Intensity 5."
   },
   {
@@ -96804,10 +97619,10 @@
     "changes": {
       "name": {
         "old": "none",
-        "new": "Unheal Power"
+        "new": "Poison Attack"
       }
     },
-    "name": "Unheal Power",
+    "name": "Poison Attack",
     "description": "HP decreases slowly. Intensity 6."
   },
   {
@@ -96835,10 +97650,10 @@
     "changes": {
       "name": {
         "old": "none",
-        "new": "Unheal Power"
+        "new": "Poison Attack"
       }
     },
-    "name": "Unheal Power",
+    "name": "Poison Attack",
     "description": "HP decreases slowly. Intensity 7."
   },
   {
@@ -96866,10 +97681,10 @@
     "changes": {
       "name": {
         "old": "none",
-        "new": "Unheal Power"
+        "new": "Poison Attack"
       }
     },
-    "name": "Unheal Power",
+    "name": "Poison Attack",
     "description": "HP decreases slowly. Intensity 8."
   },
   {
@@ -99922,6 +100737,31 @@
         "new": "Temporarily decreases attack and casting speed. Intensity 5.                              "
       }
     },
+    "name": "Drop Attack Speed",
+    "description": "Temporarily decreases attack and casting speed. Intensity 5.                              "
+  },
+  {
+    "skill_id": 4070,
+    "skill_level": 2,
+    "icon": "icon.skill1206",
+    "operate_type": 1,
+    "is_magic": 0,
+    "mp_consume": 0,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 0,
+    "reuse_delay": 0,
+    "abnormal_time": 120,
+    "abnormal_id": 1,
+    "hit_time": 0,
+    "animation": "none",
+    "cast_style": 1,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
     "name": "Drop Attack Speed",
     "description": "Temporarily decreases attack and casting speed. Intensity 5.                              "
   },
@@ -106333,6 +107173,131 @@
     "is_changed": false
   },
   {
+    "skill_id": 3010,
+    "skill_level": 1,
+    "icon": "icon.shield_leather_shield_i00",
+    "operate_type": 2,
+    "is_magic": 0,
+    "mp_consume": 0,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 0,
+    "reuse_delay": 0,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 0,
+    "animation": "none",
+    "cast_style": 0,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 2,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Ghost Shield Bonus",
+    "description": "You gain a bonus when wearing a shield."
+  },
+  {
+    "skill_id": 3011,
+    "skill_level": 1,
+    "icon": "icon.shield_leather_shield_i00",
+    "operate_type": 2,
+    "is_magic": 0,
+    "mp_consume": 0,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 0,
+    "reuse_delay": 0,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 0,
+    "animation": "none",
+    "cast_style": 0,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 2,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Shield of Solar Eclipse Bonus",
+    "description": "You gain a bonus when wearing a shield"
+  },
+  {
+    "skill_id": 3012,
+    "skill_level": 1,
+    "icon": "icon.armor_squires_shirt_i00",
+    "operate_type": 2,
+    "is_magic": 0,
+    "mp_consume": 0,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 0,
+    "reuse_delay": 0,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 0,
+    "animation": "none",
+    "cast_style": 0,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 2,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Ghost Heavy Set",
+    "description": "You have collected a full set. And now you have all its bonuses."
+  },
+  {
+    "skill_id": 3013,
+    "skill_level": 1,
+    "icon": "icon.armor_squires_shirt_i00",
+    "operate_type": 2,
+    "is_magic": 0,
+    "mp_consume": 0,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 0,
+    "reuse_delay": 0,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 0,
+    "animation": "none",
+    "cast_style": 0,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 2,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Unicorn Leather Set",
+    "description": "You have collected a full set. And now you have all its bonuses."
+  },
+  {
+    "skill_id": 3014,
+    "skill_level": 1,
+    "icon": "icon.armor_squires_shirt_i00",
+    "operate_type": 2,
+    "is_magic": 0,
+    "mp_consume": 0,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 0,
+    "reuse_delay": 0,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 0,
+    "animation": "none",
+    "cast_style": 0,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 2,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Solar Eclipse Set",
+    "description": "You have collected a full set. And now you have all its bonuses."
+  },
+  {
     "skill_id": 3703,
     "skill_level": 1,
     "icon": "icon.Penalty_i.HeavyPenalty",
@@ -107883,5 +108848,205 @@
     "is_changed": false,
     "name": "Charmed Wand",
     "description": "Equipped with a magic wand/sword that reduces the MP consumption of magic skills."
+  },
+  {
+    "skill_id": 3007,
+    "skill_level": 1,
+    "icon": "icon.shield_sages_shield_i01",
+    "operate_type": 2,
+    "is_magic": 0,
+    "mp_consume": 0,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 5,
+    "reuse_delay": 0,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 5,
+    "animation": "none",
+    "cast_style": 0,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Web Protect",
+    "description": "Shrouded in mystery."
+  },
+  {
+    "skill_id": 7050,
+    "skill_level": 1,
+    "icon": "icon.skill1201",
+    "operate_type": 1,
+    "is_magic": 0,
+    "mp_consume": 0,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": 600,
+    "skill_time": 0,
+    "reuse_delay": 0,
+    "abnormal_time": 3,
+    "abnormal_id": 20,
+    "hit_time": 0,
+    "animation": "C",
+    "cast_style": 1,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Bandit Stronghold Immobilize",
+    "description": "Prevents movement for 3 seconds while the Bandit Stronghold entry period is in progress."
+  },
+  {
+    "skill_id": 3008,
+    "skill_level": 1,
+    "icon": "icon.death_whisper",
+    "operate_type": 1,
+    "is_magic": 0,
+    "mp_consume": 0,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 5,
+    "reuse_delay": 0,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 5,
+    "animation": "none",
+    "cast_style": 0,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Death Whisper Boost",
+    "description": "Restores lost critical hit power while a bow and dagger are equipped."
+  },
+  {
+    "skill_id": 3009,
+    "skill_level": 1,
+    "icon": "icon.agility",
+    "operate_type": 1,
+    "is_magic": 0,
+    "mp_consume": 0,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 5,
+    "reuse_delay": 0,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 5,
+    "animation": "none",
+    "cast_style": 0,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 1,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Agility Boost",
+    "description": "Restores lost agility power."
+  },
+  {
+    "skill_id": 3015,
+    "skill_level": 1,
+    "icon": "icon.accessary_earing_of_holy_spirit_i00",
+    "operate_type": 2,
+    "is_magic": 0,
+    "mp_consume": 0,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 0,
+    "reuse_delay": 0,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 0,
+    "animation": "none",
+    "cast_style": 0,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 2,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Jewerly boost",
+    "description": "Your jewelry provides additional power."
+  },
+  {
+    "skill_id": 3016,
+    "skill_level": 1,
+    "icon": "icon.accessary_necklace_of_holy_spirit_i00",
+    "operate_type": 2,
+    "is_magic": 0,
+    "mp_consume": 0,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 0,
+    "reuse_delay": 0,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 0,
+    "animation": "none",
+    "cast_style": 0,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 2,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Jewerly boost",
+    "description": "Your jewelry provides additional power."
+  },
+  {
+    "skill_id": 3017,
+    "skill_level": 1,
+    "icon": "icon.accessary_ring_of_holy_spirit_i00",
+    "operate_type": 2,
+    "is_magic": 0,
+    "mp_consume": 0,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 0,
+    "reuse_delay": 0,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 0,
+    "animation": "none",
+    "cast_style": 0,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 2,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Jewerly boost",
+    "description": "Your jewelry provides additional power."
+  },
+  {
+    "skill_id": 3018,
+    "skill_level": 1,
+    "icon": "icon.accessary_elemental_necklace_i00",
+    "operate_type": 2,
+    "is_magic": 0,
+    "mp_consume": 0,
+    "hp_consume": 0,
+    "consume_item_id": 0,
+    "consume_item_count": 0,
+    "cast_range": "-1",
+    "skill_time": 0,
+    "reuse_delay": 0,
+    "abnormal_time": 0,
+    "abnormal_id": 1,
+    "hit_time": 0,
+    "animation": "none",
+    "cast_style": 0,
+    "bar_level_main": 1,
+    "bar_level_sub_max": 2,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Jewerly boost",
+    "description": "Your jewelry provides additional power."
   }
 ]

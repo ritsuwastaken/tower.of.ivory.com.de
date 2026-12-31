@@ -9381,121 +9381,121 @@
       "DropItemsTex.MMagic_m005_t01_u1"
     ],
     "icon": [
-      "icon.armor_composite_armor_i02",
-      "icon.armor_composite_armor_i00",
-      "icon.armor_composite_armor_i01"
+      "icon.dark_armor",
+      "icon.dark_armor_1",
+      "icon.dark_stockings"
     ],
     "mfighter_mesh": [
       "LineageWarriors.MFighter_m002_u",
       "LineageWarriors.MFighter_m006_l"
     ],
     "mfighter_texture": [
-      "MFighter.MFighter_m002_t45_u",
-      "MFighter.MFighter_m006_t45_l"
+      "unicornshadowsolar.dark_armor_mfigh",
+      "unicornshadowsolar.dark_stock_mfigh"
     ],
     "ffighter_mesh": [
       "LineageWarriors.FFighter_m002_u",
       "LineageWarriors.FFighter_m006_l"
     ],
     "ffighter_texture": [
-      "FFighter.FFighter_m002_t45_u",
-      "FFighter.FFighter_m006_t45_l"
+      "unicornshadowsolar.dark_armor_ffigh",
+      "unicornshadowsolar.dark_stock_ffigh"
     ],
     "mmagic_mesh": [
       "LineageWarriors.MMagic_m006_u",
       "LineageWarriors.MMagic_m006_u"
     ],
     "mmagic_texture": [
-      "MMagic.MMagic_m006_t45_u",
-      "MMagic.MMagic_m006_t45_u"
+      "unicornshadowsolar.dark_armor_mmagic",
+      "unicornshadowsolar.dark_armor_mmagic"
     ],
     "fmagic_mesh": [
       "LineageWarriors.FMagic_m009_u",
       "LineageWarriors.FMagic_m009_l"
     ],
     "fmagic_texture": [
-      "FMagic.FMagic_m009_t45_u",
-      "FMagic.FMagic_m009_t45_l"
+      "unicornshadowsolar.dark_armor_fmagic",
+      "unicornshadowsolar.dark_stoc_fmagic"
     ],
     "melf_mesh": [
       "LineageWarriors.MElf_m008_u",
       "LineageWarriors.MElf_m008_l"
     ],
     "melf_texture": [
-      "MElf.MElf_m008_t45_u",
-      "MElf.MElf_m008_t45_l"
+      "unicornshadowsolar.dark_armor_melf",
+      "unicornshadowsolar.dark_stock_melf"
     ],
     "felf_mesh": [
       "LineageWarriors.FElf_m008_u",
       "LineageWarriors.FElf_m007_l"
     ],
     "felf_texture": [
-      "FElf.FElf_m008_t45_u",
-      "FElf.FElf_m007_t45_l"
+      "unicornshadowsolar.dark_armor_felf",
+      "unicornshadowsolar.dark_stock_felf"
     ],
     "mdarkelf_mesh": [
       "LineageWarriors.MDarkElf_m007_u",
       "LineageWarriors.MDarkElf_m007_l"
     ],
     "mdarkelf_texture": [
-      "MDarkElf.MDarkElf_m007_t45_u",
-      "MDarkElf.MDarkElf_m007_t45_l"
+      "unicornshadowsolar.dark_armor_mdark",
+      "unicornshadowsolar.dark_stock_mdark"
     ],
     "fdarkelf_mesh": [
       "LineageWarriors.FDarkElf_m006_u",
       "LineageWarriors.FDarkElf_m002_l"
     ],
     "fdarkelf_texture": [
-      "FDarkElf.FDarkElf_m006_t45_u",
-      "FDarkElf.FDarkElf_m002_t45_l"
+      "UnicornShadowSolar.dark_armor",
+      "UnicornShadowSolar.dark_stockings_fdark"
     ],
     "mdwarf_mesh": [
       "LineageWarriors.MDwarf_m007_u",
       "LineageWarriors.MDwarf_m007_l"
     ],
     "mdwarf_texture": [
-      "MDwarf.MDwarf_m007_t45_u",
-      "MDwarf.MDwarf_m007_t45_l"
+      "unicornshadowsolar.dark_armor_mdwarf",
+      "unicornshadowsolar.dark_stock_mdwarf"
     ],
     "fdwarf_mesh": [
       "LineageWarriors.FDwarf_m007_u",
       "LineageWarriors.FDwarf_m007_l"
     ],
     "fdwarf_texture": [
-      "FDwarf.FDwarf_m007_t45_u",
-      "FDwarf.FDwarf_m007_t45_l"
+      "unicornshadowsolar.dark_armor_dwarf",
+      "unicornshadowsolar.dark_stock_fdwarf"
     ],
     "morc_mesh": [
       "LineageWarriors.MOrc_m005_u",
       "LineageWarriors.MOrc_m003_l"
     ],
     "morc_texture": [
-      "MOrc.MOrc_m005_t45_u",
-      "MOrc.MOrc_m003_t45_l"
+      "unicornshadowsolar.dark_armor_morc",
+      "unicornshadowsolar.dark_stock_morc"
     ],
     "forc_mesh": [
       "LineageWarriors.FOrc_m005_u",
       "LineageWarriors.FOrc_m003_l"
     ],
     "forc_texture": [
-      "FOrc.FOrc_m005_t45_u",
-      "FOrc.FOrc_m003_t45_l"
+      "unicornshadowsolar.dark_armor_forc",
+      "unicornshadowsolar.dark_stock_forc"
     ],
     "mshaman_mesh": [
       "LineageWarriors.MShaman_m005_u",
       "LineageWarriors.MShaman_m005_l"
     ],
     "mshaman_texture": [
-      "MShaman.MShaman_m005_t45_u",
-      "MShaman.MShaman_m005_t45_l"
+      "unicornshadowsolar.dark_armor_msham",
+      "unicornshadowsolar.dark_stock_msham"
     ],
     "fshaman_mesh": [
       "LineageWarriors.FShaman_m005_u",
       "LineageWarriors.FShaman_m005_l"
     ],
     "fshaman_texture": [
-      "FShaman.FShaman_m005_t45_u",
-      "FShaman.FShaman_m005_t45_l"
+      "unicornshadowsolar.dark_armor_fsham",
+      "unicornshadowsolar.dark_stock_fsham"
     ],
     "npc_mesh": [
       "none"
@@ -9514,20 +9514,194 @@
     "equip_sound": "ItemSound.item_drop_equip_armor_leather",
     "attack_effect": "LineageEffect.p_u002_a",
     "armor_type": "heavy",
-    "weight": 6400,
+    "weight": 10400,
     "material_type": "blood_steel",
-    "crystal_type": "b",
+    "crystal_type": "c",
     "avoid_modify": 0,
     "durability": 90,
-    "physical_defense": 301,
+    "physical_defense": 239,
     "magical_defense": 0,
     "mp_bonus": 0,
     "base_price": 6770000,
     "crystal_count": 902,
     "is_new": false,
-    "is_changed": false,
-    "name": "Red Flame Armor",
-    "description": ""
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": [
+          "icon.armor_composite_armor_i02",
+          "icon.armor_composite_armor_i00",
+          "icon.armor_composite_armor_i01"
+        ],
+        "new": [
+          "icon.dark_armor",
+          "icon.dark_armor_1",
+          "icon.dark_stockings"
+        ]
+      },
+      "mfighter_texture": {
+        "old": [
+          "MFighter.MFighter_m002_t45_u",
+          "MFighter.MFighter_m006_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_mfigh",
+          "unicornshadowsolar.dark_stock_mfigh"
+        ]
+      },
+      "ffighter_texture": {
+        "old": [
+          "FFighter.FFighter_m002_t45_u",
+          "FFighter.FFighter_m006_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_ffigh",
+          "unicornshadowsolar.dark_stock_ffigh"
+        ]
+      },
+      "mmagic_texture": {
+        "old": [
+          "MMagic.MMagic_m006_t45_u",
+          "MMagic.MMagic_m006_t45_u"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_mmagic",
+          "unicornshadowsolar.dark_armor_mmagic"
+        ]
+      },
+      "fmagic_texture": {
+        "old": [
+          "FMagic.FMagic_m009_t45_u",
+          "FMagic.FMagic_m009_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_fmagic",
+          "unicornshadowsolar.dark_stoc_fmagic"
+        ]
+      },
+      "melf_texture": {
+        "old": [
+          "MElf.MElf_m008_t45_u",
+          "MElf.MElf_m008_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_melf",
+          "unicornshadowsolar.dark_stock_melf"
+        ]
+      },
+      "felf_texture": {
+        "old": [
+          "FElf.FElf_m008_t45_u",
+          "FElf.FElf_m007_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_felf",
+          "unicornshadowsolar.dark_stock_felf"
+        ]
+      },
+      "mdarkelf_texture": {
+        "old": [
+          "MDarkElf.MDarkElf_m007_t45_u",
+          "MDarkElf.MDarkElf_m007_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_mdark",
+          "unicornshadowsolar.dark_stock_mdark"
+        ]
+      },
+      "fdarkelf_texture": {
+        "old": [
+          "FDarkElf.FDarkElf_m006_t45_u",
+          "FDarkElf.FDarkElf_m002_t45_l"
+        ],
+        "new": [
+          "UnicornShadowSolar.dark_armor",
+          "UnicornShadowSolar.dark_stockings_fdark"
+        ]
+      },
+      "mdwarf_texture": {
+        "old": [
+          "MDwarf.MDwarf_m007_t45_u",
+          "MDwarf.MDwarf_m007_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_mdwarf",
+          "unicornshadowsolar.dark_stock_mdwarf"
+        ]
+      },
+      "fdwarf_texture": {
+        "old": [
+          "FDwarf.FDwarf_m007_t45_u",
+          "FDwarf.FDwarf_m007_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_dwarf",
+          "unicornshadowsolar.dark_stock_fdwarf"
+        ]
+      },
+      "morc_texture": {
+        "old": [
+          "MOrc.MOrc_m005_t45_u",
+          "MOrc.MOrc_m003_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_morc",
+          "unicornshadowsolar.dark_stock_morc"
+        ]
+      },
+      "forc_texture": {
+        "old": [
+          "FOrc.FOrc_m005_t45_u",
+          "FOrc.FOrc_m003_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_forc",
+          "unicornshadowsolar.dark_stock_forc"
+        ]
+      },
+      "mshaman_texture": {
+        "old": [
+          "MShaman.MShaman_m005_t45_u",
+          "MShaman.MShaman_m005_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_msham",
+          "unicornshadowsolar.dark_stock_msham"
+        ]
+      },
+      "fshaman_texture": {
+        "old": [
+          "FShaman.FShaman_m005_t45_u",
+          "FShaman.FShaman_m005_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_fsham",
+          "unicornshadowsolar.dark_stock_fsham"
+        ]
+      },
+      "weight": {
+        "old": 6400,
+        "new": 10400
+      },
+      "crystal_type": {
+        "old": "b",
+        "new": "c"
+      },
+      "physical_defense": {
+        "old": 301,
+        "new": 239
+      },
+      "name": {
+        "old": "Red Flame Armor",
+        "new": "Ghost Heavy Armor"
+      },
+      "description": {
+        "old": "",
+        "new": "Consists of Narsell crystals.  Armor, gauntlets, boots, helm                                            | Dex +1, attack speed +5%    | Stun res +10%, Cast spd +28 | HP Regen +2, speed +4"
+      }
+    },
+    "name": "Ghost Heavy Armor",
+    "description": "Consists of Narsell crystals.  Armor, gauntlets, boots, helm                                            | Dex +1, attack speed +5%    | Stun res +10%, Cast spd +28 | HP Regen +2, speed +4"
   },
   {
     "object_id": 364,
@@ -17092,121 +17266,121 @@
       "DropItemsTex.MMagic_m005_t01_u1"
     ],
     "icon": [
-      "icon.armor_composite_armor_i02",
-      "icon.armor_composite_armor_i00",
-      "icon.armor_composite_armor_i01"
+      "icon.dark_armor",
+      "icon.dark_armor_1",
+      "icon.dark_stockings"
     ],
     "mfighter_mesh": [
       "LineageWarriors.MFighter_m002_u",
       "LineageWarriors.MFighter_m006_l"
     ],
     "mfighter_texture": [
-      "MFighter.MFighter_m002_t45_u",
-      "MFighter.MFighter_m006_t45_l"
+      "unicornshadowsolar.dark_armor_mfigh",
+      "unicornshadowsolar.dark_stock_mfigh"
     ],
     "ffighter_mesh": [
       "LineageWarriors.FFighter_m002_u",
       "LineageWarriors.FFighter_m006_l"
     ],
     "ffighter_texture": [
-      "FFighter.FFighter_m002_t45_u",
-      "FFighter.FFighter_m006_t45_l"
+      "unicornshadowsolar.dark_armor_ffigh",
+      "unicornshadowsolar.dark_stock_ffigh"
     ],
     "mmagic_mesh": [
       "LineageWarriors.MMagic_m006_u",
       "LineageWarriors.MMagic_m006_u"
     ],
     "mmagic_texture": [
-      "MMagic.MMagic_m006_t45_u",
-      "MMagic.MMagic_m006_t45_u"
+      "unicornshadowsolar.dark_armor_mmagic",
+      "unicornshadowsolar.dark_armor_mmagic"
     ],
     "fmagic_mesh": [
       "LineageWarriors.FMagic_m009_u",
       "LineageWarriors.FMagic_m009_l"
     ],
     "fmagic_texture": [
-      "FMagic.FMagic_m009_t45_u",
-      "FMagic.FMagic_m009_t45_l"
+      "unicornshadowsolar.dark_armor_fmagic",
+      "unicornshadowsolar.dark_stoc_fmagic"
     ],
     "melf_mesh": [
       "LineageWarriors.MElf_m008_u",
       "LineageWarriors.MElf_m008_l"
     ],
     "melf_texture": [
-      "MElf.MElf_m008_t45_u",
-      "MElf.MElf_m008_t45_l"
+      "unicornshadowsolar.dark_armor_melf",
+      "unicornshadowsolar.dark_stock_melf"
     ],
     "felf_mesh": [
       "LineageWarriors.FElf_m008_u",
       "LineageWarriors.FElf_m007_l"
     ],
     "felf_texture": [
-      "FElf.FElf_m008_t45_u",
-      "FElf.FElf_m007_t45_l"
+      "unicornshadowsolar.dark_armor_felf",
+      "unicornshadowsolar.dark_stock_felf"
     ],
     "mdarkelf_mesh": [
       "LineageWarriors.MDarkElf_m007_u",
       "LineageWarriors.MDarkElf_m007_l"
     ],
     "mdarkelf_texture": [
-      "MDarkElf.MDarkElf_m007_t45_u",
-      "MDarkElf.MDarkElf_m007_t45_l"
+      "unicornshadowsolar.dark_armor_mdark",
+      "unicornshadowsolar.dark_stock_mdark"
     ],
     "fdarkelf_mesh": [
       "LineageWarriors.FDarkElf_m006_u",
       "LineageWarriors.FDarkElf_m002_l"
     ],
     "fdarkelf_texture": [
-      "FDarkElf.FDarkElf_m006_t45_u",
-      "FDarkElf.FDarkElf_m002_t45_l"
+      "UnicornShadowSolar.dark_armor",
+      "UnicornShadowSolar.dark_stockings_fdark"
     ],
     "mdwarf_mesh": [
       "LineageWarriors.MDwarf_m007_u",
       "LineageWarriors.MDwarf_m007_l"
     ],
     "mdwarf_texture": [
-      "MDwarf.MDwarf_m007_t45_u",
-      "MDwarf.MDwarf_m007_t45_l"
+      "unicornshadowsolar.dark_armor_mdwarf",
+      "unicornshadowsolar.dark_stock_mdwarf"
     ],
     "fdwarf_mesh": [
       "LineageWarriors.FDwarf_m007_u",
       "LineageWarriors.FDwarf_m007_l"
     ],
     "fdwarf_texture": [
-      "FDwarf.FDwarf_m007_t45_u",
-      "FDwarf.FDwarf_m007_t45_l"
+      "unicornshadowsolar.dark_armor_dwarf",
+      "unicornshadowsolar.dark_stock_fdwarf"
     ],
     "morc_mesh": [
       "LineageWarriors.MOrc_m005_u",
       "LineageWarriors.MOrc_m003_l"
     ],
     "morc_texture": [
-      "MOrc.MOrc_m005_t45_u",
-      "MOrc.MOrc_m003_t45_l"
+      "unicornshadowsolar.dark_armor_morc",
+      "unicornshadowsolar.dark_stock_morc"
     ],
     "forc_mesh": [
       "LineageWarriors.FOrc_m005_u",
       "LineageWarriors.FOrc_m003_l"
     ],
     "forc_texture": [
-      "FOrc.FOrc_m005_t45_u",
-      "FOrc.FOrc_m003_t45_l"
+      "unicornshadowsolar.dark_armor_forc",
+      "unicornshadowsolar.dark_stock_forc"
     ],
     "mshaman_mesh": [
       "LineageWarriors.MShaman_m005_u",
       "LineageWarriors.MShaman_m005_l"
     ],
     "mshaman_texture": [
-      "MShaman.MShaman_m005_t45_u",
-      "MShaman.MShaman_m005_t45_l"
+      "unicornshadowsolar.dark_armor_msham",
+      "unicornshadowsolar.dark_stock_msham"
     ],
     "fshaman_mesh": [
       "LineageWarriors.FShaman_m005_u",
       "LineageWarriors.FShaman_m005_l"
     ],
     "fshaman_texture": [
-      "FShaman.FShaman_m005_t45_u",
-      "FShaman.FShaman_m005_t45_l"
+      "unicornshadowsolar.dark_armor_fsham",
+      "unicornshadowsolar.dark_stock_fsham"
     ],
     "npc_mesh": [
       "none"
@@ -17227,18 +17401,184 @@
     "armor_type": "light",
     "weight": 1280,
     "material_type": "leather",
-    "crystal_type": "a",
+    "crystal_type": "c",
     "avoid_modify": 0,
     "durability": 90,
-    "physical_defense": 238,
+    "physical_defense": 179,
     "magical_defense": 0,
     "mp_bonus": 0,
     "base_price": 7730000,
     "crystal_count": 618,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": [
+          "icon.armor_composite_armor_i02",
+          "icon.armor_composite_armor_i00",
+          "icon.armor_composite_armor_i01"
+        ],
+        "new": [
+          "icon.dark_armor",
+          "icon.dark_armor_1",
+          "icon.dark_stockings"
+        ]
+      },
+      "mfighter_texture": {
+        "old": [
+          "MFighter.MFighter_m002_t45_u",
+          "MFighter.MFighter_m006_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_mfigh",
+          "unicornshadowsolar.dark_stock_mfigh"
+        ]
+      },
+      "ffighter_texture": {
+        "old": [
+          "FFighter.FFighter_m002_t45_u",
+          "FFighter.FFighter_m006_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_ffigh",
+          "unicornshadowsolar.dark_stock_ffigh"
+        ]
+      },
+      "mmagic_texture": {
+        "old": [
+          "MMagic.MMagic_m006_t45_u",
+          "MMagic.MMagic_m006_t45_u"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_mmagic",
+          "unicornshadowsolar.dark_armor_mmagic"
+        ]
+      },
+      "fmagic_texture": {
+        "old": [
+          "FMagic.FMagic_m009_t45_u",
+          "FMagic.FMagic_m009_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_fmagic",
+          "unicornshadowsolar.dark_stoc_fmagic"
+        ]
+      },
+      "melf_texture": {
+        "old": [
+          "MElf.MElf_m008_t45_u",
+          "MElf.MElf_m008_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_melf",
+          "unicornshadowsolar.dark_stock_melf"
+        ]
+      },
+      "felf_texture": {
+        "old": [
+          "FElf.FElf_m008_t45_u",
+          "FElf.FElf_m007_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_felf",
+          "unicornshadowsolar.dark_stock_felf"
+        ]
+      },
+      "mdarkelf_texture": {
+        "old": [
+          "MDarkElf.MDarkElf_m007_t45_u",
+          "MDarkElf.MDarkElf_m007_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_mdark",
+          "unicornshadowsolar.dark_stock_mdark"
+        ]
+      },
+      "fdarkelf_texture": {
+        "old": [
+          "FDarkElf.FDarkElf_m006_t45_u",
+          "FDarkElf.FDarkElf_m002_t45_l"
+        ],
+        "new": [
+          "UnicornShadowSolar.dark_armor",
+          "UnicornShadowSolar.dark_stockings_fdark"
+        ]
+      },
+      "mdwarf_texture": {
+        "old": [
+          "MDwarf.MDwarf_m007_t45_u",
+          "MDwarf.MDwarf_m007_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_mdwarf",
+          "unicornshadowsolar.dark_stock_mdwarf"
+        ]
+      },
+      "fdwarf_texture": {
+        "old": [
+          "FDwarf.FDwarf_m007_t45_u",
+          "FDwarf.FDwarf_m007_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_dwarf",
+          "unicornshadowsolar.dark_stock_fdwarf"
+        ]
+      },
+      "morc_texture": {
+        "old": [
+          "MOrc.MOrc_m005_t45_u",
+          "MOrc.MOrc_m003_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_morc",
+          "unicornshadowsolar.dark_stock_morc"
+        ]
+      },
+      "forc_texture": {
+        "old": [
+          "FOrc.FOrc_m005_t45_u",
+          "FOrc.FOrc_m003_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_forc",
+          "unicornshadowsolar.dark_stock_forc"
+        ]
+      },
+      "mshaman_texture": {
+        "old": [
+          "MShaman.MShaman_m005_t45_u",
+          "MShaman.MShaman_m005_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_msham",
+          "unicornshadowsolar.dark_stock_msham"
+        ]
+      },
+      "fshaman_texture": {
+        "old": [
+          "FShaman.FShaman_m005_t45_u",
+          "FShaman.FShaman_m005_t45_l"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_armor_fsham",
+          "unicornshadowsolar.dark_stock_fsham"
+        ]
+      },
+      "crystal_type": {
+        "old": "a",
+        "new": "c"
+      },
+      "physical_defense": {
+        "old": 238,
+        "new": 179
+      },
+      "description": {
+        "old": "",
+        "new": "Consists of Narsell crystals.  Armor, gloves, boots, hood                                                | Stun Resistance +10%         | Atk. spd +5.5%, P. Def +5%    | Evasion +3, Cast Spd +28"
+      }
+    },
     "name": "Unicorn Leather Armor",
-    "description": ""
+    "description": "Consists of Narsell crystals.  Armor, gloves, boots, hood                                                | Stun Resistance +10%         | Atk. spd +5.5%, P. Def +5%    | Evasion +3, Cast Spd +28"
   },
   {
     "object_id": 411,
@@ -23118,97 +23458,97 @@
     "drop_radius": "9.5",
     "drop_height": "1.8",
     "drop_mesh": [
-      "dropitems.item_cloth_jacket_m00"
+      "dropitems.drop_MFighter_m002_t11_u_m00"
     ],
     "drop_texture": [
-      "DropItemsTex.MMagic_m005_t01_u1"
+      "MFighter.MFighter_m002_t11_u"
     ],
     "icon": [
-      "icon.armor_tunic_of_knowledge_i00"
+      "icon.dark_armor_mage"
     ],
     "mfighter_mesh": [
-      "LineageWarriors.MFighter_m001_u"
+      "LineageWarriors.MFighter_m002_u"
     ],
     "mfighter_texture": [
-      "MFighter.MFighter_m001_t41_u"
+      "MFighter.MFighter_m002_t11_u"
     ],
     "ffighter_mesh": [
-      "LineageWarriors.FFighter_m001_u"
+      "LineageWarriors.FFighter_m002_u"
     ],
     "ffighter_texture": [
-      "FFighter.FFighter_m001_t41_u"
+      "FFighter.FFighter_m002_t11_u"
     ],
     "mmagic_mesh": [
-      "LineageWarriors.MMagic_m001_u"
+      "LineageWarriors.MMagic_m002_u"
     ],
     "mmagic_texture": [
-      "MMagic.MMagic_m001_t41_u"
+      "MMagic.MMagic_m002_t11_u"
     ],
     "fmagic_mesh": [
-      "LineageWarriors.FMagic_m001_u"
+      "LineageWarriors.FMagic_m005_u"
     ],
     "fmagic_texture": [
-      "FMagic.FMagic_m001_t41_u"
+      "FMagic.FMagic_m005_t11_u"
     ],
     "melf_mesh": [
-      "LineageWarriors.MElf_m005_u"
+      "LineageWarriors.MElf_m002_u"
     ],
     "melf_texture": [
-      "MElf.MElf_m005_t41_u"
+      "MElf.MElf_m002_t11_u"
     ],
     "felf_mesh": [
-      "LineageWarriors.FElf_m001_u"
+      "LineageWarriors.FElf_m002_u"
     ],
     "felf_texture": [
-      "FElf.FElf_m001_t41_u"
+      "FElf.FElf_m002_t11_u"
     ],
     "mdarkelf_mesh": [
       "LineageWarriors.MDarkElf_m002_u"
     ],
     "mdarkelf_texture": [
-      "MDarkElf.MDarkElf_m002_t41_u"
+      "MDarkElf.MDarkElf_m002_t11_u"
     ],
     "fdarkelf_mesh": [
       "LineageWarriors.FDarkElf_m003_u"
     ],
     "fdarkelf_texture": [
-      "FDarkElf.FDarkElf_m003_t41_u"
+      "FDarkElf.FDarkElf_m003_t11_u"
     ],
     "mdwarf_mesh": [
-      "LineageWarriors.MDwarf_m001_u"
+      "LineageWarriors.MDwarf_m005_u"
     ],
     "mdwarf_texture": [
-      "MDwarf.MDwarf_m001_t03_u"
+      "MDwarf.MDwarf_m005_t11_u"
     ],
     "fdwarf_mesh": [
-      "LineageWarriors.FDwarf_m001_u"
+      "LineageWarriors.FDwarf_m005_u"
     ],
     "fdwarf_texture": [
-      "FDwarf.FDwarf_m001_t03_u"
+      "FDwarf.FDwarf_m005_t11_u"
     ],
     "morc_mesh": [
-      "LineageWarriors.MOrc_m001_u"
+      "LineageWarriors.MOrc_m002_u"
     ],
     "morc_texture": [
-      "MOrc.MOrc_m001_t03_u"
+      "MOrc.MOrc_m002_t11_u"
     ],
     "forc_mesh": [
-      "LineageWarriors.FOrc_m001_u"
+      "LineageWarriors.FOrc_m002_u"
     ],
     "forc_texture": [
-      "FOrc.FOrc_m001_t03_u"
+      "FOrc.FOrc_m002_t11_u"
     ],
     "mshaman_mesh": [
       "LineageWarriors.MShaman_m001_u"
     ],
     "mshaman_texture": [
-      "MShaman.MShaman_m001_t03_u"
+      "MShaman.MShaman_m001_t11_u"
     ],
     "fshaman_mesh": [
       "LineageWarriors.FShaman_m001_u"
     ],
     "fshaman_texture": [
-      "FShaman.FShaman_m001_t03_u"
+      "FShaman.FShaman_m001_t11_u"
     ],
     "npc_mesh": [
       "none"
@@ -23229,18 +23569,252 @@
     "armor_type": "magic",
     "weight": 1960,
     "material_type": "cloth",
-    "crystal_type": "b",
+    "crystal_type": "c",
     "avoid_modify": 0,
     "durability": 90,
-    "physical_defense": 87,
+    "physical_defense": 74,
     "magical_defense": 0,
-    "mp_bonus": 377,
+    "mp_bonus": 314,
     "base_price": 2410000,
     "crystal_count": 321,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "drop_mesh": {
+        "old": [
+          "dropitems.item_cloth_jacket_m00"
+        ],
+        "new": [
+          "dropitems.drop_MFighter_m002_t11_u_m00"
+        ]
+      },
+      "drop_texture": {
+        "old": [
+          "DropItemsTex.MMagic_m005_t01_u1"
+        ],
+        "new": [
+          "MFighter.MFighter_m002_t11_u"
+        ]
+      },
+      "icon": {
+        "old": [
+          "icon.armor_tunic_of_knowledge_i00"
+        ],
+        "new": [
+          "icon.dark_armor_mage"
+        ]
+      },
+      "mfighter_mesh": {
+        "old": [
+          "LineageWarriors.MFighter_m001_u"
+        ],
+        "new": [
+          "LineageWarriors.MFighter_m002_u"
+        ]
+      },
+      "mfighter_texture": {
+        "old": [
+          "MFighter.MFighter_m001_t41_u"
+        ],
+        "new": [
+          "MFighter.MFighter_m002_t11_u"
+        ]
+      },
+      "ffighter_mesh": {
+        "old": [
+          "LineageWarriors.FFighter_m001_u"
+        ],
+        "new": [
+          "LineageWarriors.FFighter_m002_u"
+        ]
+      },
+      "ffighter_texture": {
+        "old": [
+          "FFighter.FFighter_m001_t41_u"
+        ],
+        "new": [
+          "FFighter.FFighter_m002_t11_u"
+        ]
+      },
+      "mmagic_mesh": {
+        "old": [
+          "LineageWarriors.MMagic_m001_u"
+        ],
+        "new": [
+          "LineageWarriors.MMagic_m002_u"
+        ]
+      },
+      "mmagic_texture": {
+        "old": [
+          "MMagic.MMagic_m001_t41_u"
+        ],
+        "new": [
+          "MMagic.MMagic_m002_t11_u"
+        ]
+      },
+      "fmagic_mesh": {
+        "old": [
+          "LineageWarriors.FMagic_m001_u"
+        ],
+        "new": [
+          "LineageWarriors.FMagic_m005_u"
+        ]
+      },
+      "fmagic_texture": {
+        "old": [
+          "FMagic.FMagic_m001_t41_u"
+        ],
+        "new": [
+          "FMagic.FMagic_m005_t11_u"
+        ]
+      },
+      "melf_mesh": {
+        "old": [
+          "LineageWarriors.MElf_m005_u"
+        ],
+        "new": [
+          "LineageWarriors.MElf_m002_u"
+        ]
+      },
+      "melf_texture": {
+        "old": [
+          "MElf.MElf_m005_t41_u"
+        ],
+        "new": [
+          "MElf.MElf_m002_t11_u"
+        ]
+      },
+      "felf_mesh": {
+        "old": [
+          "LineageWarriors.FElf_m001_u"
+        ],
+        "new": [
+          "LineageWarriors.FElf_m002_u"
+        ]
+      },
+      "felf_texture": {
+        "old": [
+          "FElf.FElf_m001_t41_u"
+        ],
+        "new": [
+          "FElf.FElf_m002_t11_u"
+        ]
+      },
+      "mdarkelf_texture": {
+        "old": [
+          "MDarkElf.MDarkElf_m002_t41_u"
+        ],
+        "new": [
+          "MDarkElf.MDarkElf_m002_t11_u"
+        ]
+      },
+      "fdarkelf_texture": {
+        "old": [
+          "FDarkElf.FDarkElf_m003_t41_u"
+        ],
+        "new": [
+          "FDarkElf.FDarkElf_m003_t11_u"
+        ]
+      },
+      "mdwarf_mesh": {
+        "old": [
+          "LineageWarriors.MDwarf_m001_u"
+        ],
+        "new": [
+          "LineageWarriors.MDwarf_m005_u"
+        ]
+      },
+      "mdwarf_texture": {
+        "old": [
+          "MDwarf.MDwarf_m001_t03_u"
+        ],
+        "new": [
+          "MDwarf.MDwarf_m005_t11_u"
+        ]
+      },
+      "fdwarf_mesh": {
+        "old": [
+          "LineageWarriors.FDwarf_m001_u"
+        ],
+        "new": [
+          "LineageWarriors.FDwarf_m005_u"
+        ]
+      },
+      "fdwarf_texture": {
+        "old": [
+          "FDwarf.FDwarf_m001_t03_u"
+        ],
+        "new": [
+          "FDwarf.FDwarf_m005_t11_u"
+        ]
+      },
+      "morc_mesh": {
+        "old": [
+          "LineageWarriors.MOrc_m001_u"
+        ],
+        "new": [
+          "LineageWarriors.MOrc_m002_u"
+        ]
+      },
+      "morc_texture": {
+        "old": [
+          "MOrc.MOrc_m001_t03_u"
+        ],
+        "new": [
+          "MOrc.MOrc_m002_t11_u"
+        ]
+      },
+      "forc_mesh": {
+        "old": [
+          "LineageWarriors.FOrc_m001_u"
+        ],
+        "new": [
+          "LineageWarriors.FOrc_m002_u"
+        ]
+      },
+      "forc_texture": {
+        "old": [
+          "FOrc.FOrc_m001_t03_u"
+        ],
+        "new": [
+          "FOrc.FOrc_m002_t11_u"
+        ]
+      },
+      "mshaman_texture": {
+        "old": [
+          "MShaman.MShaman_m001_t03_u"
+        ],
+        "new": [
+          "MShaman.MShaman_m001_t11_u"
+        ]
+      },
+      "fshaman_texture": {
+        "old": [
+          "FShaman.FShaman_m001_t03_u"
+        ],
+        "new": [
+          "FShaman.FShaman_m001_t11_u"
+        ]
+      },
+      "crystal_type": {
+        "old": "b",
+        "new": "c"
+      },
+      "physical_defense": {
+        "old": 87,
+        "new": 74
+      },
+      "mp_bonus": {
+        "old": 377,
+        "new": 314
+      },
+      "description": {
+        "old": "",
+        "new": "Consists of Narsell crystals.  Tunic, stockings, gloves,      Boots, Hood                                                                   | Res. shock +12%, M.Atk +8% | Dagger, Bow resist +6%       | MP regeneration -0.3           "
+      }
+    },
     "name": "Tunic of Solar Eclipse",
-    "description": ""
+    "description": "Consists of Narsell crystals.  Tunic, stockings, gloves,      Boots, Hood                                                                   | Res. shock +12%, M.Atk +8% | Dagger, Bow resist +6%       | MP regeneration -0.3           "
   },
   {
     "object_id": 448,
@@ -27402,97 +27976,97 @@
     "drop_radius": "14.5",
     "drop_height": "2.8",
     "drop_mesh": [
-      "dropitems.item_cloth_trousers_m00"
+      "dropitems.drop_MFighter_m001_t11_l_m00"
     ],
     "drop_texture": [
-      "DropItemsTex.MMagic_m001_t50_l"
+      "MFighter.MFighter_m001_t11_l"
     ],
     "icon": [
-      "icon.armor_leather_hose_i00"
+      "icon.dark_armor_mage_stockings"
     ],
     "mfighter_mesh": [
       "LineageWarriors.MFighter_m001_l"
     ],
     "mfighter_texture": [
-      "MFighter.MFighter_m001_t41_l"
+      "MFighter.MFighter_m001_t11_l"
     ],
     "ffighter_mesh": [
       "LineageWarriors.FFighter_m001_l"
     ],
     "ffighter_texture": [
-      "FFighter.FFighter_m001_t41_l"
+      "FFighter.FFighter_m001_t11_l"
     ],
     "mmagic_mesh": [
-      "LineageWarriors.MMagic_m001_l"
+      "LineageWarriors.MMagic_m005_l"
     ],
     "mmagic_texture": [
-      "MMagic.MMagic_m001_t41_l"
+      "MMagic.MMagic_m005_t11_l"
     ],
     "fmagic_mesh": [
-      "LineageWarriors.FMagic_m001_l"
+      "LineageWarriors.FMagic_m004_l"
     ],
     "fmagic_texture": [
-      "FMagic.FMagic_m001_t41_l"
+      "FMagic.FMagic_m004_t11_l"
     ],
     "melf_mesh": [
-      "LineageWarriors.MElf_m005_l"
+      "LineageWarriors.MElf_m002_l"
     ],
     "melf_texture": [
-      "MElf.MElf_m005_t41_l"
+      "MElf.MElf_m002_t11_l"
     ],
     "felf_mesh": [
-      "LineageWarriors.FElf_m001_l"
+      "LineageWarriors.FElf_m002_l"
     ],
     "felf_texture": [
-      "FElf.FElf_m001_t41_l"
+      "FElf.FElf_m002_t11_l"
     ],
     "mdarkelf_mesh": [
       "LineageWarriors.MDarkElf_m002_l"
     ],
     "mdarkelf_texture": [
-      "MDarkElf.MDarkElf_m002_t41_l"
+      "MDarkElf.MDarkElf_m002_t11_l"
     ],
     "fdarkelf_mesh": [
       "LineageWarriors.FDarkElf_m003_l"
     ],
     "fdarkelf_texture": [
-      "FDarkElf.FDarkElf_m003_t41_l"
+      "FDarkElf.FDarkElf_m003_t11_l"
     ],
     "mdwarf_mesh": [
-      "LineageWarriors.MDwarf_m001_l"
+      "LineageWarriors.MDwarf_m005_l"
     ],
     "mdwarf_texture": [
-      "MDwarf.MDwarf_m001_t03_l"
+      "MDwarf.MDwarf_m005_t11_l"
     ],
     "fdwarf_mesh": [
-      "LineageWarriors.FDwarf_m001_l"
+      "LineageWarriors.FDwarf_m005_l"
     ],
     "fdwarf_texture": [
-      "FDwarf.FDwarf_m001_t03_l"
+      "FDwarf.FDwarf_m005_t11_l"
     ],
     "morc_mesh": [
-      "LineageWarriors.MOrc_m001_l"
+      "LineageWarriors.MOrc_m002_l"
     ],
     "morc_texture": [
-      "MOrc.MOrc_m001_t03_l"
+      "MOrc.MOrc_m002_t11_l"
     ],
     "forc_mesh": [
-      "LineageWarriors.FOrc_m001_l"
+      "LineageWarriors.FOrc_m002_l"
     ],
     "forc_texture": [
-      "FOrc.FOrc_m001_t03_l"
+      "FOrc.FOrc_m002_t11_l"
     ],
     "mshaman_mesh": [
-      "LineageWarriors.MShaman_m001_l"
+      "LineageWarriors.MShaman_m003_l"
     ],
     "mshaman_texture": [
-      "MShaman.MShaman_m001_t03_l"
+      "MShaman.MShaman_m003_t11_l"
     ],
     "fshaman_mesh": [
-      "LineageWarriors.FShaman_m001_l"
+      "LineageWarriors.FShaman_m003_l"
     ],
     "fshaman_texture": [
-      "FShaman.FShaman_m001_t03_l"
+      "FShaman.FShaman_m003_t11_l"
     ],
     "npc_mesh": [
       "none"
@@ -27510,18 +28084,252 @@
     "armor_type": "magic",
     "weight": 2400,
     "material_type": "cloth",
-    "crystal_type": "b",
+    "crystal_type": "c",
     "avoid_modify": 0,
     "durability": 90,
-    "physical_defense": 55,
+    "physical_defense": 46,
     "magical_defense": 0,
-    "mp_bonus": 236,
+    "mp_bonus": 196,
     "base_price": 1510000,
     "crystal_count": 201,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "drop_mesh": {
+        "old": [
+          "dropitems.item_cloth_trousers_m00"
+        ],
+        "new": [
+          "dropitems.drop_MFighter_m001_t11_l_m00"
+        ]
+      },
+      "drop_texture": {
+        "old": [
+          "DropItemsTex.MMagic_m001_t50_l"
+        ],
+        "new": [
+          "MFighter.MFighter_m001_t11_l"
+        ]
+      },
+      "icon": {
+        "old": [
+          "icon.armor_leather_hose_i00"
+        ],
+        "new": [
+          "icon.dark_armor_mage_stockings"
+        ]
+      },
+      "mfighter_texture": {
+        "old": [
+          "MFighter.MFighter_m001_t41_l"
+        ],
+        "new": [
+          "MFighter.MFighter_m001_t11_l"
+        ]
+      },
+      "ffighter_texture": {
+        "old": [
+          "FFighter.FFighter_m001_t41_l"
+        ],
+        "new": [
+          "FFighter.FFighter_m001_t11_l"
+        ]
+      },
+      "mmagic_mesh": {
+        "old": [
+          "LineageWarriors.MMagic_m001_l"
+        ],
+        "new": [
+          "LineageWarriors.MMagic_m005_l"
+        ]
+      },
+      "mmagic_texture": {
+        "old": [
+          "MMagic.MMagic_m001_t41_l"
+        ],
+        "new": [
+          "MMagic.MMagic_m005_t11_l"
+        ]
+      },
+      "fmagic_mesh": {
+        "old": [
+          "LineageWarriors.FMagic_m001_l"
+        ],
+        "new": [
+          "LineageWarriors.FMagic_m004_l"
+        ]
+      },
+      "fmagic_texture": {
+        "old": [
+          "FMagic.FMagic_m001_t41_l"
+        ],
+        "new": [
+          "FMagic.FMagic_m004_t11_l"
+        ]
+      },
+      "melf_mesh": {
+        "old": [
+          "LineageWarriors.MElf_m005_l"
+        ],
+        "new": [
+          "LineageWarriors.MElf_m002_l"
+        ]
+      },
+      "melf_texture": {
+        "old": [
+          "MElf.MElf_m005_t41_l"
+        ],
+        "new": [
+          "MElf.MElf_m002_t11_l"
+        ]
+      },
+      "felf_mesh": {
+        "old": [
+          "LineageWarriors.FElf_m001_l"
+        ],
+        "new": [
+          "LineageWarriors.FElf_m002_l"
+        ]
+      },
+      "felf_texture": {
+        "old": [
+          "FElf.FElf_m001_t41_l"
+        ],
+        "new": [
+          "FElf.FElf_m002_t11_l"
+        ]
+      },
+      "mdarkelf_texture": {
+        "old": [
+          "MDarkElf.MDarkElf_m002_t41_l"
+        ],
+        "new": [
+          "MDarkElf.MDarkElf_m002_t11_l"
+        ]
+      },
+      "fdarkelf_texture": {
+        "old": [
+          "FDarkElf.FDarkElf_m003_t41_l"
+        ],
+        "new": [
+          "FDarkElf.FDarkElf_m003_t11_l"
+        ]
+      },
+      "mdwarf_mesh": {
+        "old": [
+          "LineageWarriors.MDwarf_m001_l"
+        ],
+        "new": [
+          "LineageWarriors.MDwarf_m005_l"
+        ]
+      },
+      "mdwarf_texture": {
+        "old": [
+          "MDwarf.MDwarf_m001_t03_l"
+        ],
+        "new": [
+          "MDwarf.MDwarf_m005_t11_l"
+        ]
+      },
+      "fdwarf_mesh": {
+        "old": [
+          "LineageWarriors.FDwarf_m001_l"
+        ],
+        "new": [
+          "LineageWarriors.FDwarf_m005_l"
+        ]
+      },
+      "fdwarf_texture": {
+        "old": [
+          "FDwarf.FDwarf_m001_t03_l"
+        ],
+        "new": [
+          "FDwarf.FDwarf_m005_t11_l"
+        ]
+      },
+      "morc_mesh": {
+        "old": [
+          "LineageWarriors.MOrc_m001_l"
+        ],
+        "new": [
+          "LineageWarriors.MOrc_m002_l"
+        ]
+      },
+      "morc_texture": {
+        "old": [
+          "MOrc.MOrc_m001_t03_l"
+        ],
+        "new": [
+          "MOrc.MOrc_m002_t11_l"
+        ]
+      },
+      "forc_mesh": {
+        "old": [
+          "LineageWarriors.FOrc_m001_l"
+        ],
+        "new": [
+          "LineageWarriors.FOrc_m002_l"
+        ]
+      },
+      "forc_texture": {
+        "old": [
+          "FOrc.FOrc_m001_t03_l"
+        ],
+        "new": [
+          "FOrc.FOrc_m002_t11_l"
+        ]
+      },
+      "mshaman_mesh": {
+        "old": [
+          "LineageWarriors.MShaman_m001_l"
+        ],
+        "new": [
+          "LineageWarriors.MShaman_m003_l"
+        ]
+      },
+      "mshaman_texture": {
+        "old": [
+          "MShaman.MShaman_m001_t03_l"
+        ],
+        "new": [
+          "MShaman.MShaman_m003_t11_l"
+        ]
+      },
+      "fshaman_mesh": {
+        "old": [
+          "LineageWarriors.FShaman_m001_l"
+        ],
+        "new": [
+          "LineageWarriors.FShaman_m003_l"
+        ]
+      },
+      "fshaman_texture": {
+        "old": [
+          "FShaman.FShaman_m001_t03_l"
+        ],
+        "new": [
+          "FShaman.FShaman_m003_t11_l"
+        ]
+      },
+      "crystal_type": {
+        "old": "b",
+        "new": "c"
+      },
+      "physical_defense": {
+        "old": 55,
+        "new": 46
+      },
+      "mp_bonus": {
+        "old": 236,
+        "new": 196
+      },
+      "description": {
+        "old": "",
+        "new": "Part of the set :                   Solar Eclipse set       "
+      }
+    },
     "name": "Stockings of Solar Eclipse",
-    "description": ""
+    "description": "Part of the set :                   Solar Eclipse set       "
   },
   {
     "object_id": 478,
@@ -31902,18 +32710,36 @@
     "armor_type": "none",
     "weight": 960,
     "material_type": "blood_steel",
-    "crystal_type": "a",
+    "crystal_type": "c",
     "avoid_modify": 0,
     "durability": 90,
-    "physical_defense": 67,
+    "physical_defense": 58,
     "magical_defense": 0,
     "mp_bonus": 0,
     "base_price": 2640000,
     "crystal_count": 3,
     "is_new": false,
-    "is_changed": false,
-    "name": "Red Flame Helmet",
-    "description": ""
+    "is_changed": true,
+    "changes": {
+      "crystal_type": {
+        "old": "a",
+        "new": "c"
+      },
+      "physical_defense": {
+        "old": 67,
+        "new": 58
+      },
+      "name": {
+        "old": "Red Flame Helmet",
+        "new": "Ghost Helmet"
+      },
+      "description": {
+        "old": "",
+        "new": "Part of the set :                   Ghost Heavy set"
+      }
+    },
+    "name": "Ghost Helmet",
+    "description": "Part of the set :                   Ghost Heavy set"
   },
   {
     "object_id": 511,
@@ -34689,9 +35515,19 @@
     "base_price": 536000,
     "crystal_count": 214,
     "is_new": false,
-    "is_changed": false,
-    "name": "Paradia Hood",
-    "description": ""
+    "is_changed": true,
+    "changes": {
+      "name": {
+        "old": "Paradia Hood",
+        "new": "Unicorn Hood"
+      },
+      "description": {
+        "old": "",
+        "new": "Part of the set :                   Unicorn Leather set"
+      }
+    },
+    "name": "Unicorn Hood",
+    "description": "Part of the set :                   Unicorn Leather set"
   },
   {
     "object_id": 532,
@@ -34953,9 +35789,15 @@
     "base_price": 536000,
     "crystal_count": 214,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "description": {
+        "old": "",
+        "new": "Part of the set :                   Solar Eclipse set       "
+      }
+    },
     "name": "Hood of Solar Eclipse",
-    "description": ""
+    "description": "Part of the set :                   Solar Eclipse set       "
   },
   {
     "object_id": 534,
@@ -38538,91 +39380,91 @@
       "MFighter.MFighter_m001_t13_b"
     ],
     "icon": [
-      "icon.armor_iron_boots_i00"
+      "icon.dark_heavy_boots"
     ],
     "mfighter_mesh": [
-      "LineageWarriors.MFighter_m001_b"
+      "LineageWarriors.MFighter_m003_b"
     ],
     "mfighter_texture": [
-      "MFighter.MFighter_m001_t13_b"
+      "unicornshadowsolar.dark_boots_heav_mfigh"
     ],
     "ffighter_mesh": [
-      "LineageWarriors.FFighter_m001_b"
+      "LineageWarriors.FFighter_m003_b"
     ],
     "ffighter_texture": [
-      "FFighter.FFighter_m001_t13_b"
+      "unicornshadowsolar.dark_boots_heavy_ffigh"
     ],
     "mmagic_mesh": [
-      "LineageWarriors.MMagic_m003_b"
+      "LineageWarriors.MMagic_m005_b"
     ],
     "mmagic_texture": [
-      "MMagic.MMagic_m003_t13_b"
+      "unicornshadowsolar.dark_boots_mmagic"
     ],
     "fmagic_mesh": [
       "LineageWarriors.FMagic_m001_b"
     ],
     "fmagic_texture": [
-      "FMagic.FMagic_m001_t13_b"
+      "unicornshadowsolar.dark_boots_fmagic"
     ],
     "melf_mesh": [
-      "LineageWarriors.MElf_m002_b"
+      "LineageWarriors.MElf_m001_b"
     ],
     "melf_texture": [
-      "MElf.MElf_m002_t13_b"
+      "unicornshadowsolar.dark_boots_melf_heav"
     ],
     "felf_mesh": [
-      "LineageWarriors.FElf_m005_b"
+      "LineageWarriors.FElf_m008_b"
     ],
     "felf_texture": [
-      "FElf.FElf_m005_t13_b"
+      "unicornshadowsolar.dark_doots_felf"
     ],
     "mdarkelf_mesh": [
-      "LineageWarriors.MDarkElf_m002_b"
+      "LineageWarriors.MDarkElf_m007_b"
     ],
     "mdarkelf_texture": [
-      "MDarkElf.MDarkElf_m002_t13_b"
+      "unicornshadowsolar.dark_boots_mdark_heav"
     ],
     "fdarkelf_mesh": [
-      "LineageWarriors.FDarkElf_m002_b"
+      "LineageWarriors.FDarkElf_m009_b"
     ],
     "fdarkelf_texture": [
-      "FDarkElf.FDarkElf_m002_t13_b"
+      "unicornshadowsolar.dark_boots_fdark_heavy"
     ],
     "mdwarf_mesh": [
-      "LineageWarriors.MDwarf_m001_b"
+      "LineageWarriors.MDwarf_m003_b"
     ],
     "mdwarf_texture": [
-      "MDwarf.MDwarf_m001_t01_b"
+      "unicornshadowsolar.dark_boots_mdwarf"
     ],
     "fdwarf_mesh": [
-      "LineageWarriors.FDwarf_m001_b"
+      "LineageWarriors.FDwarf_m002_b"
     ],
     "fdwarf_texture": [
-      "FDwarf.FDwarf_m001_t01_b"
+      "unicornshadowsolar.dark_boots_fdwarf"
     ],
     "morc_mesh": [
-      "LineageWarriors.MOrc_m001_b"
+      "LineageWarriors.MOrc_m004_b"
     ],
     "morc_texture": [
-      "MOrc.MOrc_m001_t01_b"
+      "unicornshadowsolar.dark_boots_heav_morc"
     ],
     "forc_mesh": [
-      "LineageWarriors.FOrc_m001_b"
+      "LineageWarriors.FOrc_m005_b"
     ],
     "forc_texture": [
-      "FOrc.FOrc_m001_t01_b"
+      "unicornshadowsolar.dark_boots_forc"
     ],
     "mshaman_mesh": [
-      "LineageWarriors.MShaman_m001_b"
+      "LineageWarriors.MShaman_m002_b"
     ],
     "mshaman_texture": [
-      "MShaman.MShaman_m001_t01_b"
+      "unicornshadowsolar.dark_boots_msham"
     ],
     "fshaman_mesh": [
-      "LineageWarriors.FShaman_m001_b"
+      "LineageWarriors.FShaman_m002_b"
     ],
     "fshaman_texture": [
-      "FShaman.FShaman_m001_t01_b"
+      "unicornshadowsolar.dark_boots_fsham"
     ],
     "npc_mesh": [
       "none"
@@ -38640,18 +39482,260 @@
     "armor_type": "none",
     "weight": 1120,
     "material_type": "blood_steel",
-    "crystal_type": "a",
+    "crystal_type": "c",
     "avoid_modify": 0,
     "durability": 90,
-    "physical_defense": 46,
+    "physical_defense": 39,
     "magical_defense": 0,
     "mp_bonus": 0,
     "base_price": 1160000,
     "crystal_count": 92,
     "is_new": false,
-    "is_changed": false,
-    "name": "Red Flame Boots",
-    "description": ""
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": [
+          "icon.armor_iron_boots_i00"
+        ],
+        "new": [
+          "icon.dark_heavy_boots"
+        ]
+      },
+      "mfighter_mesh": {
+        "old": [
+          "LineageWarriors.MFighter_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.MFighter_m003_b"
+        ]
+      },
+      "mfighter_texture": {
+        "old": [
+          "MFighter.MFighter_m001_t13_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_heav_mfigh"
+        ]
+      },
+      "ffighter_mesh": {
+        "old": [
+          "LineageWarriors.FFighter_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.FFighter_m003_b"
+        ]
+      },
+      "ffighter_texture": {
+        "old": [
+          "FFighter.FFighter_m001_t13_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_heavy_ffigh"
+        ]
+      },
+      "mmagic_mesh": {
+        "old": [
+          "LineageWarriors.MMagic_m003_b"
+        ],
+        "new": [
+          "LineageWarriors.MMagic_m005_b"
+        ]
+      },
+      "mmagic_texture": {
+        "old": [
+          "MMagic.MMagic_m003_t13_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_mmagic"
+        ]
+      },
+      "fmagic_texture": {
+        "old": [
+          "FMagic.FMagic_m001_t13_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_fmagic"
+        ]
+      },
+      "melf_mesh": {
+        "old": [
+          "LineageWarriors.MElf_m002_b"
+        ],
+        "new": [
+          "LineageWarriors.MElf_m001_b"
+        ]
+      },
+      "melf_texture": {
+        "old": [
+          "MElf.MElf_m002_t13_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_melf_heav"
+        ]
+      },
+      "felf_mesh": {
+        "old": [
+          "LineageWarriors.FElf_m005_b"
+        ],
+        "new": [
+          "LineageWarriors.FElf_m008_b"
+        ]
+      },
+      "felf_texture": {
+        "old": [
+          "FElf.FElf_m005_t13_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_doots_felf"
+        ]
+      },
+      "mdarkelf_mesh": {
+        "old": [
+          "LineageWarriors.MDarkElf_m002_b"
+        ],
+        "new": [
+          "LineageWarriors.MDarkElf_m007_b"
+        ]
+      },
+      "mdarkelf_texture": {
+        "old": [
+          "MDarkElf.MDarkElf_m002_t13_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_mdark_heav"
+        ]
+      },
+      "fdarkelf_mesh": {
+        "old": [
+          "LineageWarriors.FDarkElf_m002_b"
+        ],
+        "new": [
+          "LineageWarriors.FDarkElf_m009_b"
+        ]
+      },
+      "fdarkelf_texture": {
+        "old": [
+          "FDarkElf.FDarkElf_m002_t13_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_fdark_heavy"
+        ]
+      },
+      "mdwarf_mesh": {
+        "old": [
+          "LineageWarriors.MDwarf_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.MDwarf_m003_b"
+        ]
+      },
+      "mdwarf_texture": {
+        "old": [
+          "MDwarf.MDwarf_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_mdwarf"
+        ]
+      },
+      "fdwarf_mesh": {
+        "old": [
+          "LineageWarriors.FDwarf_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.FDwarf_m002_b"
+        ]
+      },
+      "fdwarf_texture": {
+        "old": [
+          "FDwarf.FDwarf_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_fdwarf"
+        ]
+      },
+      "morc_mesh": {
+        "old": [
+          "LineageWarriors.MOrc_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.MOrc_m004_b"
+        ]
+      },
+      "morc_texture": {
+        "old": [
+          "MOrc.MOrc_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_heav_morc"
+        ]
+      },
+      "forc_mesh": {
+        "old": [
+          "LineageWarriors.FOrc_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.FOrc_m005_b"
+        ]
+      },
+      "forc_texture": {
+        "old": [
+          "FOrc.FOrc_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_forc"
+        ]
+      },
+      "mshaman_mesh": {
+        "old": [
+          "LineageWarriors.MShaman_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.MShaman_m002_b"
+        ]
+      },
+      "mshaman_texture": {
+        "old": [
+          "MShaman.MShaman_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_msham"
+        ]
+      },
+      "fshaman_mesh": {
+        "old": [
+          "LineageWarriors.FShaman_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.FShaman_m002_b"
+        ]
+      },
+      "fshaman_texture": {
+        "old": [
+          "FShaman.FShaman_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_fsham"
+        ]
+      },
+      "crystal_type": {
+        "old": "a",
+        "new": "c"
+      },
+      "physical_defense": {
+        "old": 46,
+        "new": 39
+      },
+      "name": {
+        "old": "Red Flame Boots",
+        "new": "Ghost Boots"
+      },
+      "description": {
+        "old": "",
+        "new": "Part of the set :                   Ghost Heavy set"
+      }
+    },
+    "name": "Ghost Boots",
+    "description": "Part of the set :                   Ghost Heavy set"
   },
   {
     "object_id": 562,
@@ -41648,25 +42732,25 @@
     "drop_radius": 5,
     "drop_height": 5,
     "drop_mesh": [
-      "dropitems.drop_MFighter_m003_t40_b_m00"
+      "dropitems.drop_MFighter_m001_t04_b_m00"
     ],
     "drop_texture": [
-      "MFighter.MFighter_m001_t13_b"
+      "MFighter.MFighter_m001_t04_b"
     ],
     "icon": [
-      "icon.armor_iron_boots_i00"
+      "icon.dark_boots"
     ],
     "mfighter_mesh": [
       "LineageWarriors.MFighter_m001_b"
     ],
     "mfighter_texture": [
-      "MFighter.MFighter_m001_t13_b"
+      "MFighter.MFighter_m001_t11_b"
     ],
     "ffighter_mesh": [
       "LineageWarriors.FFighter_m001_b"
     ],
     "ffighter_texture": [
-      "FFighter.FFighter_m001_t13_b"
+      "FFighter.FFighter_m001_t11_b"
     ],
     "mmagic_mesh": [
       "LineageWarriors.MMagic_m003_b"
@@ -41681,64 +42765,64 @@
       "FMagic.FMagic_m001_t13_b"
     ],
     "melf_mesh": [
-      "LineageWarriors.MElf_m002_b"
+      "LineageWarriors.MElf_m005_b"
     ],
     "melf_texture": [
-      "MElf.MElf_m002_t13_b"
+      "MElf.MElf_m005_t41_b"
     ],
     "felf_mesh": [
-      "LineageWarriors.FElf_m005_b"
+      "LineageWarriors.FElf_m001_b"
     ],
     "felf_texture": [
-      "FElf.FElf_m005_t13_b"
+      "FElf.FElf_m001_t41_b"
     ],
     "mdarkelf_mesh": [
-      "LineageWarriors.MDarkElf_m002_b"
+      "LineageWarriors.MDarkElf_m001_b"
     ],
     "mdarkelf_texture": [
-      "MDarkElf.MDarkElf_m002_t13_b"
+      "MDarkElf.MDarkElf_m001_t01_b"
     ],
     "fdarkelf_mesh": [
-      "LineageWarriors.FDarkElf_m002_b"
+      "LineageWarriors.FDarkElf_m005_b"
     ],
     "fdarkelf_texture": [
-      "FDarkElf.FDarkElf_m002_t13_b"
+      "FDarkElf.FDarkElf_m005_t32_b"
     ],
     "mdwarf_mesh": [
-      "LineageWarriors.MDwarf_m001_b"
+      "LineageWarriors.MDwarf_m003_b"
     ],
     "mdwarf_texture": [
-      "MDwarf.MDwarf_m001_t01_b"
+      "MDwarf.MDwarf_m003_t13_b"
     ],
     "fdwarf_mesh": [
-      "LineageWarriors.FDwarf_m001_b"
+      "LineageWarriors.FDwarf_m003_b"
     ],
     "fdwarf_texture": [
-      "FDwarf.FDwarf_m001_t01_b"
+      "FDwarf.FDwarf_m003_t13_b"
     ],
     "morc_mesh": [
-      "LineageWarriors.MOrc_m001_b"
+      "LineageWarriors.MOrc_m002_b"
     ],
     "morc_texture": [
-      "MOrc.MOrc_m001_t01_b"
+      "MOrc.MOrc_m002_t11_b"
     ],
     "forc_mesh": [
-      "LineageWarriors.FOrc_m001_b"
+      "LineageWarriors.FOrc_m002_b"
     ],
     "forc_texture": [
-      "FOrc.FOrc_m001_t01_b"
+      "FOrc.FOrc_m002_t11_b"
     ],
     "mshaman_mesh": [
-      "LineageWarriors.MShaman_m001_b"
+      "LineageWarriors.MShaman_m003_b"
     ],
     "mshaman_texture": [
-      "MShaman.MShaman_m001_t01_b"
+      "MShaman.MShaman_m003_t13_b"
     ],
     "fshaman_mesh": [
-      "LineageWarriors.FShaman_m001_b"
+      "LineageWarriors.FShaman_m003_b"
     ],
     "fshaman_texture": [
-      "FShaman.FShaman_m001_t01_b"
+      "FShaman.FShaman_m003_t13_b"
     ],
     "npc_mesh": [
       "none"
@@ -41756,18 +42840,232 @@
     "armor_type": "none",
     "weight": 1180,
     "material_type": "blood_steel",
-    "crystal_type": "b",
+    "crystal_type": "c",
     "avoid_modify": 0,
     "durability": 90,
-    "physical_defense": 41,
+    "physical_defense": 39,
     "magical_defense": 0,
     "mp_bonus": 0,
     "base_price": 519000,
     "crystal_count": 69,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "drop_mesh": {
+        "old": [
+          "dropitems.drop_MFighter_m003_t40_b_m00"
+        ],
+        "new": [
+          "dropitems.drop_MFighter_m001_t04_b_m00"
+        ]
+      },
+      "drop_texture": {
+        "old": [
+          "MFighter.MFighter_m001_t13_b"
+        ],
+        "new": [
+          "MFighter.MFighter_m001_t04_b"
+        ]
+      },
+      "icon": {
+        "old": [
+          "icon.armor_iron_boots_i00"
+        ],
+        "new": [
+          "icon.dark_boots"
+        ]
+      },
+      "mfighter_texture": {
+        "old": [
+          "MFighter.MFighter_m001_t13_b"
+        ],
+        "new": [
+          "MFighter.MFighter_m001_t11_b"
+        ]
+      },
+      "ffighter_texture": {
+        "old": [
+          "FFighter.FFighter_m001_t13_b"
+        ],
+        "new": [
+          "FFighter.FFighter_m001_t11_b"
+        ]
+      },
+      "melf_mesh": {
+        "old": [
+          "LineageWarriors.MElf_m002_b"
+        ],
+        "new": [
+          "LineageWarriors.MElf_m005_b"
+        ]
+      },
+      "melf_texture": {
+        "old": [
+          "MElf.MElf_m002_t13_b"
+        ],
+        "new": [
+          "MElf.MElf_m005_t41_b"
+        ]
+      },
+      "felf_mesh": {
+        "old": [
+          "LineageWarriors.FElf_m005_b"
+        ],
+        "new": [
+          "LineageWarriors.FElf_m001_b"
+        ]
+      },
+      "felf_texture": {
+        "old": [
+          "FElf.FElf_m005_t13_b"
+        ],
+        "new": [
+          "FElf.FElf_m001_t41_b"
+        ]
+      },
+      "mdarkelf_mesh": {
+        "old": [
+          "LineageWarriors.MDarkElf_m002_b"
+        ],
+        "new": [
+          "LineageWarriors.MDarkElf_m001_b"
+        ]
+      },
+      "mdarkelf_texture": {
+        "old": [
+          "MDarkElf.MDarkElf_m002_t13_b"
+        ],
+        "new": [
+          "MDarkElf.MDarkElf_m001_t01_b"
+        ]
+      },
+      "fdarkelf_mesh": {
+        "old": [
+          "LineageWarriors.FDarkElf_m002_b"
+        ],
+        "new": [
+          "LineageWarriors.FDarkElf_m005_b"
+        ]
+      },
+      "fdarkelf_texture": {
+        "old": [
+          "FDarkElf.FDarkElf_m002_t13_b"
+        ],
+        "new": [
+          "FDarkElf.FDarkElf_m005_t32_b"
+        ]
+      },
+      "mdwarf_mesh": {
+        "old": [
+          "LineageWarriors.MDwarf_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.MDwarf_m003_b"
+        ]
+      },
+      "mdwarf_texture": {
+        "old": [
+          "MDwarf.MDwarf_m001_t01_b"
+        ],
+        "new": [
+          "MDwarf.MDwarf_m003_t13_b"
+        ]
+      },
+      "fdwarf_mesh": {
+        "old": [
+          "LineageWarriors.FDwarf_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.FDwarf_m003_b"
+        ]
+      },
+      "fdwarf_texture": {
+        "old": [
+          "FDwarf.FDwarf_m001_t01_b"
+        ],
+        "new": [
+          "FDwarf.FDwarf_m003_t13_b"
+        ]
+      },
+      "morc_mesh": {
+        "old": [
+          "LineageWarriors.MOrc_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.MOrc_m002_b"
+        ]
+      },
+      "morc_texture": {
+        "old": [
+          "MOrc.MOrc_m001_t01_b"
+        ],
+        "new": [
+          "MOrc.MOrc_m002_t11_b"
+        ]
+      },
+      "forc_mesh": {
+        "old": [
+          "LineageWarriors.FOrc_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.FOrc_m002_b"
+        ]
+      },
+      "forc_texture": {
+        "old": [
+          "FOrc.FOrc_m001_t01_b"
+        ],
+        "new": [
+          "FOrc.FOrc_m002_t11_b"
+        ]
+      },
+      "mshaman_mesh": {
+        "old": [
+          "LineageWarriors.MShaman_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.MShaman_m003_b"
+        ]
+      },
+      "mshaman_texture": {
+        "old": [
+          "MShaman.MShaman_m001_t01_b"
+        ],
+        "new": [
+          "MShaman.MShaman_m003_t13_b"
+        ]
+      },
+      "fshaman_mesh": {
+        "old": [
+          "LineageWarriors.FShaman_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.FShaman_m003_b"
+        ]
+      },
+      "fshaman_texture": {
+        "old": [
+          "FShaman.FShaman_m001_t01_b"
+        ],
+        "new": [
+          "FShaman.FShaman_m003_t13_b"
+        ]
+      },
+      "crystal_type": {
+        "old": "b",
+        "new": "c"
+      },
+      "physical_defense": {
+        "old": 41,
+        "new": 39
+      },
+      "description": {
+        "old": "",
+        "new": "Part of the set :                   Solar Eclipse set       "
+      }
+    },
     "name": "Boots of Solar Eclipse",
-    "description": ""
+    "description": "Part of the set :                   Solar Eclipse set       "
   },
   {
     "object_id": 585,
@@ -44954,91 +46252,91 @@
       "MFighter.MFighter_m002_t18_g"
     ],
     "icon": [
-      "icon.armor_gauntlet_i00"
+      "icon.dark_gauntlets"
     ],
     "mfighter_mesh": [
-      "LineageWarriors.MFighter_m002_g"
+      "LineageWarriors.MFighter_m001_g"
     ],
     "mfighter_texture": [
-      "MFighter.MFighter_m002_t13_g"
+      "unicornshadowsolar.dark_gloves_mfigh"
     ],
     "ffighter_mesh": [
-      "LineageWarriors.FFighter_m005_g"
+      "LineageWarriors.FFighter_m006_g"
     ],
     "ffighter_texture": [
-      "FFighter.FFighter_m005_t13_g"
+      "unicornshadowsolar.dark_gloves_heavy_ffigh"
     ],
     "mmagic_mesh": [
-      "LineageWarriors.MMagic_m001_g"
+      "LineageWarriors.MMagic_m005_g"
     ],
     "mmagic_texture": [
-      "MMagic.MMagic_m001_t13_g"
+      "unicornshadowsolar.dark_gloves_mmagic"
     ],
     "fmagic_mesh": [
-      "LineageWarriors.FMagic_m001_g"
+      "LineageWarriors.FMagic_m002_g"
     ],
     "fmagic_texture": [
-      "FMagic.FMagic_m001_t13_g"
+      "unicornshadowsolar.dark_gloves_fmagic"
     ],
     "melf_mesh": [
-      "LineageWarriors.MElf_m002_g"
+      "LineageWarriors.MElf_m007_g"
     ],
     "melf_texture": [
-      "MElf.MElf_m002_t13_g"
+      "unicornshadowsolar.dark_gloves_melf_heav"
     ],
     "felf_mesh": [
-      "LineageWarriors.FElf_m005_g"
+      "LineageWarriors.FElf_m007_g"
     ],
     "felf_texture": [
-      "FElf.FElf_m005_t13_g"
+      "unicornshadowsolar.dark_gloves_heavy_felf"
     ],
     "mdarkelf_mesh": [
-      "LineageWarriors.MDarkElf_m002_g"
+      "LineageWarriors.MDarkElf_m007_g"
     ],
     "mdarkelf_texture": [
-      "MDarkElf.MDarkElf_m002_t13_g"
+      "unicornshadowsolar.dark_gloves_mdark"
     ],
     "fdarkelf_mesh": [
-      "LineageWarriors.FDarkElf_m002_g"
+      "LineageWarriors.FDarkElf_m009_g"
     ],
     "fdarkelf_texture": [
-      "FDarkElf.FDarkElf_m002_t13_g"
+      "unicornshadowsolar.dark_gloves_fdark_heavy"
     ],
     "mdwarf_mesh": [
-      "LineageWarriors.MDwarf_m001_g"
+      "LineageWarriors.MDwarf_m002_g"
     ],
     "mdwarf_texture": [
-      "MDwarf.MDwarf_m001_t01_g"
+      "unicornshadowsolar.dark_gloves_mdwarf"
     ],
     "fdwarf_mesh": [
-      "LineageWarriors.FDwarf_m001_g"
+      "LineageWarriors.FDwarf_m005_g"
     ],
     "fdwarf_texture": [
-      "FDwarf.FDwarf_m001_t01_g"
+      "unicornshadowsolar.dark_gloves_fdwarf"
     ],
     "morc_mesh": [
-      "LineageWarriors.MOrc_m001_g"
+      "LineageWarriors.MOrc_m004_g"
     ],
     "morc_texture": [
-      "MOrc.MOrc_m001_t01_g"
+      "unicornshadowsolar.dark_glov_heav_morc"
     ],
     "forc_mesh": [
-      "LineageWarriors.FOrc_m001_g"
+      "LineageWarriors.FOrc_m003_g"
     ],
     "forc_texture": [
-      "FOrc.FOrc_m001_t01_g"
+      "unicornshadowsolar.dark_gloves_forc"
     ],
     "mshaman_mesh": [
-      "LineageWarriors.MShaman_m001_g"
+      "LineageWarriors.MShaman_m005_g"
     ],
     "mshaman_texture": [
-      "MShaman.MShaman_m001_t01_g"
+      "unicornshadowsolar.dark_glov_msham"
     ],
     "fshaman_mesh": [
-      "LineageWarriors.FShaman_m001_g"
+      "LineageWarriors.FShaman_m004_g"
     ],
     "fshaman_texture": [
-      "FShaman.FShaman_m001_t01_g"
+      "unicornshadowsolar.dark_gloves_fsham"
     ],
     "npc_mesh": [
       "none"
@@ -45065,9 +46363,251 @@
     "base_price": 358000,
     "crystal_count": 143,
     "is_new": false,
-    "is_changed": false,
-    "name": "Gauntlets of Ghost",
-    "description": ""
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": [
+          "icon.armor_gauntlet_i00"
+        ],
+        "new": [
+          "icon.dark_gauntlets"
+        ]
+      },
+      "mfighter_mesh": {
+        "old": [
+          "LineageWarriors.MFighter_m002_g"
+        ],
+        "new": [
+          "LineageWarriors.MFighter_m001_g"
+        ]
+      },
+      "mfighter_texture": {
+        "old": [
+          "MFighter.MFighter_m002_t13_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_mfigh"
+        ]
+      },
+      "ffighter_mesh": {
+        "old": [
+          "LineageWarriors.FFighter_m005_g"
+        ],
+        "new": [
+          "LineageWarriors.FFighter_m006_g"
+        ]
+      },
+      "ffighter_texture": {
+        "old": [
+          "FFighter.FFighter_m005_t13_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_heavy_ffigh"
+        ]
+      },
+      "mmagic_mesh": {
+        "old": [
+          "LineageWarriors.MMagic_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.MMagic_m005_g"
+        ]
+      },
+      "mmagic_texture": {
+        "old": [
+          "MMagic.MMagic_m001_t13_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_mmagic"
+        ]
+      },
+      "fmagic_mesh": {
+        "old": [
+          "LineageWarriors.FMagic_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.FMagic_m002_g"
+        ]
+      },
+      "fmagic_texture": {
+        "old": [
+          "FMagic.FMagic_m001_t13_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_fmagic"
+        ]
+      },
+      "melf_mesh": {
+        "old": [
+          "LineageWarriors.MElf_m002_g"
+        ],
+        "new": [
+          "LineageWarriors.MElf_m007_g"
+        ]
+      },
+      "melf_texture": {
+        "old": [
+          "MElf.MElf_m002_t13_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_melf_heav"
+        ]
+      },
+      "felf_mesh": {
+        "old": [
+          "LineageWarriors.FElf_m005_g"
+        ],
+        "new": [
+          "LineageWarriors.FElf_m007_g"
+        ]
+      },
+      "felf_texture": {
+        "old": [
+          "FElf.FElf_m005_t13_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_heavy_felf"
+        ]
+      },
+      "mdarkelf_mesh": {
+        "old": [
+          "LineageWarriors.MDarkElf_m002_g"
+        ],
+        "new": [
+          "LineageWarriors.MDarkElf_m007_g"
+        ]
+      },
+      "mdarkelf_texture": {
+        "old": [
+          "MDarkElf.MDarkElf_m002_t13_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_mdark"
+        ]
+      },
+      "fdarkelf_mesh": {
+        "old": [
+          "LineageWarriors.FDarkElf_m002_g"
+        ],
+        "new": [
+          "LineageWarriors.FDarkElf_m009_g"
+        ]
+      },
+      "fdarkelf_texture": {
+        "old": [
+          "FDarkElf.FDarkElf_m002_t13_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_fdark_heavy"
+        ]
+      },
+      "mdwarf_mesh": {
+        "old": [
+          "LineageWarriors.MDwarf_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.MDwarf_m002_g"
+        ]
+      },
+      "mdwarf_texture": {
+        "old": [
+          "MDwarf.MDwarf_m001_t01_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_mdwarf"
+        ]
+      },
+      "fdwarf_mesh": {
+        "old": [
+          "LineageWarriors.FDwarf_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.FDwarf_m005_g"
+        ]
+      },
+      "fdwarf_texture": {
+        "old": [
+          "FDwarf.FDwarf_m001_t01_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_fdwarf"
+        ]
+      },
+      "morc_mesh": {
+        "old": [
+          "LineageWarriors.MOrc_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.MOrc_m004_g"
+        ]
+      },
+      "morc_texture": {
+        "old": [
+          "MOrc.MOrc_m001_t01_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_glov_heav_morc"
+        ]
+      },
+      "forc_mesh": {
+        "old": [
+          "LineageWarriors.FOrc_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.FOrc_m003_g"
+        ]
+      },
+      "forc_texture": {
+        "old": [
+          "FOrc.FOrc_m001_t01_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_forc"
+        ]
+      },
+      "mshaman_mesh": {
+        "old": [
+          "LineageWarriors.MShaman_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.MShaman_m005_g"
+        ]
+      },
+      "mshaman_texture": {
+        "old": [
+          "MShaman.MShaman_m001_t01_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_glov_msham"
+        ]
+      },
+      "fshaman_mesh": {
+        "old": [
+          "LineageWarriors.FShaman_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.FShaman_m004_g"
+        ]
+      },
+      "fshaman_texture": {
+        "old": [
+          "FShaman.FShaman_m001_t01_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_fsham"
+        ]
+      },
+      "name": {
+        "old": "Gauntlets of Ghost",
+        "new": "Ghost Gauntlets"
+      },
+      "description": {
+        "old": "",
+        "new": "Part of the set :                   Ghost Heavy set          "
+      }
+    },
+    "name": "Ghost Gauntlets",
+    "description": "Part of the set :                   Ghost Heavy set          "
   },
   {
     "object_id": 610,
@@ -52127,18 +53667,36 @@
     "armor_type": "none",
     "weight": 150,
     "material_type": "silver",
-    "crystal_type": "b",
+    "crystal_type": "c",
     "avoid_modify": 0,
     "durability": 95,
     "physical_defense": 0,
-    "magical_defense": 54,
+    "magical_defense": 50,
     "mp_bonus": 0,
     "base_price": 924000,
     "crystal_count": 123,
     "is_new": false,
-    "is_changed": false,
-    "name": "Earring of Holy Spirit",
-    "description": ""
+    "is_changed": true,
+    "changes": {
+      "crystal_type": {
+        "old": "b",
+        "new": "c"
+      },
+      "magical_defense": {
+        "old": 54,
+        "new": 50
+      },
+      "name": {
+        "old": "Earring of Holy Spirit",
+        "new": "Nerupa's Earring"
+      },
+      "description": {
+        "old": "",
+        "new": "Nerupa's elder sister, after parting with her sisters, gave them the earring as a memento of her. Because it is woven from the web of fate, the earring dissolves over time in the wrong hands.\\n\\n| HP +9%. "
+      }
+    },
+    "name": "Nerupa's Earring",
+    "description": "Nerupa's elder sister, after parting with her sisters, gave them the earring as a memento of her. Because it is woven from the web of fate, the earring dissolves over time in the wrong hands.\\n\\n| HP +9%. "
   },
   {
     "object_id": 871,
@@ -56250,18 +57808,36 @@
     "armor_type": "none",
     "weight": 150,
     "material_type": "gold",
-    "crystal_type": "b",
+    "crystal_type": "c",
     "avoid_modify": 0,
     "durability": 95,
     "physical_defense": 0,
-    "magical_defense": 36,
+    "magical_defense": 33,
     "mp_bonus": 0,
     "base_price": 616000,
     "crystal_count": 82,
     "is_new": false,
-    "is_changed": false,
-    "name": "Ring of Holy Spirit",
-    "description": ""
+    "is_changed": true,
+    "changes": {
+      "crystal_type": {
+        "old": "b",
+        "new": "c"
+      },
+      "magical_defense": {
+        "old": 36,
+        "new": 33
+      },
+      "name": {
+        "old": "Ring of Holy Spirit",
+        "new": "Nerupa's Ring"
+      },
+      "description": {
+        "old": "",
+        "new": "A ring stolen from Nerupa and sunk in the swamps. Woven from the web of fate, the ring dissolves over time in the wrong hands.                                                                  | MP +8%                              | Stun Resist +15%."
+      }
+    },
+    "name": "Nerupa's Ring",
+    "description": "A ring stolen from Nerupa and sunk in the swamps. Woven from the web of fate, the ring dissolves over time in the wrong hands.                                                                  | MP +8%                              | Stun Resist +15%."
   },
   {
     "object_id": 902,
@@ -59940,7 +61516,7 @@
     "npc_texture": [
       "none"
     ],
-    "crystallizable": 1,
+    "crystallizable": 0,
     "item_sound": [
       "none"
     ],
@@ -59950,18 +61526,40 @@
     "armor_type": "none",
     "weight": 150,
     "material_type": "silver",
-    "crystal_type": "b",
+    "crystal_type": "none",
     "avoid_modify": 0,
     "durability": 95,
     "physical_defense": 0,
-    "magical_defense": 72,
+    "magical_defense": 21,
     "mp_bonus": 0,
     "base_price": 1230000,
     "crystal_count": 164,
     "is_new": false,
-    "is_changed": false,
-    "name": "Elemental Necklace",
-    "description": ""
+    "is_changed": true,
+    "changes": {
+      "crystallizable": {
+        "old": 1,
+        "new": 0
+      },
+      "crystal_type": {
+        "old": "b",
+        "new": "none"
+      },
+      "magical_defense": {
+        "old": 72,
+        "new": 21
+      },
+      "name": {
+        "old": "Elemental Necklace",
+        "new": "Mitraell's Necklace"
+      },
+      "description": {
+        "old": "",
+        "new": "Mithrael, Guardian of the Temple of Shilen, crafted an amulet for Harnea - sister to Nerupa and Orfen - who had shrouded the Temple of Shilen in the threads of the past, shielding it from the outside world. In the hands of another, the amulet eventually dissolves, leaving behind a sticky web.                                                        | Atk, Cast. Spd. +3%             | Speed +5"
+      }
+    },
+    "name": "Mitraell's Necklace",
+    "description": "Mithrael, Guardian of the Temple of Shilen, crafted an amulet for Harnea - sister to Nerupa and Orfen - who had shrouded the Temple of Shilen in the threads of the past, shielding it from the outside world. In the hands of another, the amulet eventually dissolves, leaving behind a sticky web.                                                        | Atk, Cast. Spd. +3%             | Speed +5"
   },
   {
     "object_id": 930,
@@ -60346,18 +61944,36 @@
     "armor_type": "none",
     "weight": 150,
     "material_type": "silver",
-    "crystal_type": "b",
+    "crystal_type": "c",
     "avoid_modify": 0,
     "durability": 95,
     "physical_defense": 0,
-    "magical_defense": 72,
+    "magical_defense": 66,
     "mp_bonus": 0,
     "base_price": 1230000,
     "crystal_count": 164,
     "is_new": false,
-    "is_changed": false,
-    "name": "Necklace of Holy Spirit",
-    "description": ""
+    "is_changed": true,
+    "changes": {
+      "crystal_type": {
+        "old": "b",
+        "new": "c"
+      },
+      "magical_defense": {
+        "old": 72,
+        "new": 66
+      },
+      "name": {
+        "old": "Necklace of Holy Spirit",
+        "new": "Nerupa's Necklace"
+      },
+      "description": {
+        "old": "",
+        "new": "Nerupa's elder sister, after parting with her sisters, gave them the necklace as a memento of her. Because it is woven from the web of fate, the necklace dissolves over time in the wrong hands.                                                   | Atk, Cast. Spd. +3%             | Speed +5"
+      }
+    },
+    "name": "Nerupa's Necklace",
+    "description": "Nerupa's elder sister, after parting with her sisters, gave them the necklace as a memento of her. Because it is woven from the web of fate, the necklace dissolves over time in the wrong hands.                                                   | Atk, Cast. Spd. +3%             | Speed +5"
   },
   {
     "object_id": 933,
@@ -63301,97 +64917,97 @@
     "drop_radius": "2.7",
     "drop_height": 5,
     "drop_mesh": [
-      "dropitems.drop_MFighter_m001_t04_g_m00"
+      "dropitems.drop_MFighter_m001_t33_g_m00"
     ],
     "drop_texture": [
-      "MFighter.MFighter_m001_t04_g"
+      "MFighter.MFighter_m001_t33_g"
     ],
     "icon": [
-      "icon.armor_short_leather_gloves_i00"
+      "icon.dark_leather_gloves"
     ],
     "mfighter_mesh": [
-      "LineageWarriors.MFighter_m001_g"
+      "LineageWarriors.MFighter_m002_g"
     ],
     "mfighter_texture": [
-      "MFighter.MFighter_m001_t04_g"
+      "MFighter.MFighter_m002_t11_g"
     ],
     "ffighter_mesh": [
-      "LineageWarriors.FFighter_m001_g"
+      "LineageWarriors.FFighter_m002_g"
     ],
     "ffighter_texture": [
-      "FFighter.FFighter_m001_t04_g"
+      "FFighter.FFighter_m002_t11_g"
     ],
     "mmagic_mesh": [
       "LineageWarriors.MMagic_m005_g"
     ],
     "mmagic_texture": [
-      "MMagic.MMagic_m005_t04_g"
+      "MMagic.MMagic_m005_t07_g"
     ],
     "fmagic_mesh": [
-      "LineageWarriors.FMagic_m003_g"
+      "LineageWarriors.FMagic_m002_g"
     ],
     "fmagic_texture": [
-      "FMagic.FMagic_m003_t04_g"
+      "FMagic.FMagic_m002_t07_g"
     ],
     "melf_mesh": [
-      "LineageWarriors.MElf_m001_g"
+      "LineageWarriors.MElf_m002_g"
     ],
     "melf_texture": [
-      "MElf.MElf_m001_t04_g"
+      "MElf.MElf_m002_t07_g"
     ],
     "felf_mesh": [
       "LineageWarriors.FElf_m001_g"
     ],
     "felf_texture": [
-      "FElf.FElf_m001_t04_g"
+      "FElf.FElf_m001_t07_g"
     ],
     "mdarkelf_mesh": [
       "LineageWarriors.MDarkElf_m001_g"
     ],
     "mdarkelf_texture": [
-      "MDarkElf.MDarkElf_m001_t04_g"
+      "MDarkElf.MDarkElf_m001_t07_g"
     ],
     "fdarkelf_mesh": [
       "LineageWarriors.FDarkElf_m001_g"
     ],
     "fdarkelf_texture": [
-      "FDarkElf.FDarkElf_m001_t04_g"
+      "FDarkElf.FDarkElf_m001_t06_g"
     ],
     "mdwarf_mesh": [
-      "LineageWarriors.MDwarf_m001_g"
+      "LineageWarriors.MDwarf_m005_g"
     ],
     "mdwarf_texture": [
-      "MDwarf.MDwarf_m001_t04_g"
+      "MDwarf.MDwarf_m005_t07_g"
     ],
     "fdwarf_mesh": [
-      "LineageWarriors.FDwarf_m001_g"
+      "LineageWarriors.FDwarf_m005_g"
     ],
     "fdwarf_texture": [
-      "FDwarf.FDwarf_m001_t01_g"
+      "FDwarf.FDwarf_m005_t07_g"
     ],
     "morc_mesh": [
-      "LineageWarriors.MOrc_m001_g"
+      "LineageWarriors.MOrc_m002_g"
     ],
     "morc_texture": [
-      "MOrc.MOrc_m001_t50_g"
+      "MOrc.MOrc_m002_t11_g"
     ],
     "forc_mesh": [
-      "LineageWarriors.FOrc_m001_g"
+      "LineageWarriors.FOrc_m002_g"
     ],
     "forc_texture": [
-      "FOrc.FOrc_m001_t50_g"
+      "FOrc.FOrc_m002_t11_g"
     ],
     "mshaman_mesh": [
-      "LineageWarriors.MShaman_m001_g"
+      "LineageWarriors.MShaman_m002_g"
     ],
     "mshaman_texture": [
-      "MShaman.MShaman_m001_t04_g"
+      "MShaman.MShaman_m002_t07_g"
     ],
     "fshaman_mesh": [
-      "LineageWarriors.FShaman_m001_g"
+      "LineageWarriors.FShaman_m003_g"
     ],
     "fshaman_texture": [
-      "FShaman.FShaman_m001_t50_g"
+      "FShaman.FShaman_m003_t32_g"
     ],
     "npc_mesh": [
       "none"
@@ -63412,15 +65028,245 @@
     "crystal_type": "c",
     "avoid_modify": 0,
     "durability": 90,
-    "physical_defense": 34,
+    "physical_defense": 39,
     "magical_defense": 0,
     "mp_bonus": 0,
     "base_price": 161000,
     "crystal_count": 64,
     "is_new": false,
-    "is_changed": false,
-    "name": "Paagrio Hand",
-    "description": ""
+    "is_changed": true,
+    "changes": {
+      "drop_mesh": {
+        "old": [
+          "dropitems.drop_MFighter_m001_t04_g_m00"
+        ],
+        "new": [
+          "dropitems.drop_MFighter_m001_t33_g_m00"
+        ]
+      },
+      "drop_texture": {
+        "old": [
+          "MFighter.MFighter_m001_t04_g"
+        ],
+        "new": [
+          "MFighter.MFighter_m001_t33_g"
+        ]
+      },
+      "icon": {
+        "old": [
+          "icon.armor_short_leather_gloves_i00"
+        ],
+        "new": [
+          "icon.dark_leather_gloves"
+        ]
+      },
+      "mfighter_mesh": {
+        "old": [
+          "LineageWarriors.MFighter_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.MFighter_m002_g"
+        ]
+      },
+      "mfighter_texture": {
+        "old": [
+          "MFighter.MFighter_m001_t04_g"
+        ],
+        "new": [
+          "MFighter.MFighter_m002_t11_g"
+        ]
+      },
+      "ffighter_mesh": {
+        "old": [
+          "LineageWarriors.FFighter_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.FFighter_m002_g"
+        ]
+      },
+      "ffighter_texture": {
+        "old": [
+          "FFighter.FFighter_m001_t04_g"
+        ],
+        "new": [
+          "FFighter.FFighter_m002_t11_g"
+        ]
+      },
+      "mmagic_texture": {
+        "old": [
+          "MMagic.MMagic_m005_t04_g"
+        ],
+        "new": [
+          "MMagic.MMagic_m005_t07_g"
+        ]
+      },
+      "fmagic_mesh": {
+        "old": [
+          "LineageWarriors.FMagic_m003_g"
+        ],
+        "new": [
+          "LineageWarriors.FMagic_m002_g"
+        ]
+      },
+      "fmagic_texture": {
+        "old": [
+          "FMagic.FMagic_m003_t04_g"
+        ],
+        "new": [
+          "FMagic.FMagic_m002_t07_g"
+        ]
+      },
+      "melf_mesh": {
+        "old": [
+          "LineageWarriors.MElf_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.MElf_m002_g"
+        ]
+      },
+      "melf_texture": {
+        "old": [
+          "MElf.MElf_m001_t04_g"
+        ],
+        "new": [
+          "MElf.MElf_m002_t07_g"
+        ]
+      },
+      "felf_texture": {
+        "old": [
+          "FElf.FElf_m001_t04_g"
+        ],
+        "new": [
+          "FElf.FElf_m001_t07_g"
+        ]
+      },
+      "mdarkelf_texture": {
+        "old": [
+          "MDarkElf.MDarkElf_m001_t04_g"
+        ],
+        "new": [
+          "MDarkElf.MDarkElf_m001_t07_g"
+        ]
+      },
+      "fdarkelf_texture": {
+        "old": [
+          "FDarkElf.FDarkElf_m001_t04_g"
+        ],
+        "new": [
+          "FDarkElf.FDarkElf_m001_t06_g"
+        ]
+      },
+      "mdwarf_mesh": {
+        "old": [
+          "LineageWarriors.MDwarf_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.MDwarf_m005_g"
+        ]
+      },
+      "mdwarf_texture": {
+        "old": [
+          "MDwarf.MDwarf_m001_t04_g"
+        ],
+        "new": [
+          "MDwarf.MDwarf_m005_t07_g"
+        ]
+      },
+      "fdwarf_mesh": {
+        "old": [
+          "LineageWarriors.FDwarf_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.FDwarf_m005_g"
+        ]
+      },
+      "fdwarf_texture": {
+        "old": [
+          "FDwarf.FDwarf_m001_t01_g"
+        ],
+        "new": [
+          "FDwarf.FDwarf_m005_t07_g"
+        ]
+      },
+      "morc_mesh": {
+        "old": [
+          "LineageWarriors.MOrc_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.MOrc_m002_g"
+        ]
+      },
+      "morc_texture": {
+        "old": [
+          "MOrc.MOrc_m001_t50_g"
+        ],
+        "new": [
+          "MOrc.MOrc_m002_t11_g"
+        ]
+      },
+      "forc_mesh": {
+        "old": [
+          "LineageWarriors.FOrc_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.FOrc_m002_g"
+        ]
+      },
+      "forc_texture": {
+        "old": [
+          "FOrc.FOrc_m001_t50_g"
+        ],
+        "new": [
+          "FOrc.FOrc_m002_t11_g"
+        ]
+      },
+      "mshaman_mesh": {
+        "old": [
+          "LineageWarriors.MShaman_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.MShaman_m002_g"
+        ]
+      },
+      "mshaman_texture": {
+        "old": [
+          "MShaman.MShaman_m001_t04_g"
+        ],
+        "new": [
+          "MShaman.MShaman_m002_t07_g"
+        ]
+      },
+      "fshaman_mesh": {
+        "old": [
+          "LineageWarriors.FShaman_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.FShaman_m003_g"
+        ]
+      },
+      "fshaman_texture": {
+        "old": [
+          "FShaman.FShaman_m001_t50_g"
+        ],
+        "new": [
+          "FShaman.FShaman_m003_t32_g"
+        ]
+      },
+      "physical_defense": {
+        "old": 34,
+        "new": 39
+      },
+      "name": {
+        "old": "Paagrio Hand",
+        "new": "Gloves of Solar Eclipse"
+      },
+      "description": {
+        "old": "",
+        "new": "Part of the set :                   Solar Eclipse set        "
+      }
+    },
+    "name": "Gloves of Solar Eclipse",
+    "description": "Part of the set :                   Solar Eclipse set        "
   },
   {
     "object_id": 1121,
@@ -64231,91 +66077,91 @@
       "MFighter.MFighter_m001_t13_b"
     ],
     "icon": [
-      "icon.armor_iron_boots_i00"
+      "icon.dark_leather_boots"
     ],
     "mfighter_mesh": [
       "LineageWarriors.MFighter_m001_b"
     ],
     "mfighter_texture": [
-      "MFighter.MFighter_m001_t01_b"
+      "unicornshadowsolar.dark_boots_mfigh_ligh"
     ],
     "ffighter_mesh": [
-      "LineageWarriors.FFighter_m001_b"
+      "LineageWarriors.FFighter_m002_b"
     ],
     "ffighter_texture": [
-      "FFighter.FFighter_m001_t01_b"
+      "unicornshadowsolar.dar_boots_ffigh_light"
     ],
     "mmagic_mesh": [
       "LineageWarriors.MMagic_m005_b"
     ],
     "mmagic_texture": [
-      "MMagic.MMagic_m005_t01_b"
+      "unicornshadowsolar.dark_boots_mmagic"
     ],
     "fmagic_mesh": [
-      "LineageWarriors.FMagic_m002_b"
+      "LineageWarriors.FMagic_m001_b"
     ],
     "fmagic_texture": [
-      "FMagic.FMagic_m002_t01_b"
+      "unicornshadowsolar.dark_boots_fmagic"
     ],
     "melf_mesh": [
-      "LineageWarriors.MElf_m001_b"
+      "LineageWarriors.MElf_m005_b"
     ],
     "melf_texture": [
-      "MElf.MElf_m001_t01_b"
+      "unicornshadowsolar.dark_boots_ligh"
     ],
     "felf_mesh": [
-      "LineageWarriors.FElf_m001_b"
+      "LineageWarriors.FElf_m004_b"
     ],
     "felf_texture": [
-      "FElf.FElf_m001_t01_b"
+      "unicornshadowsolar.dark_boots_felf_light"
     ],
     "mdarkelf_mesh": [
-      "LineageWarriors.MDarkElf_m001_b"
+      "LineageWarriors.MDarkElf_m005_b"
     ],
     "mdarkelf_texture": [
-      "MDarkElf.MDarkElf_m001_t01_b"
+      "unicornshadowsolar.dark_boots_mdark_light"
     ],
     "fdarkelf_mesh": [
-      "LineageWarriors.FDarkElf_m001_b"
+      "LineageWarriors.FDarkElf_m010_b"
     ],
     "fdarkelf_texture": [
-      "FDarkElf.FDarkElf_m001_t01_b"
+      "unicornshadowsolar.dark_boots_fdark_light"
     ],
     "mdwarf_mesh": [
-      "LineageWarriors.MDwarf_m001_b"
+      "LineageWarriors.MDwarf_m003_b"
     ],
     "mdwarf_texture": [
-      "MDwarf.MDwarf_m001_t01_b"
+      "unicornshadowsolar.dark_boots_mdwarf"
     ],
     "fdwarf_mesh": [
-      "LineageWarriors.FDwarf_m001_b"
+      "LineageWarriors.FDwarf_m002_b"
     ],
     "fdwarf_texture": [
-      "FDwarf.FDwarf_m001_t01_b"
+      "unicornshadowsolar.dark_boots_fdwarf"
     ],
     "morc_mesh": [
-      "LineageWarriors.MOrc_m001_b"
+      "LineageWarriors.MOrc_m003_b"
     ],
     "morc_texture": [
-      "MOrc.MOrc_m001_t01_b"
+      "unicornshadowsolar.dark_boots_morc_ligh"
     ],
     "forc_mesh": [
-      "LineageWarriors.FOrc_m001_b"
+      "LineageWarriors.FOrc_m005_b"
     ],
     "forc_texture": [
-      "FOrc.FOrc_m001_t01_b"
+      "unicornshadowsolar.dark_boots_forc"
     ],
     "mshaman_mesh": [
-      "LineageWarriors.MShaman_m001_b"
+      "LineageWarriors.MShaman_m002_b"
     ],
     "mshaman_texture": [
-      "MShaman.MShaman_m001_t01_b"
+      "unicornshadowsolar.dark_boots_msham"
     ],
     "fshaman_mesh": [
-      "LineageWarriors.FShaman_m001_b"
+      "LineageWarriors.FShaman_m002_b"
     ],
     "fshaman_texture": [
-      "FShaman.FShaman_m001_t01_b"
+      "unicornshadowsolar.dark_boots_fsham"
     ],
     "npc_mesh": [
       "none"
@@ -64336,15 +66182,245 @@
     "crystal_type": "c",
     "avoid_modify": 0,
     "durability": 90,
-    "physical_defense": 36,
+    "physical_defense": 39,
     "magical_defense": 0,
     "mp_bonus": 0,
     "base_price": 245000,
     "crystal_count": 98,
     "is_new": false,
-    "is_changed": false,
-    "name": "Forgotten Boots",
-    "description": ""
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": [
+          "icon.armor_iron_boots_i00"
+        ],
+        "new": [
+          "icon.dark_leather_boots"
+        ]
+      },
+      "mfighter_texture": {
+        "old": [
+          "MFighter.MFighter_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_mfigh_ligh"
+        ]
+      },
+      "ffighter_mesh": {
+        "old": [
+          "LineageWarriors.FFighter_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.FFighter_m002_b"
+        ]
+      },
+      "ffighter_texture": {
+        "old": [
+          "FFighter.FFighter_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dar_boots_ffigh_light"
+        ]
+      },
+      "mmagic_texture": {
+        "old": [
+          "MMagic.MMagic_m005_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_mmagic"
+        ]
+      },
+      "fmagic_mesh": {
+        "old": [
+          "LineageWarriors.FMagic_m002_b"
+        ],
+        "new": [
+          "LineageWarriors.FMagic_m001_b"
+        ]
+      },
+      "fmagic_texture": {
+        "old": [
+          "FMagic.FMagic_m002_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_fmagic"
+        ]
+      },
+      "melf_mesh": {
+        "old": [
+          "LineageWarriors.MElf_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.MElf_m005_b"
+        ]
+      },
+      "melf_texture": {
+        "old": [
+          "MElf.MElf_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_ligh"
+        ]
+      },
+      "felf_mesh": {
+        "old": [
+          "LineageWarriors.FElf_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.FElf_m004_b"
+        ]
+      },
+      "felf_texture": {
+        "old": [
+          "FElf.FElf_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_felf_light"
+        ]
+      },
+      "mdarkelf_mesh": {
+        "old": [
+          "LineageWarriors.MDarkElf_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.MDarkElf_m005_b"
+        ]
+      },
+      "mdarkelf_texture": {
+        "old": [
+          "MDarkElf.MDarkElf_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_mdark_light"
+        ]
+      },
+      "fdarkelf_mesh": {
+        "old": [
+          "LineageWarriors.FDarkElf_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.FDarkElf_m010_b"
+        ]
+      },
+      "fdarkelf_texture": {
+        "old": [
+          "FDarkElf.FDarkElf_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_fdark_light"
+        ]
+      },
+      "mdwarf_mesh": {
+        "old": [
+          "LineageWarriors.MDwarf_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.MDwarf_m003_b"
+        ]
+      },
+      "mdwarf_texture": {
+        "old": [
+          "MDwarf.MDwarf_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_mdwarf"
+        ]
+      },
+      "fdwarf_mesh": {
+        "old": [
+          "LineageWarriors.FDwarf_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.FDwarf_m002_b"
+        ]
+      },
+      "fdwarf_texture": {
+        "old": [
+          "FDwarf.FDwarf_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_fdwarf"
+        ]
+      },
+      "morc_mesh": {
+        "old": [
+          "LineageWarriors.MOrc_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.MOrc_m003_b"
+        ]
+      },
+      "morc_texture": {
+        "old": [
+          "MOrc.MOrc_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_morc_ligh"
+        ]
+      },
+      "forc_mesh": {
+        "old": [
+          "LineageWarriors.FOrc_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.FOrc_m005_b"
+        ]
+      },
+      "forc_texture": {
+        "old": [
+          "FOrc.FOrc_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_forc"
+        ]
+      },
+      "mshaman_mesh": {
+        "old": [
+          "LineageWarriors.MShaman_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.MShaman_m002_b"
+        ]
+      },
+      "mshaman_texture": {
+        "old": [
+          "MShaman.MShaman_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_msham"
+        ]
+      },
+      "fshaman_mesh": {
+        "old": [
+          "LineageWarriors.FShaman_m001_b"
+        ],
+        "new": [
+          "LineageWarriors.FShaman_m002_b"
+        ]
+      },
+      "fshaman_texture": {
+        "old": [
+          "FShaman.FShaman_m001_t01_b"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_boots_fsham"
+        ]
+      },
+      "physical_defense": {
+        "old": 36,
+        "new": 39
+      },
+      "name": {
+        "old": "Forgotten Boots",
+        "new": "Unicorn Boots"
+      },
+      "description": {
+        "old": "",
+        "new": "Part of the set :                   Unicorn Leather set"
+      }
+    },
+    "name": "Unicorn Boots",
+    "description": "Part of the set :                   Unicorn Leather set"
   },
   {
     "object_id": 1128,
@@ -73443,7 +75519,7 @@
       "LineageWarriors.FMagic_m002_u"
     ],
     "fmagic_texture": [
-      "FMagic.FMagic_m002_t10_u"
+      "unicornshadowsolar.dark_gloves_fmagic"
     ],
     "melf_mesh": [
       "LineageWarriors.MElf_m002_u"
@@ -73533,7 +75609,17 @@
     "base_price": 5280000,
     "crystal_count": 422,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "fmagic_texture": {
+        "old": [
+          "FMagic.FMagic_m002_t10_u"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_fmagic"
+        ]
+      }
+    },
     "name": "Nightmarish Tattoo",
     "description": ""
   },
@@ -80715,11 +82801,11 @@
       },
       "description": {
         "old": "",
-        "new": "Part of the set:                    Plated Leather, +40 MP."
+        "new": "Part of the set:                    Plated Leather, +18 P.Atk."
       }
     },
     "name": "Plated Leather Gloves",
-    "description": "Part of the set:                    Plated Leather, +40 MP."
+    "description": "Part of the set:                    Plated Leather, +18 P.Atk."
   },
   {
     "object_id": 2456,
@@ -83218,91 +85304,91 @@
       "MFighter.MFighter_m003_t40_g"
     ],
     "icon": [
-      "icon.armor_gloves_i00"
+      "icon.dark_gloves"
     ],
     "mfighter_mesh": [
-      "LineageWarriors.MFighter_m003_g"
+      "LineageWarriors.MFighter_m001_g"
     ],
     "mfighter_texture": [
-      "MFighter.MFighter_m003_t40_g"
+      "unicornshadowsolar.dark_gloves_mfigh"
     ],
     "ffighter_mesh": [
-      "LineageWarriors.FFighter_m003_g"
+      "LineageWarriors.FFighter_m001_g"
     ],
     "ffighter_texture": [
-      "FFighter.FFighter_m003_t40_g"
+      "unicornshadowsolar.dark_gloves_light_ffigh"
     ],
     "mmagic_mesh": [
-      "LineageWarriors.MMagic_m004_g"
+      "LineageWarriors.MMagic_m005_g"
     ],
     "mmagic_texture": [
-      "MMagic.MMagic_m004_t40_g"
+      "unicornshadowsolar.dark_gloves_mmagic"
     ],
     "fmagic_mesh": [
-      "LineageWarriors.FMagic_m004_g"
+      "LineageWarriors.FMagic_m002_g"
     ],
     "fmagic_texture": [
-      "FMagic.FMagic_m004_t40_g"
+      "unicornshadowsolar.dark_gloves_fmagic"
     ],
     "melf_mesh": [
-      "LineageWarriors.MElf_m003_g"
+      "LineageWarriors.MElf_m001_g"
     ],
     "melf_texture": [
-      "MElf.MElf_m003_t40_g"
+      "unicornshadowsolar.dark_glov_melf_ligh"
     ],
     "felf_mesh": [
-      "LineageWarriors.FElf_m003_g"
+      "LineageWarriors.FElf_m008_g"
     ],
     "felf_texture": [
-      "FElf.FElf_m003_t40_g"
+      "unicornshadowsolar.dark_gloves_light_felf"
     ],
     "mdarkelf_mesh": [
-      "LineageWarriors.MDarkElf_m005_g"
+      "LineageWarriors.MDarkElf_m007_g"
     ],
     "mdarkelf_texture": [
-      "MDarkElf.MDarkElf_m005_t40_g"
+      "unicornshadowsolar.dark_gloves_mdark"
     ],
     "fdarkelf_mesh": [
-      "LineageWarriors.FDarkElf_m005_g"
+      "LineageWarriors.FDarkElf_m001_g"
     ],
     "fdarkelf_texture": [
-      "FDarkElf.FDarkElf_m005_t40_g"
+      "unicornshadowsolar.dark_gloves_fdark_light"
     ],
     "mdwarf_mesh": [
-      "LineageWarriors.MDwarf_m001_g"
+      "LineageWarriors.MDwarf_m002_g"
     ],
     "mdwarf_texture": [
-      "MDwarf.MDwarf_m001_t01_g"
+      "unicornshadowsolar.dark_gloves_mdwarf"
     ],
     "fdwarf_mesh": [
-      "LineageWarriors.FDwarf_m001_g"
+      "LineageWarriors.FDwarf_m005_g"
     ],
     "fdwarf_texture": [
-      "FDwarf.FDwarf_m001_t01_g"
+      "unicornshadowsolar.dark_gloves_fdwarf"
     ],
     "morc_mesh": [
-      "LineageWarriors.MOrc_m001_g"
+      "LineageWarriors.MOrc_m002_g"
     ],
     "morc_texture": [
-      "MOrc.MOrc_m001_t01_g"
+      "unicornshadowsolar.dark_glov_ligh_morc"
     ],
     "forc_mesh": [
-      "LineageWarriors.FOrc_m001_g"
+      "LineageWarriors.FOrc_m003_g"
     ],
     "forc_texture": [
-      "FOrc.FOrc_m001_t01_g"
+      "unicornshadowsolar.dark_gloves_forc"
     ],
     "mshaman_mesh": [
-      "LineageWarriors.MShaman_m001_g"
+      "LineageWarriors.MShaman_m005_g"
     ],
     "mshaman_texture": [
-      "MShaman.MShaman_m001_t01_g"
+      "unicornshadowsolar.dark_glov_msham"
     ],
     "fshaman_mesh": [
-      "LineageWarriors.FShaman_m001_g"
+      "LineageWarriors.FShaman_m004_g"
     ],
     "fshaman_texture": [
-      "FShaman.FShaman_m001_t01_g"
+      "unicornshadowsolar.dark_gloves_fsham"
     ],
     "npc_mesh": [
       "none"
@@ -83320,18 +85406,268 @@
     "armor_type": "none",
     "weight": 560,
     "material_type": "leather",
-    "crystal_type": "a",
+    "crystal_type": "c",
     "avoid_modify": 0,
     "durability": 90,
-    "physical_defense": 49,
+    "physical_defense": 39,
     "magical_defense": 0,
     "mp_bonus": 0,
     "base_price": 1760000,
     "crystal_count": 140,
     "is_new": false,
-    "is_changed": false,
-    "name": "Gloves of Phantom",
-    "description": ""
+    "is_changed": true,
+    "changes": {
+      "icon": {
+        "old": [
+          "icon.armor_gloves_i00"
+        ],
+        "new": [
+          "icon.dark_gloves"
+        ]
+      },
+      "mfighter_mesh": {
+        "old": [
+          "LineageWarriors.MFighter_m003_g"
+        ],
+        "new": [
+          "LineageWarriors.MFighter_m001_g"
+        ]
+      },
+      "mfighter_texture": {
+        "old": [
+          "MFighter.MFighter_m003_t40_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_mfigh"
+        ]
+      },
+      "ffighter_mesh": {
+        "old": [
+          "LineageWarriors.FFighter_m003_g"
+        ],
+        "new": [
+          "LineageWarriors.FFighter_m001_g"
+        ]
+      },
+      "ffighter_texture": {
+        "old": [
+          "FFighter.FFighter_m003_t40_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_light_ffigh"
+        ]
+      },
+      "mmagic_mesh": {
+        "old": [
+          "LineageWarriors.MMagic_m004_g"
+        ],
+        "new": [
+          "LineageWarriors.MMagic_m005_g"
+        ]
+      },
+      "mmagic_texture": {
+        "old": [
+          "MMagic.MMagic_m004_t40_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_mmagic"
+        ]
+      },
+      "fmagic_mesh": {
+        "old": [
+          "LineageWarriors.FMagic_m004_g"
+        ],
+        "new": [
+          "LineageWarriors.FMagic_m002_g"
+        ]
+      },
+      "fmagic_texture": {
+        "old": [
+          "FMagic.FMagic_m004_t40_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_fmagic"
+        ]
+      },
+      "melf_mesh": {
+        "old": [
+          "LineageWarriors.MElf_m003_g"
+        ],
+        "new": [
+          "LineageWarriors.MElf_m001_g"
+        ]
+      },
+      "melf_texture": {
+        "old": [
+          "MElf.MElf_m003_t40_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_glov_melf_ligh"
+        ]
+      },
+      "felf_mesh": {
+        "old": [
+          "LineageWarriors.FElf_m003_g"
+        ],
+        "new": [
+          "LineageWarriors.FElf_m008_g"
+        ]
+      },
+      "felf_texture": {
+        "old": [
+          "FElf.FElf_m003_t40_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_light_felf"
+        ]
+      },
+      "mdarkelf_mesh": {
+        "old": [
+          "LineageWarriors.MDarkElf_m005_g"
+        ],
+        "new": [
+          "LineageWarriors.MDarkElf_m007_g"
+        ]
+      },
+      "mdarkelf_texture": {
+        "old": [
+          "MDarkElf.MDarkElf_m005_t40_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_mdark"
+        ]
+      },
+      "fdarkelf_mesh": {
+        "old": [
+          "LineageWarriors.FDarkElf_m005_g"
+        ],
+        "new": [
+          "LineageWarriors.FDarkElf_m001_g"
+        ]
+      },
+      "fdarkelf_texture": {
+        "old": [
+          "FDarkElf.FDarkElf_m005_t40_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_fdark_light"
+        ]
+      },
+      "mdwarf_mesh": {
+        "old": [
+          "LineageWarriors.MDwarf_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.MDwarf_m002_g"
+        ]
+      },
+      "mdwarf_texture": {
+        "old": [
+          "MDwarf.MDwarf_m001_t01_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_mdwarf"
+        ]
+      },
+      "fdwarf_mesh": {
+        "old": [
+          "LineageWarriors.FDwarf_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.FDwarf_m005_g"
+        ]
+      },
+      "fdwarf_texture": {
+        "old": [
+          "FDwarf.FDwarf_m001_t01_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_fdwarf"
+        ]
+      },
+      "morc_mesh": {
+        "old": [
+          "LineageWarriors.MOrc_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.MOrc_m002_g"
+        ]
+      },
+      "morc_texture": {
+        "old": [
+          "MOrc.MOrc_m001_t01_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_glov_ligh_morc"
+        ]
+      },
+      "forc_mesh": {
+        "old": [
+          "LineageWarriors.FOrc_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.FOrc_m003_g"
+        ]
+      },
+      "forc_texture": {
+        "old": [
+          "FOrc.FOrc_m001_t01_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_forc"
+        ]
+      },
+      "mshaman_mesh": {
+        "old": [
+          "LineageWarriors.MShaman_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.MShaman_m005_g"
+        ]
+      },
+      "mshaman_texture": {
+        "old": [
+          "MShaman.MShaman_m001_t01_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_glov_msham"
+        ]
+      },
+      "fshaman_mesh": {
+        "old": [
+          "LineageWarriors.FShaman_m001_g"
+        ],
+        "new": [
+          "LineageWarriors.FShaman_m004_g"
+        ]
+      },
+      "fshaman_texture": {
+        "old": [
+          "FShaman.FShaman_m001_t01_g"
+        ],
+        "new": [
+          "unicornshadowsolar.dark_gloves_fsham"
+        ]
+      },
+      "crystal_type": {
+        "old": "a",
+        "new": "c"
+      },
+      "physical_defense": {
+        "old": 49,
+        "new": 39
+      },
+      "name": {
+        "old": "Gloves of Phantom",
+        "new": "Unicorn Gloves"
+      },
+      "description": {
+        "old": "",
+        "new": "Part of the set :                   Unicorn Leather set                  "
+      }
+    },
+    "name": "Unicorn Gloves",
+    "description": "Part of the set :                   Unicorn Leather set                  "
   },
   {
     "object_id": 2471,
@@ -94492,6 +96828,136 @@
     "is_changed": false,
     "name": "Napoleon Hat",
     "description": "A Napoleon Hat accessory that has world conquering energy."
+  },
+  {
+    "object_id": 9895,
+    "object_name": "shadow_crystal_hat",
+    "body_part": [
+      "head"
+    ],
+    "drop_type": 0,
+    "drop_anim_type": 3,
+    "drop_radius": "2.7",
+    "drop_height": 5,
+    "drop_mesh": [
+      "dropitems.drop_sack_m00"
+    ],
+    "drop_texture": [
+      "dropitemstex.drop_sack_t00"
+    ],
+    "icon": [
+      "icon.accessary_shadow_crystal_hat"
+    ],
+    "mfighter_mesh": [
+      "elmorelab.ElmoreLabMF_bamboo_dark_hat_m003_a"
+    ],
+    "mfighter_texture": [
+      "none"
+    ],
+    "ffighter_mesh": [
+      "elmorelab.ElmoreLabFF_bamboo_dark_hat_m003_a"
+    ],
+    "ffighter_texture": [
+      "none"
+    ],
+    "mmagic_mesh": [
+      "elmorelab.ElmoreLabMM_bamboo_dark_hat_m003_a"
+    ],
+    "mmagic_texture": [
+      "none"
+    ],
+    "fmagic_mesh": [
+      "elmorelab.ElmoreLabFM_bamboo_dark_hat_m003_a"
+    ],
+    "fmagic_texture": [
+      "none"
+    ],
+    "melf_mesh": [
+      "elmorelab.ElmoreLabME_bamboo_dark_hat_m003_a"
+    ],
+    "melf_texture": [
+      "none"
+    ],
+    "felf_mesh": [
+      "elmorelab.ElmoreLabFE_bamboo_dark_hat_m003_a"
+    ],
+    "felf_texture": [
+      "none"
+    ],
+    "mdarkelf_mesh": [
+      "elmorelab.ElmoreLabMDe_bamboo_dark_hat_m003_a"
+    ],
+    "mdarkelf_texture": [
+      "none"
+    ],
+    "fdarkelf_mesh": [
+      "elmorelab.ElmoreLabFDe_bamboo_dark_hat_m003_a"
+    ],
+    "fdarkelf_texture": [
+      "none"
+    ],
+    "mdwarf_mesh": [
+      "elmorelab.ElmoreLabMD_bamboo_dark_hat_m003_a"
+    ],
+    "mdwarf_texture": [
+      "none"
+    ],
+    "fdwarf_mesh": [
+      "elmorelab.ElmoreLabFD_bamboo_dark_hat_m003_a"
+    ],
+    "fdwarf_texture": [
+      "none"
+    ],
+    "morc_mesh": [
+      "elmorelab.ElmoreLabMO_bamboo_dark_hat_m003_a"
+    ],
+    "morc_texture": [
+      "none"
+    ],
+    "forc_mesh": [
+      "elmorelab.ElmoreLabFO_bamboo_dark_hat_m003_a"
+    ],
+    "forc_texture": [
+      "none"
+    ],
+    "mshaman_mesh": [
+      "elmorelab.ElmoreLabMS_bamboo_dark_hat_m003_a"
+    ],
+    "mshaman_texture": [
+      "none"
+    ],
+    "fshaman_mesh": [
+      "elmorelab.ElmoreLabFS_bamboo_dark_hat_m003_a"
+    ],
+    "fshaman_texture": [
+      "none"
+    ],
+    "npc_mesh": [
+      "none"
+    ],
+    "npc_texture": [
+      "none"
+    ],
+    "crystallizable": 0,
+    "item_sound": [
+      "none"
+    ],
+    "drop_sound": "ItemSound.item_drop_equip_armor_helmet",
+    "equip_sound": "ItemSound.item_drop_equip_armor_helmet",
+    "attack_effect": "LineageEffect.p_u002_a",
+    "armor_type": "none",
+    "weight": 0,
+    "material_type": "leather",
+    "crystal_type": "none",
+    "avoid_modify": 0,
+    "durability": 0,
+    "physical_defense": 0,
+    "magical_defense": 0,
+    "mp_bonus": 0,
+    "is_new": true,
+    "is_changed": false,
+    "name": "Shadow Crystal Hat",
+    "description": "An obscenely expensive hat, created specifically for the Narsell collection, is sold only on the black market."
   },
   {
     "object_id": 9971,

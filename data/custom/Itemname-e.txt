@@ -360,7 +360,7 @@ item_name_begin	id=359	name=[Shining Dragon Armor]	description=[]	item_name_end
 item_name_begin	id=360	name=[Armor of Victory]	description=[]	item_name_end			
 item_name_begin	id=361	name=[Breastplate of Valor]	description=[]	item_name_end			
 item_name_begin	id=362	name=[Glorious Armor]	description=[]	item_name_end			
-item_name_begin	id=363	name=[Red Flame Armor]	description=[]	item_name_end			
+item_name_begin	id=363	name=[Ghost Heavy Armor]	description=[Consists of Narsell crystals.  Armor, gauntlets, boots, helm                                            | Dex +1, attack speed +5%    | Stun res +10%, Cast spd +28 | HP Regen +2, speed +4]	item_name_end			
 item_name_begin	id=364	name=[Elven Crystal Breastplate]	description=[]	item_name_end			
 item_name_begin	id=365	name=[Dark Crystal Breastplate]	description=[]	item_name_end			
 item_name_begin	id=366	name=[Implosion Armor]	description=[]	item_name_end			
@@ -407,7 +407,7 @@ item_name_begin	id=406	name=[Leather Suit of Concentration]	description=[]	item_
 item_name_begin	id=407	name=[Ace's Leather Armor]	description=[]	item_name_end			
 item_name_begin	id=408	name=[Guardian's Leather Armor]	description=[]	item_name_end			
 item_name_begin	id=409	name=[Marksman's Leather Armor ]	description=[]	item_name_end			
-item_name_begin	id=410	name=[Unicorn Leather Armor]	description=[]	item_name_end			
+item_name_begin	id=410	name=[Unicorn Leather Armor]	description=[Consists of Narsell crystals.  Armor, gloves, boots, hood                                                | Stun Resistance +10%         | Atk. spd +5.5%, P. Def +5%    | Evasion +3, Cast Spd +28]	item_name_end			
 item_name_begin	id=411	name=[Dragon Leather Armor]	description=[One-piece armor.  Additional lower body  armor cannot be worn  while wearing this.]	item_name_end			
 item_name_begin	id=412	name=[Cotton Pants]	description=[]	item_name_end			
 item_name_begin	id=413	name=[Puma Skin Gaiters]	description=[Part of the set:                    Puma Skin set]	item_name_end			
@@ -444,7 +444,7 @@ item_name_begin	id=443	name=[Tunic of Mana]	description=[]	item_name_end
 item_name_begin	id=444	name=[Sage's Robe]	description=[One-piece armor.]	item_name_end			
 item_name_begin	id=445	name=[Paradia Tunic]	description=[]	item_name_end			
 item_name_begin	id=446	name=[Inferno Tunic]	description=[]	item_name_end			
-item_name_begin	id=447	name=[Tunic of Solar Eclipse]	description=[]	item_name_end			
+item_name_begin	id=447	name=[Tunic of Solar Eclipse]	description=[Consists of Narsell crystals.  Tunic, stockings, gloves,      Boots, Hood                                                                   | Res. shock +12%, M.Atk +8% | Dagger, Bow resist +6%       | MP regeneration -0.3           ]	item_name_end			
 item_name_begin	id=448	name=[Robe of Black Ore]	description=[One-piece armor.  Additional lower body  armor cannot be worn  while wearing this.]	item_name_end			
 item_name_begin	id=449	name=[Tunic of Summoning]	description=[]	item_name_end			
 item_name_begin	id=450	name=[Otherworldly Robe]	description=[One-piece armor.  Additional lower body  armor cannot be worn  while wearing this.]	item_name_end			
@@ -474,7 +474,7 @@ item_name_begin	id=473	name=[Divine Stockings]	description=[Part of the set: Div
 item_name_begin	id=474	name=[Stockings of Mana]	description=[]	item_name_end			
 item_name_begin	id=475	name=[Paradia Stockings]	description=[]	item_name_end			
 item_name_begin	id=476	name=[Inferno Stockings]	description=[]	item_name_end			
-item_name_begin	id=477	name=[Stockings of Solar Eclipse]	description=[]	item_name_end			
+item_name_begin	id=477	name=[Stockings of Solar Eclipse]	description=[Part of the set :                   Solar Eclipse set       ]	item_name_end			
 item_name_begin	id=478	name=[Stockings of Summoning]	description=[]	item_name_end			
 item_name_begin	id=479	name=[Elemental Stockings]	description=[]	item_name_end			
 item_name_begin	id=480	name=[Stockings of Phantom]	description=[]	item_name_end			
@@ -507,7 +507,7 @@ item_name_begin	id=506	name=[Shining Dragon Helmet]	description=[]	item_name_end
 item_name_begin	id=507	name=[Helmet of Victory]	description=[]	item_name_end			
 item_name_begin	id=508	name=[Helmet of Valor]	description=[]	item_name_end			
 item_name_begin	id=509	name=[Glorious Helmet]	description=[]	item_name_end			
-item_name_begin	id=510	name=[Red Flame Helmet]	description=[]	item_name_end			
+item_name_begin	id=510	name=[Ghost Helmet]	description=[Part of the set :                   Ghost Heavy set]	item_name_end			
 item_name_begin	id=511	name=[Elven Crystal Helmet]	description=[]	item_name_end			
 item_name_begin	id=512	name=[Dark Crystal Helmet]	description=[]	item_name_end			
 item_name_begin	id=513	name=[Implosion Helmet]	description=[]	item_name_end			
@@ -528,9 +528,9 @@ item_name_begin	id=527	name=[Guardian's Helmet]	description=[]	item_name_end
 item_name_begin	id=528	name=[Marksman Helmet]	description=[]	item_name_end			
 item_name_begin	id=529	name=[Cap of Mana]	description=[]	item_name_end			
 item_name_begin	id=530	name=[Sage's Cap]	description=[]	item_name_end			
-item_name_begin	id=531	name=[Paradia Hood]	description=[]	item_name_end			
+item_name_begin	id=531	name=[Unicorn Hood]	description=[Part of the set :                   Unicorn Leather set]	item_name_end			
 item_name_begin	id=532	name=[Inferno Hood]	description=[]	item_name_end			
-item_name_begin	id=533	name=[Hood of Solar Eclipse]	description=[]	item_name_end			
+item_name_begin	id=533	name=[Hood of Solar Eclipse]	description=[Part of the set :                   Solar Eclipse set       ]	item_name_end			
 item_name_begin	id=534	name=[Hood of Black Ore]	description=[]	item_name_end			
 item_name_begin	id=535	name=[Hood of Summoning]	description=[]	item_name_end			
 item_name_begin	id=536	name=[Otherworldly Hood]	description=[]	item_name_end			
@@ -558,7 +558,7 @@ item_name_begin	id=557	name=[Shining Dragon Boots]	description=[]	item_name_end
 item_name_begin	id=558	name=[Boots of Victory]	description=[]	item_name_end			
 item_name_begin	id=559	name=[Boots of Valor]	description=[]	item_name_end			
 item_name_begin	id=560	name=[Glorious Boots]	description=[]	item_name_end			
-item_name_begin	id=561	name=[Red Flame Boots]	description=[]	item_name_end			
+item_name_begin	id=561	name=[Ghost Boots]	description=[Part of the set :                   Ghost Heavy set]	item_name_end			
 item_name_begin	id=562	name=[Elven Crystal Boots]	description=[]	item_name_end			
 item_name_begin	id=563	name=[Dark Crystal Boots]	description=[]	item_name_end			
 item_name_begin	id=564	name=[Implosion Boots]	description=[]	item_name_end			
@@ -581,7 +581,7 @@ item_name_begin	id=580	name=[Boots of Mana]	description=[]	item_name_end
 item_name_begin	id=581	name=[Sage's Boots]	description=[]	item_name_end			
 item_name_begin	id=582	name=[Paradia Boots]	description=[]	item_name_end			
 item_name_begin	id=583	name=[Inferno Boots]	description=[]	item_name_end			
-item_name_begin	id=584	name=[Boots of Solar Eclipse]	description=[]	item_name_end			
+item_name_begin	id=584	name=[Boots of Solar Eclipse]	description=[Part of the set :                   Solar Eclipse set       ]	item_name_end			
 item_name_begin	id=585	name=[Boots of Black Ore]	description=[]	item_name_end			
 item_name_begin	id=586	name=[Boots of Summoning]	description=[]	item_name_end			
 item_name_begin	id=587	name=[Otherworldly Boots]	description=[]	item_name_end			
@@ -606,7 +606,7 @@ item_name_begin	id=605	name=[Leather Gauntlets]	description=[]	item_name_end
 item_name_begin	id=606	name=[Rip Gauntlets]	description=[]	item_name_end			
 item_name_begin	id=607	name=[Ogre Power Gauntlets]	description=[]	item_name_end			
 item_name_begin	id=608	name=[Mithril Gauntlets]	description=[]	item_name_end			
-item_name_begin	id=609	name=[Gauntlets of Ghost]	description=[]	item_name_end			
+item_name_begin	id=609	name=[Ghost Gauntlets]	description=[Part of the set :                   Ghost Heavy set          ]	item_name_end			
 item_name_begin	id=610	name=[Saint Knight's Gauntlets]	description=[]	item_name_end			
 item_name_begin	id=611	name=[Soul Leech Gauntlets]	description=[]	item_name_end			
 item_name_begin	id=612	name=[Zubei's Gauntlets]	description=[]	item_name_end			
@@ -641,7 +641,7 @@ item_name_begin	id=640	name=[Elven Crystal Shield]	description=[]	item_name_end
 item_name_begin	id=641	name=[Dark Crystal Shield]	description=[]	item_name_end			
 item_name_begin	id=642	name=[Elven Vagian Shield]	description=[]	item_name_end			
 item_name_begin	id=643	name=[Dark Vagian Shield]	description=[]	item_name_end			
-item_name_begin	id=644	name=[Hell Shield]	description=[]	item_name_end			
+item_name_begin	id=644	name=[Ghost Shield]	description=[A portion of the shield consists of a black crystal, which grants it Heal incoming +10%.]	item_name_end			
 item_name_begin	id=645	name=[Art of Shield]	description=[]	item_name_end			
 item_name_begin	id=646	name=[Shield of Silence]	description=[]	item_name_end			
 item_name_begin	id=647	name=[Gust Shield]	description=[]	item_name_end			
@@ -656,7 +656,7 @@ item_name_begin	id=655	name=[Web Shield]	description=[While Orfen was weaving th
 item_name_begin	id=656	name=[Paradia Shield]	description=[]	item_name_end			
 item_name_begin	id=657	name=[Inferno Shield]	description=[]	item_name_end			
 item_name_begin	id=658	name=[Shield of Black Ore]	description=[]	item_name_end			
-item_name_begin	id=659	name=[Shield of Summoning]	description=[]	item_name_end			
+item_name_begin	id=659	name=[Shield of Solar Eclipse]	description=[A portion of the shield consists of a black crystal, which grants it Concentration power by 7%.                   ]	item_name_end			
 item_name_begin	id=660	name=[Otherworldly Shield]	description=[]	item_name_end			
 item_name_begin	id=661	name=[Elemental Shield]	description=[]	item_name_end			
 item_name_begin	id=662	name=[Shield of Phantom]	description=[]	item_name_end			
@@ -867,7 +867,7 @@ item_name_begin	id=866	name=[Otherworldly Earring]	description=[]	item_name_end
 item_name_begin	id=867	name=[Elemental Earring]	description=[]	item_name_end			
 item_name_begin	id=868	name=[Earring of Phantom]	description=[]	item_name_end			
 item_name_begin	id=869	name=[Earring of Grace]	description=[]	item_name_end			
-item_name_begin	id=870	name=[Earring of Holy Spirit]	description=[]	item_name_end			
+item_name_begin	id=870	name=[Nerupa's Earring]	description=[Nerupa's elder sister, after parting with her sisters, gave them the earring as a memento of her. Because it is woven from the web of fate, the earring dissolves over time in the wrong hands.\n\n| HP +9%. ]	item_name_end			
 item_name_begin	id=871	name=[Phoenix Earring]	description=[]	item_name_end			
 item_name_begin	id=872	name=[Cerberus Earring]	description=[]	item_name_end			
 item_name_begin	id=873	name=[Earring of Aid]	description=[]	item_name_end			
@@ -898,7 +898,7 @@ item_name_begin	id=897	name=[Otherworldly Ring]	description=[]	item_name_end
 item_name_begin	id=898	name=[Elemental Ring]	description=[]	item_name_end			
 item_name_begin	id=899	name=[Ring of Phantom]	description=[]	item_name_end			
 item_name_begin	id=900	name=[Ring of Grace]	description=[]	item_name_end			
-item_name_begin	id=901	name=[Ring of Holy Spirit]	description=[]	item_name_end			
+item_name_begin	id=901	name=[Nerupa's Ring]	description=[A ring stolen from Nerupa and sunk in the swamps. Woven from the web of fate, the ring dissolves over time in the wrong hands.                                                                  | MP +8%                              | Stun Resist +15%.]	item_name_end			
 item_name_begin	id=902	name=[Phoenix Ring]	description=[]	item_name_end			
 item_name_begin	id=903	name=[Cerberus Ring]	description=[]	item_name_end			
 item_name_begin	id=904	name=[Ring of Aid]	description=[]	item_name_end			
@@ -926,10 +926,10 @@ item_name_begin	id=925	name=[Necklace of Solar Eclipse]	description=[]	item_name
 item_name_begin	id=926	name=[Necklace of Black Ore]	description=[]	item_name_end			
 item_name_begin	id=927	name=[Necklace of Summoning]	description=[]	item_name_end			
 item_name_begin	id=928	name=[Otherworldly Necklace]	description=[]	item_name_end			
-item_name_begin	id=929	name=[Elemental Necklace]	description=[]	item_name_end			
+item_name_begin	id=929	name=[Mitraell's Necklace]	description=[Mithrael, Guardian of the Temple of Shilen, crafted an amulet for Harnea - sister to Nerupa and Orfen - who had shrouded the Temple of Shilen in the threads of the past, shielding it from the outside world. In the hands of another, the amulet eventually dissolves, leaving behind a sticky web.                                                        | Atk, Cast. Spd. +3%             | Speed +5]	item_name_end			
 item_name_begin	id=930	name=[Necklace of Phantom]	description=[]	item_name_end			
 item_name_begin	id=931	name=[Necklace of Grace]	description=[]	item_name_end			
-item_name_begin	id=932	name=[Necklace of Holy Spirit]	description=[]	item_name_end			
+item_name_begin	id=932	name=[Nerupa's Necklace]	description=[Nerupa's elder sister, after parting with her sisters, gave them the necklace as a memento of her. Because it is woven from the web of fate, the necklace dissolves over time in the wrong hands.                                                   | Atk, Cast. Spd. +3%             | Speed +5]	item_name_end			
 item_name_begin	id=933	name=[Phoenix Necklace]	description=[]	item_name_end			
 item_name_begin	id=934	name=[Cerberus Necklace]	description=[]	item_name_end			
 item_name_begin	id=935	name=[Necklace of Aid]	description=[]	item_name_end			
@@ -1021,7 +1021,7 @@ item_name_begin	id=1020	name=[Flame Shard]	description=[A fragment of  elemental
 item_name_begin	id=1021	name=[Ice Shard]	description=[A fragment of  elemental stone of  water. Can be taken  from the water spirit  Undine. Give to  Trader Katrine.]	item_name_end			
 item_name_begin	id=1022	name=[Lilith's Letter]	description=[A letter written by  Lilith in longing for  her lover, separated  a thousand years  ago. Find out news  about her lover for  her.]	item_name_end			
 item_name_begin	id=1023	name=[Theon's Diary]	description=[A diary written by  Theon in longing for  his lover, separated  a thousand years ago.  Take this to Rylith.]	item_name_end			
-item_name_begin	id=1024	name=[Adamantite Ore]	description=[Adamantite ore. All  of it is imported  from Gracia. Gather  20 of these and take  them to Gatekeeper  Wilphrod.]	item_name_end			
+item_name_begin	id=1024	name=[Adamantite Ore]	description=[Adamantite ore. All  of it is imported  from Gracia. Gather  20 of these and take  them to Gatekeeper  Wilford.]	item_name_end			
 item_name_begin	id=1025	name=[Clay Tablet]	description=[A tablet praising  Beleth that the Devil  Nerkas possessed.  Deliver this to High  Priest Biotin.]	item_name_end			
 item_name_begin	id=1026	name=[Silvery Spidersilk]	description=[The spider silk of  the silver spider.  Take this to Trader  Unoren of the weapons  shop.]	item_name_end			
 item_name_begin	id=1027	name=[Uno's Receipt]	description=[The receipt issued by  the magic shop. Take  this and go to  Trader Creamees.]	item_name_end			
@@ -1117,14 +1117,14 @@ item_name_begin	id=1116	name=[Orc Amulet]	description=[An amulet that the  balor
 item_name_begin	id=1117	name=[Orc's Necklace]	description=[A bone necklace that  the balor Orc  fighters carry for  magical purposes.  Take this to Sentry  Kayleen.]	item_name_end			
 item_name_begin	id=1118	name=[Fungus Sac]	description=[A sac containing  spore pollen. Give 10  spore sacs to  Herbtien.]	item_name_end			
 item_name_begin	id=1119	name=[Short Leather Gloves]	description=[]	item_name_end			
-item_name_begin	id=1120	name=[Paagrio Hand]	description=[]	item_name_end			
+item_name_begin	id=1120	name=[Gloves of Solar Eclipse]	description=[Part of the set :                   Solar Eclipse set        ]	item_name_end			
 item_name_begin	id=1121	name=[Apprentice's Shoes]	description=[]	item_name_end			
 item_name_begin	id=1122	name=[Cotton Shoes]	description=[]	item_name_end			
 item_name_begin	id=1123	name=[Blue Buckskin Boots]	description=[]	item_name_end			
 item_name_begin	id=1124	name=[Boots of Power]	description=[]	item_name_end			
 item_name_begin	id=1125	name=[Assault Boots]	description=[]	item_name_end			
 item_name_begin	id=1126	name=[Crimson Boots]	description=[]	item_name_end			
-item_name_begin	id=1127	name=[Forgotten Boots]	description=[]	item_name_end			
+item_name_begin	id=1127	name=[Unicorn Boots]	description=[Part of the set :                   Unicorn Leather set]	item_name_end			
 item_name_begin	id=1128	name=[Adamantite Boots]	description=[]	item_name_end			
 item_name_begin	id=1129	name=[Crude Leather Shoes]	description=[]	item_name_end			
 item_name_begin	id=1130	name=[Cobendell's Medicine]	description=[A fever medicine  concocted by Master  Cobendell.]	item_name_end			
@@ -1669,119 +1669,9 @@ item_name_begin	id=1668	name=[Spellbook: Summon Mew The Cat]	description=[]	item
 item_name_begin	id=1669	name=[Spellbook: Summon Unicorn Boxer]	description=[]	item_name_end			
 item_name_begin	id=1670	name=[Spellbook: Summon Unicorn Mirage]	description=[]	item_name_end			
 item_name_begin	id=1671	name=[Spellbook: Summon Silhouette]	description=[]	item_name_end			
-item_name_begin	id=1672	name=[]	description=[]	item_name_end			
-item_name_begin	id=1673	name=[]	description=[]	item_name_end			
-item_name_begin	id=1674	name=[Twig of Treant]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1675	name=[Beast Blood]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1676	name=[Beast Bone]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1677	name=[Hot Oil]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1678	name=[Thread]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1679	name=[Bronze]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1680	name=[Fur]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1681	name=[Elf Stone]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1682	name=[Tear of Holy Spirit]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1683	name=[Mithril]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1684	name=[Durable Stem]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1685	name=[Wooden Frame]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1686	name=[Bark of Treant]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1687	name=[Rough Bone Powder]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1688	name=[Refined Steel]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1689	name=[Leather]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1690	name=[Bowstring]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1691	name=[Steel Frame]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1692	name=[Cord]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1693	name=[Refined Bronze]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1694	name=[Treant Potion]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1695	name=[Spell Paper]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1696	name=[Flaming Oil]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1697	name=[Magic Powder]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1698	name=[Refined Mithril]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1699	name=[Fortified Steel]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1700	name=[Oriharukon]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1701	name=[Spell Solution]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1702	name=[Metal Frame]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1703	name=[Steel of The Highest Grade]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1704	name=[Stone of Anguish]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1705	name=[Sprig of Wisdom]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1706	name=[Blue Diamond Fragment]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1707	name=[Saint's Molar]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1708	name=[Smoky Quartz]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1709	name=[Blood of Manticore]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1710	name=[Tiger's Eye Crystal]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1711	name=[Claw of Leopard]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1712	name=[Leather Shoes Material]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1713	name=[Leather Tunic Material]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1714	name=[Leather Stockings Material]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1715	name=[Leather Helmet Material]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1716	name=[Leather Gloves Texture]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1717	name=[Leather Gloves Lining]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1718	name=[Black Bone Fragment]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1719	name=[Hard Leather Shirt Material]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1720	name=[Blue-Black Bone Fragment]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1721	name=[Hard Leather Gaiters Material]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1722	name=[Boots Material]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1723	name=[Leather Boots Material]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1724	name=[Skull Fragment]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1725	name=[White Stockings Material]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1726	name=[Excellent Leather Gloves Lining]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1727	name=[Excellent Leather Gloves Texture]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1728	name=[Steel Scale]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1729	name=[Pure White Cloth]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1730	name=[Purifying Potion]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1731	name=[Steel Scale Gaiters]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1732	name=[Leather Fittings]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1733	name=[Large Sheet Iron]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1734	name=[Small Leather Fittings]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1735	name=[Small Sheet Iron]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1736	name=[Iron Boots Binding]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1737	name=[Iron Boots Frame]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1738	name=[Wide Blade]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1739	name=[Broadsword Mold]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1740	name=[Crafted Willow Branch]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1741	name=[Stave]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1742	name=[Red Cedar Branch]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1743	name=[Dirk Blade]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1744	name=[Dirk Mold]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1745	name=[Brandish Blade]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1746	name=[Short Spear Blade]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1747	name=[Shining Blade]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1748	name=[Sword of Reflection Mold]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1749	name=[Branch of The Mother Tree]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1750	name=[Dark Forest Leaf]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1751	name=[Lump of Iron]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1752	name=[Piece of Sword Breaker]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1753	name=[Sword Breaker Mold]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1754	name=[Steel Bow Mold]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1755	name=[Metal Stave]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1756	name=[Spirit of The Saber Smith]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1757	name=[Saber Blade]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1758	name=[Saber Mold]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1759	name=[Blood of Assassin]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1760	name=[Assassin Blade]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1761	name=[Assassin Mold]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1762	name=[Piece of Trident]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1763	name=[Ruby Fragment]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1764	name=[Deep Sea Water]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1765	name=[Spinebone Fragment]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1766	name=[Spinebone Pattern]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1767	name=[Piece of Mace of Judgment]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1768	name=[Pattern of Judgment]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1769	name=[Piece of Conjuror's Staff]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1770	name=[Magic Flute]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1771	name=[Elven Stave]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1772	name=[Leaf of The Mother Tree]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1773	name=[Piece of Dwarven Trident]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1774	name=[Piece of Two-Handed Sword]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1775	name=[Two-Handed Sword Mold]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1776	name=[Piece of Spiked Club]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1777	name=[Steel Piece of Club]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1778	name=[Shillien Bone]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1779	name=[Shillien Mane]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1780	name=[Purity Bronze]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1781	name=[Gastraphetes Stave]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1782	name=[Gastraphetes Addendum]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1783	name=[Blood of Fiend]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
-item_name_begin	id=1784	name=[Cursed Leather]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
+item_name_begin	id=1700	name=[Accessory part]	description=[A small part of a finished Accessory that can be crafted at the blacksmith in the starting village. Successful crafting requires any level 1 accessory recipe.]	item_name_end	
+item_name_begin	id=1701	name=[Armor part]	description=[A small part of a finished Armor that can be crafted at the blacksmith in the starting village. Successful crafting requires any level 1 armor recipe.]	item_name_end	
+item_name_begin	id=1702	name=[Weapon part]	description=[A small part of a finished Weapon that can be crafted at the blacksmith in the starting village. Successful crafting requires any level 1 weapon recipe.]	item_name_end	
 item_name_begin	id=1785	name=[Soul Ore]	description=[A material used to  make dwarven items.  Can be sold in the  shop.]	item_name_end			
 item_name_begin	id=1786	name=[Recipe: Broadsword]	description=[A recipe for making a  Broad Sword. Create  Item lv. 1 required.]	item_name_end			
 item_name_begin	id=1787	name=[Recipe: Willow Staff]	description=[A recipe for making a  Willow Staff. Create  Item lv. 1 required.]	item_name_end			
@@ -1990,7 +1880,7 @@ item_name_begin	id=1989	name=[Divine Stocking Pattern]	description=[A key materi
 item_name_begin	id=1990	name=[Mithril Helmet Design]	description=[A key material that  dwarves use to make  the Mithril Helmet.  Can be sold in the  shop.]	item_name_end			
 item_name_begin	id=1991	name=[Cap of Mana Pattern]	description=[A key material that  dwarves use to make  the Cap of Mana. Can  be sold in the shop.]	item_name_end			
 item_name_begin	id=1992	name=[Paradia Hood Material]	description=[A key material that  dwarves use to make  the Paradia Hood. Can  be sold in the shop.]	item_name_end			
-item_name_begin	id=1993	name=[Hood of  Solar Eclipse Texture]	description=[A key material that  dwarves use to make  the Hood of Solar  Eclipse. Can be sold  in the shop.]	item_name_end			
+item_name_begin	id=1993	name=[Hood of Solar Eclipse Texture]	description=[A key material that dwarves use to make the Hood of Solar Eclipse. Can be sold in the shop.]	item_name_end			
 item_name_begin	id=1994	name=[Hood of Summoning Texture]	description=[A key material that  dwarves use to make  the Hood of Summons.  Can be sold in the  shop.]	item_name_end			
 item_name_begin	id=1995	name=[Elemental Hood Material]	description=[A key material that  dwarves use to make  the Elemental Hood.  Can be sold in the  shop.]	item_name_end			
 item_name_begin	id=1996	name=[Hood of Grace Texture]	description=[A key material that  dwarves use to make  the Hood of Grace.  Can be sold in the  shop.]	item_name_end			
@@ -2235,7 +2125,7 @@ item_name_begin	id=2234	name=[Recipe: Divine Stockings]	description=[A recipe fo
 item_name_begin	id=2235	name=[Recipe: Mithril Helmet]	description=[A recipe for making  the Mithril Helmet.  Create item skill  level 6 is required.]	item_name_end			
 item_name_begin	id=2236	name=[Recipe: Cap of Mana]	description=[A recipe for making  the Cap of Mana.  Create item skill  level 6 is required.]	item_name_end			
 item_name_begin	id=2237	name=[Recipe: Paradia Hood]	description=[A recipe for making  the Paradia Hood.  Create item skill  level 6 is required.]	item_name_end			
-item_name_begin	id=2238	name=[Recipe: Hood of Solar Eclipse]	description=[A recipe for making  the Hood of Solar  eclipse. Create item  skill level 6 is  required.]	item_name_end			
+item_name_begin	id=2238	name=[Recipe: Hood of Solar Eclipse]	description=[A recipe for making  the Hood of Solar Eclipse. Create item  skill level 6 is required.]	item_name_end			
 item_name_begin	id=2239	name=[Recipe: Hood of Summoning]	description=[A recipe for making  the Hood of Summons.  Create item skill  level 6 is required.]	item_name_end			
 item_name_begin	id=2240	name=[Recipe: Elemental Hood]	description=[A recipe for making  the Elemental Hood.  Create item skill  level 6 is required.]	item_name_end			
 item_name_begin	id=2241	name=[Recipe: Hood of Grace]	description=[A recipe for making  the Hood of Grace.  Create item skill  level 6 is required.]	item_name_end			
@@ -2452,7 +2342,7 @@ item_name_begin	id=2451	name=[Sage's Worn Gloves]	description=[Parts of the Set:
 item_name_begin	id=2452	name=[Reinforced Mithril Gloves]	description=[]	item_name_end			
 item_name_begin	id=2453	name=[Chain Gloves]	description=[]	item_name_end			
 item_name_begin	id=2454	name=[Karmian Gloves]	description=[Part of the set: Karmian set               ]	item_name_end			
-item_name_begin	id=2455	name=[Plated Leather Gloves]	description=[Part of the set:                    Plated Leather, +40 MP.]	item_name_end			
+item_name_begin	id=2455	name=[Plated Leather Gloves]	description=[Part of the set:                    Plated Leather, +18 P.Atk.]	item_name_end			
 item_name_begin	id=2456	name=[Dwarven Chain Gloves]	description=[Part of the set:                    Dwarven Chain set]	item_name_end			
 item_name_begin	id=2457	name=[Gloves of Seal]	description=[Part of the set:                    Seal Mage set +2 CON.]	item_name_end			
 item_name_begin	id=2458	name=[Rind Leather Gloves]	description=[Part of the set:                    Rind Leather set]	item_name_end			
@@ -2467,7 +2357,7 @@ item_name_begin	id=2466	name=[Guardian's Gloves]	description=[]	item_name_end
 item_name_begin	id=2467	name=[Gloves of Blessing]	description=[]	item_name_end			
 item_name_begin	id=2468	name=[Blessed Gloves]	description=[]	item_name_end			
 item_name_begin	id=2469	name=[Gloves of The Underworld]	description=[]	item_name_end			
-item_name_begin	id=2470	name=[Gloves of Phantom]	description=[]	item_name_end			
+item_name_begin	id=2470	name=[Unicorn Gloves]	description=[Part of the set :                   Unicorn Leather set                  ]	item_name_end			
 item_name_begin	id=2471	name=[Dark Legion Gloves]	description=[]	item_name_end			
 item_name_begin	id=2472	name=[Dark Crystal Gloves]	description=[]	item_name_end			
 item_name_begin	id=2473	name=[The Gloves]	description=[]	item_name_end			
@@ -4295,6 +4185,7 @@ item_name_begin	id=9893	name=[Warrior's Helmet]	description=[Helmet of a brave a
 item_name_begin	id=9863	name=[Single Stem Flower]	description=[Hair pin made in the shape of a flower.]	item_name_end		
 item_name_begin	id=9882	name=[Demon Horns]	description=[A hair accessory for the 2006 Halloween Event.]	item_name_end		
 item_name_begin	id=9894	name=[Napoleon Hat]	description=[A Napoleon Hat accessory that has world conquering energy.]	item_name_end		
+item_name_begin	id=9895	name=[Shadow Crystal Hat]	description=[An obscenely expensive hat, created specifically for the Narsell collection, is sold only on the black market.]	item_name_end		
 item_name_begin	id=9999	name=[Rune 1+1]	description=[Allows two players to play with 1 IP from two PCs]	item_name_end
 item_name_begin	id=4926	name=[Harbor Scroll of Guidance]	description=[Increases accuracy.  Intensity 6.]	item_name_end			
 item_name_begin	id=4927	name=[Harbor Scroll of Death Whisper]	description=[Increases critical  attack power.  Intensity 4.]	item_name_end			
@@ -4333,3 +4224,55 @@ item_name_begin	id=5600	name=[Harbor Birthday 1 year]	description=[A commemorati
 item_name_begin	id=9883	name=[Harbor Event Demon Horns]	description=[A hair accessory for the 2006 Halloween Event.   This hair accessory can be worn only during the end of year holiday season.]	item_name_end
 item_name_begin	id=7836	name=[Harbor Santa's Hat]	description=[A Santa Claus hat that was created to celebrate the X-Mas and New Year event.  This hat can be worn only during the end of year holiday season.]	item_name_end
 item_name_begin	id=7838	name=[Harbor Santa's Hat with horns]	description=[A Santa Claus hat that was created to celebrate the X-Mas and New Year event.  This hat can be worn only during the end of year holiday season.]	item_name_end
+item_name_begin	id=9000	name=[Craft Permit: Braided Hemp]	description=[A temporary permit from a Blacksmith. Allows crafting Braided Hemp without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9001	name=[Craft Permit: Cokes]	description=[A temporary permit from a Blacksmith. Allows crafting Cokes without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9002	name=[Craft Permit: Steel]	description=[A temporary permit from a Blacksmith. Allows crafting Steel without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9003	name=[Craft Permit: Coarse Bone Powder]	description=[A temporary permit from a Blacksmith. Allows crafting Coarse Bone Powder without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9004	name=[Craft Permit: Leather]	description=[A temporary permit from a Blacksmith. Allows crafting Leather without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9005	name=[Craft Permit: Steel Mold]	description=[A temporary permit from a Blacksmith. Allows crafting Steel Mold without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9006	name=[Craft Permit: Cord]	description=[A temporary permit from a Blacksmith. Allows crafting Cord without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9007	name=[Craft Permit: High Grade Suede]	description=[A temporary permit from a Blacksmith. Allows crafting High Grade Suede without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9008	name=[Craft Permit: Silver Mold]	description=[A temporary permit from a Blacksmith. Allows crafting Silver Mold without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9009	name=[Craft Permit: Varnish of Purity]	description=[A temporary permit from a Blacksmith. Allows crafting Varnish of Purity without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9010	name=[Craft Permit: Synthetic Cokes]	description=[A temporary permit from a Blacksmith. Allows crafting Synthetic Cokes without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9011	name=[Craft Permit: Compound Braid]	description=[A temporary permit from a Blacksmith. Allows crafting Compound Braid without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9012	name=[Craft Permit: Mithril Alloy]	description=[A temporary permit from a Blacksmith. Allows crafting Mithril Alloy without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9013	name=[Craft Permit: Artisan's Frame]	description=[A temporary permit from a Blacksmith. Allows crafting Artisan's Frame without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9014	name=[Craft Permit: Blacksmith's Frame]	description=[A temporary permit from a Blacksmith. Allows crafting Blacksmith's Frame without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9015	name=[Craft Permit: Oriharukon]	description=[A temporary permit from a Blacksmith. Allows crafting Oriharukon without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9016	name=[Craft Permit: Crafted Leather]	description=[A temporary permit from a Blacksmith. Allows crafting Crafted Leather without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=9017	name=[Craft Permit: Metallic Fiber]	description=[A temporary permit from a Blacksmith. Allows crafting Metallic Fiber without a recipe. Expires after 24 hours.]	item_name_end
+item_name_begin	id=4332	name=[Tarlk Amulet]	description=[An amulet taken from a Tarlk tribe warrior. Collect 30 and exchange them for the Trophy of Alliance.]	item_name_end
+item_name_begin	id=4333	name=[Contest Certificate]	description=[A certificate issued to a clan leader for the preliminary Bandit Stronghold contest.]	item_name_end
+item_name_begin	id=5009	name=[Trophy of Alliance]	description=[Proof that your clan completed the preliminary contest. Present it to register for Bandit Stronghold.]	item_name_end
+item_name_begin	id=9051	name=[Bandit Stronghold Permit]	description=[Confirms your clan registration for the next Bandit Stronghold contest.]	item_name_end
+item_name_begin	id=1672	name=[Tourmaline Shard]	description=[A shard has been found and retrieved from creatures in the Narsell territory, it must be taken to an Reinalda.]	item_name_end
+item_name_begin	id=1673	name=[Tourmaline]	description=[A material used to make dwarven items. Can be sold in the shop. A precious stone essential for items of exceptional quality. It holds immense potential for the future.]	item_name_end
+item_name_begin	id=1674	name=[Ghost Heavy Armor Temper]	description=[A material used to make dwarven items. Can be sold in the shop. Serves to create Ghost Heavy Armor.]	item_name_end
+item_name_begin	id=1675	name=[Unicorn Leather Armor Texure]	description=[A material used to make dwarven items. Can be sold in the shop. Serves to create Unicorn Leather Armor.]	item_name_end
+item_name_begin	id=1676	name=[Solar Eclipse Tunic Fabric]	description=[A material used to make dwarven items. Can be sold in the shop. Serves to create Solar Eclipse Tunic.]	item_name_end
+item_name_begin	id=1677	name=[Solar Eclipse Stockings Pattern]	description=[A material used to make dwarven items. Can be sold in the shop. Serves to create Solar Eclipse Stockings.]	item_name_end
+item_name_begin	id=1678	name=[Unicorn Hood Design]	description=[A material used to make dwarven items. Can be sold in the shop. Serves to create Unicorn Hood.]	item_name_end
+item_name_begin	id=1679	name=[Ghost Helmet Design]	description=[A material used to make dwarven items. Can be sold in the shop. Serves to create Ghost Helmet.]	item_name_end
+item_name_begin	id=1680	name=[Ghost Gauntlets Part]	description=[A material used to make dwarven items. Can be sold in the shop. Serves to create Ghost Gauntlets.]	item_name_end
+item_name_begin	id=1681	name=[Unicorn Gloves Design]	description=[A material used to make dwarven items. Can be sold in the shop. Serves to create Unicorn Gloves.]	item_name_end
+item_name_begin	id=1682	name=[Solar Eclipse Gloves Design]	description=[A material used to make dwarven items. Can be sold in the shop. Serves to create Solar Eclipse Gloves.]	item_name_end
+item_name_begin	id=1683	name=[Ghost Boots Part]	description=[A material used to make dwarven items. Can be sold in the shop. Serves to create Ghost Boots.]	item_name_end
+item_name_begin	id=1684	name=[Unicorn Boots Design]	description=[A material used to make dwarven items. Can be sold in the shop. Serves to create Unicorn Boots.]	item_name_end
+item_name_begin	id=1685	name=[Boots of Solar Eclipse Pattern]	description=[A material used to make dwarven items. Can be sold in the shop. Serves to create Boots of Solar Eclipse.]	item_name_end
+item_name_begin	id=1686	name=[Ghost Shield Fragment]	description=[A material used to make dwarven items. Can be sold in the shop. Serves to create Ghost Shield.]	item_name_end
+item_name_begin	id=1687	name=[Shield of Solar Eclipse Fragment]	description=[A material used to make dwarven items. Can be sold in the shop. Serves to create Shield of Solar Eclipse.]	item_name_end
+item_name_begin	id=1688	name=[Recipe: Ghost Heavy Armor]	description=[A recipe for making the Ghost Heavy Armor. Create item skill level 6 is required.]	item_name_end
+item_name_begin	id=1689	name=[Recipe: Unicorn Leather Armor]	description=[A recipe for making the Unicorn Leather Armor. Create item skill level 6 is required.]	item_name_end
+item_name_begin	id=1690	name=[Recipe: Solar Eclipse Armor]	description=[A recipe for making the Solar Eclipse Armor. Create item skill level 6 is required.]	item_name_end
+item_name_begin	id=1691	name=[Recipe: Solar Eclipse Stockings]	description=[A recipe for making the Solar Eclipse Stockings. Create item skill level 6 is required.]	item_name_end
+item_name_begin	id=1692	name=[Recipe: Ghost Hood]	description=[A recipe for making the Ghost Hood. Create item skill level 6 is required.]	item_name_end
+item_name_begin	id=1693	name=[Recipe: Unicorn Hood]	description=[A recipe for making the Unicorn Hood. Create item skill level 6 is required.]	item_name_end
+item_name_begin	id=1694	name=[Recipe: Unicorn Boots]	description=[A recipe for making the Unicorn Boots. Create item skill level 6 is required.]	item_name_end
+item_name_begin	id=1695	name=[Recipe: Ghost Boots]	description=[A recipe for making the Ghost Boots. Create item skill level 6 is required.]	item_name_end
+item_name_begin	id=1696	name=[Recipe: Solar Eclipse Boots]	description=[A recipe for making the Solar Eclipse Boots. Create item skill level 6 is required.]	item_name_end
+item_name_begin	id=1697	name=[Recipe: Unicorn Gloves]	description=[A recipe for making the Unicorn Gloves. Create item skill level 6 is required.]	item_name_end
+item_name_begin	id=1698	name=[Recipe: Ghost Gauntlets]	description=[A recipe for making the Unicorn Gloves. Create item skill level 6 is required.]	item_name_end
+item_name_begin	id=1699	name=[Recipe: Solar Eclipse Gloves]	description=[A recipe for making the Solar Eclipse Gloves. Create item skill level 6 is required.]	item_name_end
+item_name_begin	id=1703	name=[Recipe: Ghost Shield]	description=[A recipe for making the Ghost Shield. Create item skill level 6 is required.]	item_name_end
+item_name_begin	id=1704	name=[Recipe: Shield of Solar Eclipse]	description=[A recipe for making the Shield of Solar Eclipse. Create item skill level 6 is required.]	item_name_end

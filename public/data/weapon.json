@@ -16234,7 +16234,7 @@
   },
   {
     "object_id": 280,
-    "object_name": "cyclone_bow",
+    "object_name": "light_crossbow",
     "body_part": [
       "lrhand"
     ],
@@ -16289,7 +16289,13 @@
     "base_price": 1800000,
     "crystal_count": 3272,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "object_name": {
+        "old": "cyclone_bow",
+        "new": "light_crossbow"
+      }
+    },
     "name": "Light Crossbow",
     "description": ""
   },
@@ -16356,7 +16362,7 @@
   },
   {
     "object_id": 282,
-    "object_name": "elemental_bow",
+    "object_name": "crossbow",
     "body_part": [
       "lrhand"
     ],
@@ -16413,6 +16419,10 @@
     "is_new": false,
     "is_changed": true,
     "changes": {
+      "object_name": {
+        "old": "elemental_bow",
+        "new": "crossbow"
+      },
       "description": {
         "old": "",
         "new": "A heavy bow imbued with     magical power and casting    speed, but its heaviness      makes shots slow. Made specifically for dark archers."
@@ -21506,14 +21516,14 @@
     "soulshot_count": 0,
     "spiritshot_count": 0,
     "material_type": "blood_steel",
-    "crystal_type": "b",
+    "crystal_type": "c",
     "physical_damage": 0,
     "random_damage": 0,
     "weapon_type": "none",
     "critical": 0,
     "hit_modify": 0,
     "avoid_modify": "-8",
-    "shield_defense": 230,
+    "shield_defense": 203,
     "shield_defense_rate": 20,
     "attack_speed": 0,
     "mp_consume": 0,
@@ -21522,7 +21532,17 @@
     "base_price": 845000,
     "crystal_count": 112,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "crystal_type": {
+        "old": "b",
+        "new": "c"
+      },
+      "shield_defense": {
+        "old": 230,
+        "new": 203
+      }
+    },
     "name": "Red Flame Shield",
     "description": ""
   },
@@ -21796,7 +21816,7 @@
     ],
     "drop_texture": [
       "LineageWeaponsTex.shield_of_grace_t00_sh",
-      "LineageWeaponsTex.composite_shield_t01_sh"
+      "LineageWeaponsTex.shield_of_grace_t01_sh"
     ],
     "icon": [
       "icon.shield_shield_of_grace_i00"
@@ -21806,7 +21826,7 @@
     ],
     "texture": [
       "LineageWeaponsTex.shield_of_grace_t00_sh",
-      "LineageWeaponsTex.composite_shield_t01_sh"
+      "LineageWeaponsTex.shield_of_grace_t01_sh"
     ],
     "crystallizable": 1,
     "item_sound": [
@@ -21821,14 +21841,14 @@
     "soulshot_count": 0,
     "spiritshot_count": 0,
     "material_type": "blood_steel",
-    "crystal_type": "b",
+    "crystal_type": "c",
     "physical_damage": 0,
     "random_damage": 0,
     "weapon_type": "none",
     "critical": 0,
     "hit_modify": 0,
     "avoid_modify": "-8",
-    "shield_defense": 230,
+    "shield_defense": 203,
     "shield_defense_rate": 20,
     "attack_speed": 0,
     "mp_consume": 0,
@@ -21837,9 +21857,47 @@
     "base_price": 845000,
     "crystal_count": 112,
     "is_new": false,
-    "is_changed": false,
-    "name": "Hell Shield",
-    "description": ""
+    "is_changed": true,
+    "changes": {
+      "drop_texture": {
+        "old": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.composite_shield_t01_sh"
+        ],
+        "new": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.shield_of_grace_t01_sh"
+        ]
+      },
+      "texture": {
+        "old": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.composite_shield_t01_sh"
+        ],
+        "new": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.shield_of_grace_t01_sh"
+        ]
+      },
+      "crystal_type": {
+        "old": "b",
+        "new": "c"
+      },
+      "shield_defense": {
+        "old": 230,
+        "new": 203
+      },
+      "name": {
+        "old": "Hell Shield",
+        "new": "Ghost Shield"
+      },
+      "description": {
+        "old": "",
+        "new": "A portion of the shield consists of a black crystal, which grants it Heal incoming +10%."
+      }
+    },
+    "name": "Ghost Shield",
+    "description": "A portion of the shield consists of a black crystal, which grants it Heal incoming +10%."
   },
   {
     "object_id": 645,
@@ -21985,7 +22043,7 @@
     ],
     "drop_texture": [
       "LineageWeaponsTex.shield_of_grace_t00_sh",
-      "LineageWeaponsTex.composite_shield_t01_sh"
+      "LineageWeaponsTex.shield_of_grace_t01_sh"
     ],
     "icon": [
       "icon.shield_shield_of_grace_i00"
@@ -21995,7 +22053,7 @@
     ],
     "texture": [
       "LineageWeaponsTex.shield_of_grace_t00_sh",
-      "LineageWeaponsTex.composite_shield_t01_sh"
+      "LineageWeaponsTex.shield_of_grace_t01_sh"
     ],
     "crystallizable": 1,
     "item_sound": [
@@ -22026,7 +22084,29 @@
     "base_price": 845000,
     "crystal_count": 112,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "drop_texture": {
+        "old": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.composite_shield_t01_sh"
+        ],
+        "new": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.shield_of_grace_t01_sh"
+        ]
+      },
+      "texture": {
+        "old": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.composite_shield_t01_sh"
+        ],
+        "new": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.shield_of_grace_t01_sh"
+        ]
+      }
+    },
     "name": "Gust Shield",
     "description": ""
   },
@@ -22174,7 +22254,7 @@
     ],
     "drop_texture": [
       "LineageWeaponsTex.shield_of_grace_t00_sh",
-      "LineageWeaponsTex.composite_shield_t01_sh"
+      "LineageWeaponsTex.shield_of_grace_t01_sh"
     ],
     "icon": [
       "icon.shield_shield_of_grace_i00"
@@ -22184,7 +22264,7 @@
     ],
     "texture": [
       "LineageWeaponsTex.shield_of_grace_t00_sh",
-      "LineageWeaponsTex.composite_shield_t01_sh"
+      "LineageWeaponsTex.shield_of_grace_t01_sh"
     ],
     "crystallizable": 1,
     "item_sound": [
@@ -22215,7 +22295,29 @@
     "base_price": 545000,
     "crystal_count": 72,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "drop_texture": {
+        "old": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.composite_shield_t01_sh"
+        ],
+        "new": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.shield_of_grace_t01_sh"
+        ]
+      },
+      "texture": {
+        "old": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.composite_shield_t01_sh"
+        ],
+        "new": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.shield_of_grace_t01_sh"
+        ]
+      }
+    },
     "name": "Shield of Concentration",
     "description": ""
   },
@@ -22759,21 +22861,21 @@
     "projectile": "none",
     "curvature": 1000,
     "drop_mesh": [
-      "LineageWeapons.shield_of_sola_eclipse_m00_sh"
+      "LineageWeapons.small_shield_m00_sh"
     ],
     "drop_texture": [
-      "LineageWeaponsTex.shield_of_sola_eclipse_t00_sh",
-      "LineageWeaponsTex.buckler_t01_sh"
+      "LineageWeaponsTex.solar_shield",
+      "LineageWeaponsTex.solar_shield_back"
     ],
     "icon": [
-      "icon.shield_doom_shield_i00"
+      "icon.shield_solar"
     ],
     "mesh": [
-      "LineageWeapons.shield_of_sola_eclipse_m00_sh"
+      "LineageWeapons.small_shield_m00_sh"
     ],
     "texture": [
-      "LineageWeaponsTex.shield_of_sola_eclipse_t00_sh",
-      "LineageWeaponsTex.buckler_t01_sh"
+      "LineageWeaponsTex.solar_shield",
+      "LineageWeaponsTex.solar_shield_back"
     ],
     "crystallizable": 1,
     "item_sound": [
@@ -22788,14 +22890,14 @@
     "soulshot_count": 0,
     "spiritshot_count": 0,
     "material_type": "leather",
-    "crystal_type": "b",
+    "crystal_type": "c",
     "physical_damage": 0,
     "random_damage": 0,
     "weapon_type": "none",
     "critical": 0,
     "hit_modify": 0,
     "avoid_modify": "-8",
-    "shield_defense": 216,
+    "shield_defense": 203,
     "shield_defense_rate": 20,
     "attack_speed": 0,
     "mp_consume": 0,
@@ -22804,9 +22906,71 @@
     "base_price": 545000,
     "crystal_count": 72,
     "is_new": false,
-    "is_changed": false,
-    "name": "Shield of Summoning",
-    "description": ""
+    "is_changed": true,
+    "changes": {
+      "drop_mesh": {
+        "old": [
+          "LineageWeapons.shield_of_sola_eclipse_m00_sh"
+        ],
+        "new": [
+          "LineageWeapons.small_shield_m00_sh"
+        ]
+      },
+      "drop_texture": {
+        "old": [
+          "LineageWeaponsTex.shield_of_sola_eclipse_t00_sh",
+          "LineageWeaponsTex.buckler_t01_sh"
+        ],
+        "new": [
+          "LineageWeaponsTex.solar_shield",
+          "LineageWeaponsTex.solar_shield_back"
+        ]
+      },
+      "icon": {
+        "old": [
+          "icon.shield_doom_shield_i00"
+        ],
+        "new": [
+          "icon.shield_solar"
+        ]
+      },
+      "mesh": {
+        "old": [
+          "LineageWeapons.shield_of_sola_eclipse_m00_sh"
+        ],
+        "new": [
+          "LineageWeapons.small_shield_m00_sh"
+        ]
+      },
+      "texture": {
+        "old": [
+          "LineageWeaponsTex.shield_of_sola_eclipse_t00_sh",
+          "LineageWeaponsTex.buckler_t01_sh"
+        ],
+        "new": [
+          "LineageWeaponsTex.solar_shield",
+          "LineageWeaponsTex.solar_shield_back"
+        ]
+      },
+      "crystal_type": {
+        "old": "b",
+        "new": "c"
+      },
+      "shield_defense": {
+        "old": 216,
+        "new": 203
+      },
+      "name": {
+        "old": "Shield of Summoning",
+        "new": "Shield of Solar Eclipse"
+      },
+      "description": {
+        "old": "",
+        "new": "A portion of the shield consists of a black crystal, which grants it Concentration power by 7%.                   "
+      }
+    },
+    "name": "Shield of Solar Eclipse",
+    "description": "A portion of the shield consists of a black crystal, which grants it Concentration power by 7%.                   "
   },
   {
     "object_id": 660,
@@ -23015,7 +23179,7 @@
     ],
     "drop_texture": [
       "LineageWeaponsTex.shield_of_grace_t00_sh",
-      "LineageWeaponsTex.composite_shield_t01_sh"
+      "LineageWeaponsTex.shield_of_grace_t01_sh"
     ],
     "icon": [
       "icon.shield_shield_of_grace_i00"
@@ -23025,7 +23189,7 @@
     ],
     "texture": [
       "LineageWeaponsTex.shield_of_grace_t00_sh",
-      "LineageWeaponsTex.composite_shield_t01_sh"
+      "LineageWeaponsTex.shield_of_grace_t01_sh"
     ],
     "crystallizable": 1,
     "item_sound": [
@@ -23056,7 +23220,29 @@
     "base_price": 545000,
     "crystal_count": 72,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "drop_texture": {
+        "old": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.composite_shield_t01_sh"
+        ],
+        "new": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.shield_of_grace_t01_sh"
+        ]
+      },
+      "texture": {
+        "old": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.composite_shield_t01_sh"
+        ],
+        "new": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.shield_of_grace_t01_sh"
+        ]
+      }
+    },
     "name": "Shield of Grace",
     "description": ""
   },
@@ -23141,7 +23327,7 @@
     ],
     "drop_texture": [
       "LineageWeaponsTex.shield_of_grace_t00_sh",
-      "LineageWeaponsTex.composite_shield_t01_sh"
+      "LineageWeaponsTex.shield_of_grace_t01_sh"
     ],
     "icon": [
       "icon.shield_shield_of_grace_i00"
@@ -23151,7 +23337,7 @@
     ],
     "texture": [
       "LineageWeaponsTex.shield_of_grace_t00_sh",
-      "LineageWeaponsTex.composite_shield_t01_sh"
+      "LineageWeaponsTex.shield_of_grace_t01_sh"
     ],
     "crystallizable": 1,
     "item_sound": [
@@ -23182,7 +23368,29 @@
     "base_price": 545000,
     "crystal_count": 72,
     "is_new": false,
-    "is_changed": false,
+    "is_changed": true,
+    "changes": {
+      "drop_texture": {
+        "old": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.composite_shield_t01_sh"
+        ],
+        "new": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.shield_of_grace_t01_sh"
+        ]
+      },
+      "texture": {
+        "old": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.composite_shield_t01_sh"
+        ],
+        "new": [
+          "LineageWeaponsTex.shield_of_grace_t00_sh",
+          "LineageWeaponsTex.shield_of_grace_t01_sh"
+        ]
+      }
+    },
     "name": "Phoenix Shield",
     "description": ""
   },
