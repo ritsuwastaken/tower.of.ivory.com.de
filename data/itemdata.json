@@ -2471,8 +2471,6 @@
     "is_destruct": true
   },
   "363": {
-    "crystal_count": 902,
-    "default_price": 6770000,
     "is_trade": true,
     "is_drop": true,
     "is_destruct": true
@@ -2800,8 +2798,6 @@
     "is_destruct": true
   },
   "410": {
-    "crystal_count": 618,
-    "default_price": 7730000,
     "is_trade": true,
     "is_drop": true,
     "is_destruct": true
@@ -3059,8 +3055,6 @@
     "is_destruct": true
   },
   "447": {
-    "crystal_count": 321,
-    "default_price": 2410000,
     "is_trade": true,
     "is_drop": true,
     "is_destruct": true
@@ -3269,8 +3263,6 @@
     "is_destruct": true
   },
   "477": {
-    "crystal_count": 201,
-    "default_price": 1510000,
     "is_trade": true,
     "is_drop": true,
     "is_destruct": true
@@ -3500,8 +3492,6 @@
     "is_destruct": true
   },
   "510": {
-    "crystal_count": 3,
-    "default_price": 2640000,
     "is_trade": true,
     "is_drop": true,
     "is_destruct": true
@@ -3647,8 +3637,6 @@
     "is_destruct": true
   },
   "531": {
-    "crystal_count": 214,
-    "default_price": 536000,
     "is_trade": true,
     "is_drop": true,
     "is_destruct": true
@@ -3661,8 +3649,6 @@
     "is_destruct": true
   },
   "533": {
-    "crystal_count": 214,
-    "default_price": 536000,
     "is_trade": true,
     "is_drop": true,
     "is_destruct": true
@@ -3857,8 +3843,6 @@
     "is_destruct": true
   },
   "561": {
-    "crystal_count": 92,
-    "default_price": 1160000,
     "is_trade": true,
     "is_drop": true,
     "is_destruct": true
@@ -4011,8 +3995,6 @@
     "is_destruct": true
   },
   "584": {
-    "crystal_count": 69,
-    "default_price": 519000,
     "is_trade": true,
     "is_drop": true,
     "is_destruct": true
@@ -4186,8 +4168,6 @@
     "is_destruct": true
   },
   "609": {
-    "crystal_count": 143,
-    "default_price": 358000,
     "is_trade": true,
     "is_drop": true,
     "is_destruct": true
@@ -6965,8 +6945,6 @@
     "is_destruct": true
   },
   "1120": {
-    "crystal_count": 64,
-    "default_price": 161000,
     "is_trade": true,
     "is_drop": true,
     "is_destruct": true
@@ -7014,8 +6992,6 @@
     "is_destruct": true
   },
   "1127": {
-    "crystal_count": 98,
-    "default_price": 245000,
     "is_trade": true,
     "is_drop": true,
     "is_destruct": true
@@ -15442,8 +15418,6 @@
     "is_destruct": true
   },
   "2470": {
-    "crystal_count": 140,
-    "default_price": 1760000,
     "is_trade": true,
     "is_drop": true,
     "is_destruct": true

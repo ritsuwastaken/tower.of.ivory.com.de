@@ -123,7 +123,7 @@ export async function getArmorSets(): Promise<ArmorSet[]> {
   return (await readDataset('armorsets')).map((set) => ({
     ...set,
     physical_defense: sumProperty(set.items, 'physical_defense'),
-    base_price: sumProperty(set.items, 'base_price'),
+    base_price: sumProperty(set.items, 'base_price') || undefined,
     items: set.items.map((item) => pickFields(item, armorSetItemListFields)),
   }))
 }

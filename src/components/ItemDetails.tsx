@@ -25,6 +25,7 @@ import { useTranslation } from '@/hooks/useTranslation'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { groupItemProperties } from '@/utils/groupItemProperties'
+import { sumProperty } from '@/utils/sumProperty'
 import {
   BackButton,
   NotificationPanel,
@@ -180,9 +181,12 @@ export const ItemDetails = ({ item }: ItemDetailsProps) => {
                   <SetInfoItem>
                     <SetInfoLabel>{t('itemDetails.basePrice')}:</SetInfoLabel>
                     <SetInfoValue>
-                      {armorSet.items
-                        .reduce((sum, item) => sum + (item.base_price || 0), 0)
-                        .toLocaleString() || t('details.notApplicable')}
+                      {sumProperty(armorSet.items, 'base_price')
+                        ? sumProperty(
+                            armorSet.items,
+                            'base_price',
+                          ).toLocaleString()
+                        : t('details.notApplicable')}
                     </SetInfoValue>
                   </SetInfoItem>
                   <SetInfoItem>

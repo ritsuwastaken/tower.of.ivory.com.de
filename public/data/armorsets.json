@@ -18322,8 +18322,6 @@
         "physical_defense": 239,
         "magical_defense": 0,
         "mp_bonus": 0,
-        "base_price": 6770000,
-        "crystal_count": 902,
         "is_new": false,
         "is_changed": true,
         "changes": {
@@ -18628,8 +18626,6 @@
         "physical_defense": 58,
         "magical_defense": 0,
         "mp_bonus": 0,
-        "base_price": 2640000,
-        "crystal_count": 3,
         "is_new": false,
         "is_changed": true,
         "changes": {
@@ -18778,8 +18774,6 @@
         "physical_defense": 39,
         "magical_defense": 0,
         "mp_bonus": 0,
-        "base_price": 358000,
-        "crystal_count": 143,
         "is_new": false,
         "is_changed": true,
         "changes": {
@@ -19152,8 +19146,6 @@
         "physical_defense": 39,
         "magical_defense": 0,
         "mp_bonus": 0,
-        "base_price": 1160000,
-        "crystal_count": 92,
         "is_new": false,
         "is_changed": true,
         "changes": {
@@ -19568,8 +19560,6 @@
         "physical_defense": 179,
         "magical_defense": 0,
         "mp_bonus": 0,
-        "base_price": 7730000,
-        "crystal_count": 618,
         "is_new": false,
         "is_changed": true,
         "changes": {
@@ -19866,8 +19856,6 @@
         "physical_defense": 58,
         "magical_defense": 0,
         "mp_bonus": 0,
-        "base_price": 536000,
-        "crystal_count": 214,
         "is_new": false,
         "is_changed": true,
         "changes": {
@@ -20008,8 +19996,6 @@
         "physical_defense": 39,
         "magical_defense": 0,
         "mp_bonus": 0,
-        "base_price": 1760000,
-        "crystal_count": 140,
         "is_new": false,
         "is_changed": true,
         "changes": {
@@ -20390,8 +20376,6 @@
         "physical_defense": 39,
         "magical_defense": 0,
         "mp_bonus": 0,
-        "base_price": 245000,
-        "crystal_count": 98,
         "is_new": false,
         "is_changed": true,
         "changes": {
@@ -20764,8 +20748,6 @@
         "physical_defense": 74,
         "magical_defense": 0,
         "mp_bonus": 314,
-        "base_price": 2410000,
-        "crystal_count": 321,
         "is_new": false,
         "is_changed": true,
         "changes": {
@@ -21130,8 +21112,6 @@
         "physical_defense": 46,
         "magical_defense": 0,
         "mp_bonus": 196,
-        "base_price": 1510000,
-        "crystal_count": 201,
         "is_new": false,
         "is_changed": true,
         "changes": {
@@ -21496,8 +21476,6 @@
         "physical_defense": 58,
         "magical_defense": 0,
         "mp_bonus": 0,
-        "base_price": 536000,
-        "crystal_count": 214,
         "is_new": false,
         "is_changed": true,
         "changes": {
@@ -21634,8 +21612,6 @@
         "physical_defense": 39,
         "magical_defense": 0,
         "mp_bonus": 0,
-        "base_price": 161000,
-        "crystal_count": 64,
         "is_new": false,
         "is_changed": true,
         "changes": {
@@ -21996,8 +21972,6 @@
         "physical_defense": 39,
         "magical_defense": 0,
         "mp_bonus": 0,
-        "base_price": 519000,
-        "crystal_count": 69,
         "is_new": false,
         "is_changed": true,
         "changes": {
